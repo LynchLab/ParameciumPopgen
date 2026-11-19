@@ -1,0 +1,271 @@
+Codon #,Alignment Codon #,Position in Codon,Original Codon,Original AA,Mutated Codons,Mutated AAs,Changed AAs,Synonymous Fraction,Non-synonymous Fraction
+1,1,1,TTG,M,ATG; CTG; GTG,"M, M, M",,3/3 = 1.00,0/3 = 0.00
+1,1,2,TTG,M,TAG; TCG; TGG,"Stop, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+1,1,3,TTG,M,TTA; TTC; TTT,"L, F, F","F, L",0/3 = 0.00,3/3 = 1.00
+2,2,1,TCA,S,ACA; CCA; GCA,"T, P, A","A, P, T",0/3 = 0.00,3/3 = 1.00
+2,2,2,TCA,S,TAA; TGA; TTA,"Stop, W, L","L, W",0/3 = 0.00,3/3 = 1.00
+2,2,3,TCA,S,TCC; TCG; TCT,"S, S, S",,3/3 = 1.00,0/3 = 0.00
+3,3,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.00,3/3 = 1.00
+3,3,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.00,3/3 = 1.00
+3,3,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.67,1/3 = 0.33
+4,4,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+4,4,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+4,4,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+5,10,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+5,10,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+5,10,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+6,11,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+6,11,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+6,11,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+7,12,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+7,12,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+7,12,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+8,13,1,ATC,I,CTC; GTC; TTC,"L, V, F","F, L, V",0/3 = 0.00,3/3 = 1.00
+8,13,2,ATC,I,AAC; ACC; AGC,"N, T, S","N, S, T",0/3 = 0.00,3/3 = 1.00
+8,13,3,ATC,I,ATA; ATG; ATT,"I, M, I",M,2/3 = 0.67,1/3 = 0.33
+9,14,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.00,3/3 = 1.00
+9,14,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.00,3/3 = 1.00
+9,14,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.00,0/3 = 0.00
+10,15,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+10,15,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+10,15,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+11,16,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+11,16,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+11,16,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+12,17,1,TGT,C,AGT; CGT; GGT,"S, R, G","G, R, S",0/3 = 0.00,3/3 = 1.00
+12,17,2,TGT,C,TAT; TCT; TTT,"Y, S, F","F, S, Y",0/3 = 0.00,3/3 = 1.00
+12,17,3,TGT,C,TGA; TGC; TGG,"W, C, W",W,1/3 = 0.33,2/3 = 0.67
+13,18,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.33,2/3 = 0.67
+13,18,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.00,3/3 = 1.00
+13,18,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.33,2/3 = 0.67
+14,19,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+14,19,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+14,19,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+15,20,1,ACA,T,CCA; GCA; TCA,"P, A, S","A, P, S",0/3 = 0.00,3/3 = 1.00
+15,20,2,ACA,T,AAA; AGA; ATA,"K, R, I","I, K, R",0/3 = 0.00,3/3 = 1.00
+15,20,3,ACA,T,ACC; ACG; ACT,"T, T, T",,3/3 = 1.00,0/3 = 0.00
+16,21,1,GTG,V,ATG; CTG; TTG,"M, L, L","L, M",0/3 = 0.00,3/3 = 1.00
+16,21,2,GTG,V,GAG; GCG; GGG,"E, A, G","A, E, G",0/3 = 0.00,3/3 = 1.00
+16,21,3,GTG,V,GTA; GTC; GTT,"V, V, V",,3/3 = 1.00,0/3 = 0.00
+17,22,1,CAA,Q,AAA; GAA; TAA,"K, E, Stop","E, K",0/3 = 0.00,3/3 = 1.00
+17,22,2,CAA,Q,CCA; CGA; CTA,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+17,22,3,CAA,Q,CAC; CAG; CAT,"H, Q, H",H,1/3 = 0.33,2/3 = 0.67
+18,23,1,AGT,S,CGT; GGT; TGT,"R, G, C","C, G, R",0/3 = 0.00,3/3 = 1.00
+18,23,2,AGT,S,AAT; ACT; ATT,"N, T, I","I, N, T",0/3 = 0.00,3/3 = 1.00
+18,23,3,AGT,S,AGA; AGC; AGG,"R, S, R",R,1/3 = 0.33,2/3 = 0.67
+19,24,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+19,24,2,TTA,L,TAA; TCA; TGA,"Stop, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+19,24,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+20,25,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+20,25,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+20,25,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+21,26,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+21,26,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+21,26,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+22,27,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+22,27,2,TTA,L,TAA; TCA; TGA,"Stop, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+22,27,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+23,28,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+23,28,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+23,28,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+24,29,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+24,29,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+24,29,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+25,30,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+25,30,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+25,30,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+26,31,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+26,31,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+26,31,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+27,32,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+27,32,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+27,32,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+28,33,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+28,33,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+28,33,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+29,34,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+29,34,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+29,34,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+30,35,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+30,35,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+30,35,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+31,36,1,AGT,S,CGT; GGT; TGT,"R, G, C","C, G, R",0/3 = 0.00,3/3 = 1.00
+31,36,2,AGT,S,AAT; ACT; ATT,"N, T, I","I, N, T",0/3 = 0.00,3/3 = 1.00
+31,36,3,AGT,S,AGA; AGC; AGG,"R, S, R",R,1/3 = 0.33,2/3 = 0.67
+32,37,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+32,37,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+32,37,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+33,38,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+33,38,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+33,38,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+34,39,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+34,39,2,TTA,L,TAA; TCA; TGA,"Stop, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+34,39,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+35,40,1,GAA,E,AAA; CAA; TAA,"K, Q, Stop","K, Q",0/3 = 0.00,3/3 = 1.00
+35,40,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+35,40,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.33,2/3 = 0.67
+36,41,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+36,41,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+36,41,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+37,42,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+37,42,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+37,42,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+38,43,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.00,3/3 = 1.00
+38,43,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.00,3/3 = 1.00
+38,43,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.00,0/3 = 0.00
+39,44,1,ACT,T,CCT; GCT; TCT,"P, A, S","A, P, S",0/3 = 0.00,3/3 = 1.00
+39,44,2,ACT,T,AAT; AGT; ATT,"N, S, I","I, N, S",0/3 = 0.00,3/3 = 1.00
+39,44,3,ACT,T,ACA; ACC; ACG,"T, T, T",,3/3 = 1.00,0/3 = 0.00
+40,45,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.00,3/3 = 1.00
+40,45,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.00,3/3 = 1.00
+40,45,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.67,1/3 = 0.33
+41,46,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+41,46,2,TTA,L,TAA; TCA; TGA,"Stop, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+41,46,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+42,47,1,CAA,Q,AAA; GAA; TAA,"K, E, Stop","E, K",0/3 = 0.00,3/3 = 1.00
+42,47,2,CAA,Q,CCA; CGA; CTA,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+42,47,3,CAA,Q,CAC; CAG; CAT,"H, Q, H",H,1/3 = 0.33,2/3 = 0.67
+43,48,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+43,48,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+43,48,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+44,49,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+44,49,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+44,49,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+45,50,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.00,3/3 = 1.00
+45,50,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.00,3/3 = 1.00
+45,50,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.67,1/3 = 0.33
+46,51,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+46,51,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+46,51,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+47,52,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+47,52,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+47,52,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+48,53,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+48,53,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+48,53,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+49,54,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.00,3/3 = 1.00
+49,54,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.00,3/3 = 1.00
+49,54,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.67,1/3 = 0.33
+50,55,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+50,55,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+50,55,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+51,56,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+51,56,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+51,56,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+52,57,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+52,57,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+52,57,3,TAT,Y,TAA; TAC; TAG,"Stop, Y, Stop",,1/3 = 0.33,2/3 = 0.67
+53,58,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.00,3/3 = 1.00
+53,58,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.00,3/3 = 1.00
+53,58,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.00,0/3 = 0.00
+54,59,1,GGA,G,AGA; CGA; TGA,"R, R, W","R, W",0/3 = 0.00,3/3 = 1.00
+54,59,2,GGA,G,GAA; GCA; GTA,"E, A, V","A, E, V",0/3 = 0.00,3/3 = 1.00
+54,59,3,GGA,G,GGC; GGG; GGT,"G, G, G",,3/3 = 1.00,0/3 = 0.00
+55,60,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+55,60,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+55,60,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+56,61,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+56,61,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+56,61,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+57,62,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+57,62,2,TTA,L,TAA; TCA; TGA,"Stop, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+57,62,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+58,63,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+58,63,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+58,63,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+59,64,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+59,64,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+59,64,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+60,65,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.00,3/3 = 1.00
+60,65,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.00,3/3 = 1.00
+60,65,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.67,1/3 = 0.33
+61,66,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+61,66,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+61,66,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+62,67,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.00,3/3 = 1.00
+62,67,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.00,3/3 = 1.00
+62,67,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.67,1/3 = 0.33
+63,68,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+63,68,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+63,68,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+64,69,1,TGT,C,AGT; CGT; GGT,"S, R, G","G, R, S",0/3 = 0.00,3/3 = 1.00
+64,69,2,TGT,C,TAT; TCT; TTT,"Y, S, F","F, S, Y",0/3 = 0.00,3/3 = 1.00
+64,69,3,TGT,C,TGA; TGC; TGG,"W, C, W",W,1/3 = 0.33,2/3 = 0.67
+65,70,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+65,70,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+65,70,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+66,71,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+66,71,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+66,71,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+67,72,1,TCA,S,ACA; CCA; GCA,"T, P, A","A, P, T",0/3 = 0.00,3/3 = 1.00
+67,72,2,TCA,S,TAA; TGA; TTA,"Stop, W, L","L, W",0/3 = 0.00,3/3 = 1.00
+67,72,3,TCA,S,TCC; TCG; TCT,"S, S, S",,3/3 = 1.00,0/3 = 0.00
+68,73,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+68,73,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+68,73,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+69,74,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.00,3/3 = 1.00
+69,74,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.00,3/3 = 1.00
+69,74,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.67,1/3 = 0.33
+70,75,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+70,75,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+70,75,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+71,76,1,GCA,A,ACA; CCA; TCA,"T, P, S","P, S, T",0/3 = 0.00,3/3 = 1.00
+71,76,2,GCA,A,GAA; GGA; GTA,"E, G, V","E, G, V",0/3 = 0.00,3/3 = 1.00
+71,76,3,GCA,A,GCC; GCG; GCT,"A, A, A",,3/3 = 1.00,0/3 = 0.00
+72,77,1,GGT,G,AGT; CGT; TGT,"S, R, C","C, R, S",0/3 = 0.00,3/3 = 1.00
+72,77,2,GGT,G,GAT; GCT; GTT,"D, A, V","A, D, V",0/3 = 0.00,3/3 = 1.00
+72,77,3,GGT,G,GGA; GGC; GGG,"G, G, G",,3/3 = 1.00,0/3 = 0.00
+73,78,1,GAA,E,AAA; CAA; TAA,"K, Q, Stop","K, Q",0/3 = 0.00,3/3 = 1.00
+73,78,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+73,78,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.33,2/3 = 0.67
+74,79,1,TTG,L,ATG; CTG; GTG,"M, L, V","M, V",1/3 = 0.33,2/3 = 0.67
+74,79,2,TTG,L,TAG; TCG; TGG,"Stop, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+74,79,3,TTG,L,TTA; TTC; TTT,"L, F, F",F,1/3 = 0.33,2/3 = 0.67
+75,80,1,TGT,C,AGT; CGT; GGT,"S, R, G","G, R, S",0/3 = 0.00,3/3 = 1.00
+75,80,2,TGT,C,TAT; TCT; TTT,"Y, S, F","F, S, Y",0/3 = 0.00,3/3 = 1.00
+75,80,3,TGT,C,TGA; TGC; TGG,"W, C, W",W,1/3 = 0.33,2/3 = 0.67
+76,81,1,CAT,H,AAT; GAT; TAT,"N, D, Y","D, N, Y",0/3 = 0.00,3/3 = 1.00
+76,81,2,CAT,H,CCT; CGT; CTT,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+76,81,3,CAT,H,CAA; CAC; CAG,"Q, H, Q",Q,1/3 = 0.33,2/3 = 0.67
+77,82,1,ACT,T,CCT; GCT; TCT,"P, A, S","A, P, S",0/3 = 0.00,3/3 = 1.00
+77,82,2,ACT,T,AAT; AGT; ATT,"N, S, I","I, N, S",0/3 = 0.00,3/3 = 1.00
+77,82,3,ACT,T,ACA; ACC; ACG,"T, T, T",,3/3 = 1.00,0/3 = 0.00
+78,83,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.33,2/3 = 0.67
+78,83,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.00,3/3 = 1.00
+78,83,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.33,2/3 = 0.67
+79,84,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+79,84,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+79,84,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+80,85,1,CCA,P,ACA; GCA; TCA,"T, A, S","A, S, T",0/3 = 0.00,3/3 = 1.00
+80,85,2,CCA,P,CAA; CGA; CTA,"Q, R, L","L, Q, R",0/3 = 0.00,3/3 = 1.00
+80,85,3,CCA,P,CCC; CCG; CCT,"P, P, P",,3/3 = 1.00,0/3 = 0.00
+81,86,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+81,86,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+81,86,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+82,87,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+82,87,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+82,87,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+83,88,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+83,88,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+83,88,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+84,89,1,CCA,P,ACA; GCA; TCA,"T, A, S","A, S, T",0/3 = 0.00,3/3 = 1.00
+84,89,2,CCA,P,CAA; CGA; CTA,"Q, R, L","L, Q, R",0/3 = 0.00,3/3 = 1.00
+84,89,3,CCA,P,CCC; CCG; CCT,"P, P, P",,3/3 = 1.00,0/3 = 0.00
+85,90,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.00,3/3 = 1.00
+85,90,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.00,3/3 = 1.00
+85,90,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.67,1/3 = 0.33
+86,91,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+86,91,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+86,91,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+87,92,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+87,92,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+87,92,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+88,93,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+88,93,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+88,93,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+89,94,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+89,94,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+89,94,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+90,95,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop","E, Q",0/3 = 0.00,3/3 = 1.00
+90,95,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+90,95,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67

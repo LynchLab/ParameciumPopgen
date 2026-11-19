@@ -1,0 +1,352 @@
+Species,Gene,Codon #,Alignment Codon #,Position in Codon,Original Codon,Original AA,Mutated Codons,Mutated AAs,Changed AAs,Synonymous Fraction,Non-synonymous Fraction
+multi,orfL,1,4,1,AAC,N,CAC; GAC; TAC,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,1,4,2,AAC,N,ACC; AGC; ATC,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,1,4,3,AAC,N,AAA; AAG; AAT,"K, K, N",K,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,2,10,1,ACT,T,CCT; GCT; TCT,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,2,10,2,ACT,T,AAT; AGT; ATT,"N, S, I","I, N, S",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,2,10,3,ACT,T,ACA; ACC; ACG,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+multi,orfL,3,11,1,ACA,T,CCA; GCA; TCA,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,3,11,2,ACA,T,AAA; AGA; ATA,"K, R, I","I, K, R",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,3,11,3,ACA,T,ACC; ACG; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+multi,orfL,4,12,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,4,12,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,4,12,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,5,13,1,ACA,T,CCA; GCA; TCA,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,5,13,2,ACA,T,AAA; AGA; ATA,"K, R, I","I, K, R",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,5,13,3,ACA,T,ACC; ACG; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+multi,orfL,6,14,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,6,14,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,6,14,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,7,17,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,7,17,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,7,17,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,8,18,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,8,18,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,8,18,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,9,19,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,9,19,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,9,19,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,10,22,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,10,22,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,10,22,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,11,24,1,TGT,C,AGT; CGT; GGT,"S, R, G","G, R, S",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,11,24,2,TGT,C,TAT; TCT; TTT,"Y, S, F","F, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,11,24,3,TGT,C,TGA; TGC; TGG,"W, C, W",W,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,12,26,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,12,26,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,12,26,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,13,27,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,13,27,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,13,27,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,14,31,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,14,31,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,14,31,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,15,35,1,AGT,S,CGT; GGT; TGT,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,15,35,2,AGT,S,AAT; ACT; ATT,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,15,35,3,AGT,S,AGA; AGC; AGG,"R, S, R",R,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,16,37,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,16,37,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,16,37,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,17,38,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,17,38,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,17,38,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,18,40,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,18,40,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,18,40,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,19,42,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,19,42,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,19,42,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,20,43,1,TAC,Y,AAC; CAC; GAC,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,20,43,2,TAC,Y,TCC; TGC; TTC,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,20,43,3,TAC,Y,TAA; TAG; TAT,"Stop/NA, Stop/NA, Y",,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,21,44,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,21,44,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,21,44,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,22,46,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,22,46,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,22,46,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,23,47,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,23,47,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,23,47,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,24,48,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,24,48,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,24,48,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,25,49,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,25,49,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,25,49,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,26,52,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,26,52,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,26,52,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,27,54,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,27,54,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,27,54,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,28,56,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,28,56,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,28,56,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,29,58,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,29,58,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,29,58,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,30,60,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,30,60,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,30,60,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,31,61,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,31,61,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,31,61,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,32,62,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,32,62,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,32,62,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,33,65,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,33,65,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,33,65,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,34,68,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,34,68,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,34,68,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,35,69,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,35,69,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,35,69,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,36,70,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,36,70,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,36,70,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,37,71,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,37,71,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,37,71,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,38,72,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,38,72,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,38,72,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,39,74,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,39,74,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,39,74,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,40,75,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,40,75,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,40,75,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,41,76,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,41,76,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,41,76,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,42,80,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,42,80,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,42,80,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,43,83,1,GAT,D,AAT; CAT; TAT,"N, H, Y","H, N, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,43,83,2,GAT,D,GCT; GGT; GTT,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,43,83,3,GAT,D,GAA; GAC; GAG,"E, D, E",E,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,44,84,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,44,84,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,44,84,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,45,88,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,45,88,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,45,88,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,46,89,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,46,89,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,46,89,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,47,90,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,47,90,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,47,90,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,48,94,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,48,94,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,48,94,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,49,95,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,49,95,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,49,95,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,50,96,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,50,96,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,50,96,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,51,97,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,51,97,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,51,97,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,52,98,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,52,98,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,52,98,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,53,99,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,53,99,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,53,99,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,54,100,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,54,100,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,54,100,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,55,101,1,GAT,D,AAT; CAT; TAT,"N, H, Y","H, N, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,55,101,2,GAT,D,GCT; GGT; GTT,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,55,101,3,GAT,D,GAA; GAC; GAG,"E, D, E",E,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,56,102,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,56,102,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,56,102,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,57,104,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,57,104,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,57,104,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,58,105,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,58,105,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,58,105,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,59,106,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,59,106,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,59,106,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,60,107,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,60,107,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,60,107,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,61,108,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,61,108,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,61,108,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,62,109,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,62,109,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,62,109,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,63,112,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,63,112,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,63,112,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,64,114,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,64,114,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,64,114,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+multi,orfL,65,115,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,65,115,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,65,115,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,66,117,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,66,117,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,66,117,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,67,118,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,67,118,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,67,118,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,68,121,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,68,121,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,68,121,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,69,124,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,69,124,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,69,124,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,70,125,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,70,125,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,70,125,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,71,128,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,71,128,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,71,128,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,72,131,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,72,131,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,72,131,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,73,132,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,73,132,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,73,132,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,74,133,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,74,133,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,74,133,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,75,135,1,ACT,T,CCT; GCT; TCT,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,75,135,2,ACT,T,AAT; AGT; ATT,"N, S, I","I, N, S",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,75,135,3,ACT,T,ACA; ACC; ACG,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+multi,orfL,76,136,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,76,136,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,76,136,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,77,137,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,77,137,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,77,137,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,78,138,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,78,138,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,78,138,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,79,139,1,TAC,Y,AAC; CAC; GAC,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,79,139,2,TAC,Y,TCC; TGC; TTC,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,79,139,3,TAC,Y,TAA; TAG; TAT,"Stop/NA, Stop/NA, Y",,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,80,140,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,80,140,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,80,140,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,81,142,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,81,142,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,81,142,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,82,143,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,82,143,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,82,143,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,83,146,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,83,146,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,83,146,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,84,147,1,AGT,S,CGT; GGT; TGT,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,84,147,2,AGT,S,AAT; ACT; ATT,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,84,147,3,AGT,S,AGA; AGC; AGG,"R, S, R",R,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,85,148,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,85,148,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,85,148,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+multi,orfL,86,149,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,86,149,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,86,149,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+multi,orfL,87,150,1,TGT,C,AGT; CGT; GGT,"S, R, G","G, R, S",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,87,150,2,TGT,C,TAT; TCT; TTT,"Y, S, F","F, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,87,150,3,TGT,C,TGA; TGC; TGG,"W, C, W",W,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,88,152,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,88,152,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,88,152,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,89,158,1,GAT,D,AAT; CAT; TAT,"N, H, Y","H, N, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,89,158,2,GAT,D,GCT; GGT; GTT,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,89,158,3,GAT,D,GAA; GAC; GAG,"E, D, E",E,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,90,159,1,AAC,N,CAC; GAC; TAC,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,90,159,2,AAC,N,ACC; AGC; ATC,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,90,159,3,AAC,N,AAA; AAG; AAT,"K, K, N",K,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,91,160,1,AAC,N,CAC; GAC; TAC,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,91,160,2,AAC,N,ACC; AGC; ATC,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,91,160,3,AAC,N,AAA; AAG; AAT,"K, K, N",K,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,92,161,1,ATG,M,CTG; GTG; TTG,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,92,161,2,ATG,M,AAG; ACG; AGG,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,92,161,3,ATG,M,ATA; ATC; ATT,"I, I, I",I,0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,93,163,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,93,163,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,93,163,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,94,164,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,94,164,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,94,164,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+multi,orfL,95,165,1,CAA,Q,AAA; GAA; TAA,"K, E, Stop/NA","E, K",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,95,165,2,CAA,Q,CCA; CGA; CTA,"P, R, L","L, P, R",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,95,165,3,CAA,Q,CAC; CAG; CAT,"H, Q, H",H,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,96,166,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,96,166,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,96,166,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,97,168,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,97,168,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,97,168,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,98,169,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,98,169,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,98,169,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,99,170,1,GCT,A,ACT; CCT; TCT,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,99,170,2,GCT,A,GAT; GGT; GTT,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,99,170,3,GCT,A,GCA; GCC; GCG,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+multi,orfL,100,173,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,100,173,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,100,173,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,101,174,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,101,174,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,101,174,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,102,175,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,102,175,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,102,175,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,103,176,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,103,176,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,103,176,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,104,177,1,GAA,E,AAA; CAA; TAA,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,104,177,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,104,177,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,105,178,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,105,178,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,105,178,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,106,179,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,106,179,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,106,179,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+multi,orfL,107,181,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,107,181,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,107,181,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.666667,1/3 = 0.333333
+multi,orfL,108,182,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,108,182,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,108,182,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,109,183,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,109,183,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,109,183,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,110,184,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,110,184,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,110,184,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,111,185,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,111,185,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,111,185,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,112,186,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,112,186,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,112,186,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,113,187,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,113,187,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,113,187,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,114,188,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,114,188,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,114,188,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,115,189,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,115,189,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,115,189,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,116,190,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,116,190,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,116,190,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+multi,orfL,117,191,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,117,191,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+multi,orfL,117,191,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667

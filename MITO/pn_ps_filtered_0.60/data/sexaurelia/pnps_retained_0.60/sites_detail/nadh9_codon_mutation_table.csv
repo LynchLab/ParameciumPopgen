@@ -1,0 +1,517 @@
+Species,Gene,Codon #,Alignment Codon #,Position in Codon,Original Codon,Original AA,Mutated Codons,Mutated AAs,Changed AAs,Synonymous Fraction,Non-synonymous Fraction
+sexaurelia,nadh9,1,14,1,GTA,V,ATA; CTA; TTA,"I, L, L","I, L",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,1,14,2,GTA,V,GAA; GCA; GGA,"E, A, G","A, E, G",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,1,14,3,GTA,V,GTC; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,2,15,1,TGG,W,AGG; CGG; GGG,"R, R, G","G, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,2,15,2,TGG,W,TAG; TCG; TTG,"Stop/NA, S, L","L, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,2,15,3,TGG,W,TGA; TGC; TGT,"W, C, C",C,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,3,18,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,3,18,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,3,18,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.666667,1/3 = 0.333333
+sexaurelia,nadh9,4,19,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,4,19,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,4,19,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,5,20,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,5,20,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,5,20,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,6,21,1,GAA,E,AAA; CAA; TAA,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,6,21,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,6,21,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,7,22,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,7,22,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,7,22,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,8,23,1,ACC,T,CCC; GCC; TCC,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,8,23,2,ACC,T,AAC; AGC; ATC,"N, S, I","I, N, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,8,23,3,ACC,T,ACA; ACG; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,9,24,1,CAG,Q,AAG; GAG; TAG,"K, E, Stop/NA","E, K",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,9,24,2,CAG,Q,CCG; CGG; CTG,"P, R, L","L, P, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,9,24,3,CAG,Q,CAA; CAC; CAT,"Q, H, H",H,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,10,25,1,GTG,V,ATG; CTG; TTG,"M, L, L","L, M",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,10,25,2,GTG,V,GAG; GCG; GGG,"E, A, G","A, E, G",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,10,25,3,GTG,V,GTA; GTC; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,11,26,1,TTG,L,ATG; CTG; GTG,"M, L, V","M, V",1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,11,26,2,TTG,L,TAG; TCG; TGG,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,11,26,3,TTG,L,TTA; TTC; TTT,"L, F, F",F,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,12,27,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,12,27,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,12,27,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,13,28,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,13,28,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,13,28,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,14,29,1,ACT,T,CCT; GCT; TCT,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,14,29,2,ACT,T,AAT; AGT; ATT,"N, S, I","I, N, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,14,29,3,ACT,T,ACA; ACC; ACG,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,15,30,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,15,30,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,15,30,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,16,31,1,GCT,A,ACT; CCT; TCT,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,16,31,2,GCT,A,GAT; GGT; GTT,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,16,31,3,GCT,A,GCA; GCC; GCG,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,17,32,1,TCA,S,ACA; CCA; GCA,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,17,32,2,TCA,S,TAA; TGA; TTA,"Stop/NA, W, L","L, W",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,17,32,3,TCA,S,TCC; TCG; TCT,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,18,33,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,18,33,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,18,33,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,19,34,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,19,34,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,19,34,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,20,35,1,AGC,S,CGC; GGC; TGC,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,20,35,2,AGC,S,AAC; ACC; ATC,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,20,35,3,AGC,S,AGA; AGG; AGT,"R, R, S",R,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,21,36,1,CTT,L,ATT; GTT; TTT,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,21,36,2,CTT,L,CAT; CCT; CGT,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,21,36,3,CTT,L,CTA; CTC; CTG,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,22,39,1,GCC,A,ACC; CCC; TCC,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,22,39,2,GCC,A,GAC; GGC; GTC,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,22,39,3,GCC,A,GCA; GCG; GCT,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,23,42,1,GCC,A,ACC; CCC; TCC,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,23,42,2,GCC,A,GAC; GGC; GTC,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,23,42,3,GCC,A,GCA; GCG; GCT,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,24,44,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,24,44,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,24,44,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,25,45,1,TGT,C,AGT; CGT; GGT,"S, R, G","G, R, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,25,45,2,TGT,C,TAT; TCT; TTT,"Y, S, F","F, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,25,45,3,TGT,C,TGA; TGC; TGG,"W, C, W",W,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,26,48,1,GGG,G,AGG; CGG; TGG,"R, R, W","R, W",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,26,48,2,GGG,G,GAG; GCG; GTG,"E, A, V","A, E, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,26,48,3,GGG,G,GGA; GGC; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,27,50,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,27,50,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,27,50,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,28,51,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,28,51,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,28,51,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,29,53,1,AAG,K,CAG; GAG; TAG,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,29,53,2,AAG,K,ACG; AGG; ATG,"T, R, M","M, R, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,29,53,3,AAG,K,AAA; AAC; AAT,"K, N, N",N,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,30,56,1,AAG,K,CAG; GAG; TAG,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,30,56,2,AAG,K,ACG; AGG; ATG,"T, R, M","M, R, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,30,56,3,AAG,K,AAA; AAC; AAT,"K, N, N",N,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,31,57,1,TAC,Y,AAC; CAC; GAC,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,31,57,2,TAC,Y,TCC; TGC; TTC,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,31,57,3,TAC,Y,TAA; TAG; TAT,"Stop/NA, Stop/NA, Y",,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,32,58,1,TAC,Y,AAC; CAC; GAC,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,32,58,2,TAC,Y,TCC; TGC; TTC,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,32,58,3,TAC,Y,TAA; TAG; TAT,"Stop/NA, Stop/NA, Y",,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,33,59,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,33,59,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,33,59,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,34,60,1,GGG,G,AGG; CGG; TGG,"R, R, W","R, W",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,34,60,2,GGG,G,GAG; GCG; GTG,"E, A, V","A, E, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,34,60,3,GGG,G,GGA; GGC; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,35,61,1,TTC,F,ATC; CTC; GTC,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,35,61,2,TTC,F,TAC; TCC; TGC,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,35,61,3,TTC,F,TTA; TTG; TTT,"L, L, F",L,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,36,62,1,CCC,P,ACC; GCC; TCC,"T, A, S","A, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,36,62,2,CCC,P,CAC; CGC; CTC,"H, R, L","H, L, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,36,62,3,CCC,P,CCA; CCG; CCT,"P, P, P",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,37,63,1,ATG,M,CTG; GTG; TTG,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,37,63,2,ATG,M,AAG; ACG; AGG,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,37,63,3,ATG,M,ATA; ATC; ATT,"I, I, I",I,0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,38,64,1,GCC,A,ACC; CCC; TCC,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,38,64,2,GCC,A,GAC; GGC; GTC,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,38,64,3,GCC,A,GCA; GCG; GCT,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,39,65,1,CTT,L,ATT; GTT; TTT,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,39,65,2,CTT,L,CAT; CCT; CGT,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,39,65,3,CTT,L,CTA; CTC; CTG,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,40,66,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,40,66,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,40,66,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,41,67,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,41,67,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,41,67,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,42,68,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,42,68,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,42,68,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,43,69,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,43,69,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,43,69,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,44,70,1,GAG,E,AAG; CAG; TAG,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,44,70,2,GAG,E,GCG; GGG; GTG,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,44,70,3,GAG,E,GAA; GAC; GAT,"E, D, D",D,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,45,71,1,AAG,K,CAG; GAG; TAG,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,45,71,2,AAG,K,ACG; AGG; ATG,"T, R, M","M, R, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,45,71,3,AAG,K,AAA; AAC; AAT,"K, N, N",N,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,46,72,1,CTA,L,ATA; GTA; TTA,"I, V, L","I, V",1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,46,72,2,CTA,L,CAA; CCA; CGA,"Q, P, R","P, Q, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,46,72,3,CTA,L,CTC; CTG; CTT,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,47,73,1,AAC,N,CAC; GAC; TAC,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,47,73,2,AAC,N,ACC; AGC; ATC,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,47,73,3,AAC,N,AAA; AAG; AAT,"K, K, N",K,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,48,74,1,TTC,F,ATC; CTC; GTC,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,48,74,2,TTC,F,TAC; TCC; TGC,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,48,74,3,TTC,F,TTA; TTG; TTT,"L, L, F",L,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,49,76,1,TAC,Y,AAC; CAC; GAC,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,49,76,2,TAC,Y,TCC; TGC; TTC,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,49,76,3,TAC,Y,TAA; TAG; TAT,"Stop/NA, Stop/NA, Y",,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,50,78,1,ACC,T,CCC; GCC; TCC,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,50,78,2,ACC,T,AAC; AGC; ATC,"N, S, I","I, N, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,50,78,3,ACC,T,ACA; ACG; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,51,79,1,TCA,S,ACA; CCA; GCA,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,51,79,2,TCA,S,TAA; TGA; TTA,"Stop/NA, W, L","L, W",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,51,79,3,TCA,S,TCC; TCG; TCT,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,52,80,1,ACC,T,CCC; GCC; TCC,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,52,80,2,ACC,T,AAC; AGC; ATC,"N, S, I","I, N, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,52,80,3,ACC,T,ACA; ACG; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,53,82,1,GTC,V,ATC; CTC; TTC,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,53,82,2,GTC,V,GAC; GCC; GGC,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,53,82,3,GTC,V,GTA; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,54,83,1,AAC,N,CAC; GAC; TAC,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,54,83,2,AAC,N,ACC; AGC; ATC,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,54,83,3,AAC,N,AAA; AAG; AAT,"K, K, N",K,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,55,84,1,CCT,P,ACT; GCT; TCT,"T, A, S","A, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,55,84,2,CCT,P,CAT; CGT; CTT,"H, R, L","H, L, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,55,84,3,CCT,P,CCA; CCC; CCG,"P, P, P",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,56,85,1,AAC,N,CAC; GAC; TAC,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,56,85,2,AAC,N,ACC; AGC; ATC,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,56,85,3,AAC,N,AAA; AAG; AAT,"K, K, N",K,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,57,86,1,CAT,H,AAT; GAT; TAT,"N, D, Y","D, N, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,57,86,2,CAT,H,CCT; CGT; CTT,"P, R, L","L, P, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,57,86,3,CAT,H,CAA; CAC; CAG,"Q, H, Q",Q,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,58,87,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,58,87,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,58,87,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,59,88,1,GTC,V,ATC; CTC; TTC,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,59,88,2,GTC,V,GAC; GCC; GGC,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,59,88,3,GTC,V,GTA; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,60,89,1,TGC,C,AGC; CGC; GGC,"S, R, G","G, R, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,60,89,2,TGC,C,TAC; TCC; TTC,"Y, S, F","F, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,60,89,3,TGC,C,TGA; TGG; TGT,"W, W, C",W,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,61,90,1,GTC,V,ATC; CTC; TTC,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,61,90,2,GTC,V,GAC; GCC; GGC,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,61,90,3,GTC,V,GTA; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,62,91,1,CTC,L,ATC; GTC; TTC,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,62,91,2,CTC,L,CAC; CCC; CGC,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,62,91,3,CTC,L,CTA; CTG; CTT,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,63,92,1,CCC,P,ACC; GCC; TCC,"T, A, S","A, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,63,92,2,CCC,P,CAC; CGC; CTC,"H, R, L","H, L, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,63,92,3,CCC,P,CCA; CCG; CCT,"P, P, P",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,64,93,1,GTC,V,ATC; CTC; TTC,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,64,93,2,GTC,V,GAC; GCC; GGC,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,64,93,3,GTC,V,GTA; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,65,95,1,TCA,S,ACA; CCA; GCA,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,65,95,2,TCA,S,TAA; TGA; TTA,"Stop/NA, W, L","L, W",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,65,95,3,TCA,S,TCC; TCG; TCT,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,66,96,1,AGC,S,CGC; GGC; TGC,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,66,96,2,AGC,S,AAC; ACC; ATC,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,66,96,3,AGC,S,AGA; AGG; AGT,"R, R, S",R,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,67,97,1,CAG,Q,AAG; GAG; TAG,"K, E, Stop/NA","E, K",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,67,97,2,CAG,Q,CCG; CGG; CTG,"P, R, L","L, P, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,67,97,3,CAG,Q,CAA; CAC; CAT,"Q, H, H",H,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,68,98,1,GCT,A,ACT; CCT; TCT,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,68,98,2,GCT,A,GAT; GGT; GTT,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,68,98,3,GCT,A,GCA; GCC; GCG,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,69,101,1,AGC,S,CGC; GGC; TGC,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,69,101,2,AGC,S,AAC; ACC; ATC,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,69,101,3,AGC,S,AGA; AGG; AGT,"R, R, S",R,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,70,102,1,ATC,I,CTC; GTC; TTC,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,70,102,2,ATC,I,AAC; ACC; AGC,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,70,102,3,ATC,I,ATA; ATG; ATT,"I, M, I",M,2/3 = 0.666667,1/3 = 0.333333
+sexaurelia,nadh9,71,103,1,TTG,L,ATG; CTG; GTG,"M, L, V","M, V",1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,71,103,2,TTG,L,TAG; TCG; TGG,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,71,103,3,TTG,L,TTA; TTC; TTT,"L, F, F",F,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,72,104,1,AGT,S,CGT; GGT; TGT,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,72,104,2,AGT,S,AAT; ACT; ATT,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,72,104,3,AGT,S,AGA; AGC; AGG,"R, S, R",R,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,73,105,1,AGC,S,CGC; GGC; TGC,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,73,105,2,AGC,S,AAC; ACC; ATC,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,73,105,3,AGC,S,AGA; AGG; AGT,"R, R, S",R,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,74,106,1,GAG,E,AAG; CAG; TAG,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,74,106,2,GAG,E,GCG; GGG; GTG,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,74,106,3,GAG,E,GAA; GAC; GAT,"E, D, D",D,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,75,107,1,GTC,V,ATC; CTC; TTC,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,75,107,2,GTC,V,GAC; GCC; GGC,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,75,107,3,GTC,V,GTA; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,76,108,1,TTC,F,ATC; CTC; GTC,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,76,108,2,TTC,F,TAC; TCC; TGC,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,76,108,3,TTC,F,TTA; TTG; TTT,"L, L, F",L,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,77,109,1,CTC,L,ATC; GTC; TTC,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,77,109,2,CTC,L,CAC; CCC; CGC,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,77,109,3,CTC,L,CTA; CTG; CTT,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,78,110,1,GGC,G,AGC; CGC; TGC,"S, R, C","C, R, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,78,110,2,GGC,G,GAC; GCC; GTC,"D, A, V","A, D, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,78,110,3,GGC,G,GGA; GGG; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,79,111,1,AAG,K,CAG; GAG; TAG,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,79,111,2,AAG,K,ACG; AGG; ATG,"T, R, M","M, R, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,79,111,3,AAG,K,AAA; AAC; AAT,"K, N, N",N,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,80,112,1,TCC,S,ACC; CCC; GCC,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,80,112,2,TCC,S,TAC; TGC; TTC,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,80,112,3,TCC,S,TCA; TCG; TCT,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,81,113,1,CAG,Q,AAG; GAG; TAG,"K, E, Stop/NA","E, K",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,81,113,2,CAG,Q,CCG; CGG; CTG,"P, R, L","L, P, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,81,113,3,CAG,Q,CAA; CAC; CAT,"Q, H, H",H,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,82,115,1,GTG,V,ATG; CTG; TTG,"M, L, L","L, M",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,82,115,2,GTG,V,GAG; GCG; GGG,"E, A, G","A, E, G",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,82,115,3,GTG,V,GTA; GTC; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,83,116,1,GAG,E,AAG; CAG; TAG,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,83,116,2,GAG,E,GCG; GGG; GTG,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,83,116,3,GAG,E,GAA; GAC; GAT,"E, D, D",D,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,84,117,1,GCC,A,ACC; CCC; TCC,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,84,117,2,GCC,A,GAC; GGC; GTC,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,84,117,3,GCC,A,GCA; GCG; GCT,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,85,119,1,GCC,A,ACC; CCC; TCC,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,85,119,2,GCC,A,GAC; GGC; GTC,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,85,119,3,GCC,A,GCA; GCG; GCT,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,86,122,1,TTG,L,ATG; CTG; GTG,"M, L, V","M, V",1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,86,122,2,TTG,L,TAG; TCG; TGG,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,86,122,3,TTG,L,TTA; TTC; TTT,"L, F, F",F,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,87,123,1,ACG,T,CCG; GCG; TCG,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,87,123,2,ACG,T,AAG; AGG; ATG,"K, R, M","K, M, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,87,123,3,ACG,T,ACA; ACC; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,88,124,1,GCC,A,ACC; CCC; TCC,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,88,124,2,GCC,A,GAC; GGC; GTC,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,88,124,3,GCC,A,GCA; GCG; GCT,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,89,127,1,GTC,V,ATC; CTC; TTC,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,89,127,2,GTC,V,GAC; GCC; GGC,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,89,127,3,GTC,V,GTA; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,90,128,1,TCG,S,ACG; CCG; GCG,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,90,128,2,TCG,S,TAG; TGG; TTG,"Stop/NA, W, L","L, W",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,90,128,3,TCG,S,TCA; TCC; TCT,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,91,129,1,GCC,A,ACC; CCC; TCC,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,91,129,2,GCC,A,GAC; GGC; GTC,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,91,129,3,GCC,A,GCA; GCG; GCT,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,92,130,1,GGG,G,AGG; CGG; TGG,"R, R, W","R, W",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,92,130,2,GGG,G,GAG; GCG; GTG,"E, A, V","A, E, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,92,130,3,GGG,G,GGA; GGC; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,93,131,1,GAC,D,AAC; CAC; TAC,"N, H, Y","H, N, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,93,131,2,GAC,D,GCC; GGC; GTC,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,93,131,3,GAC,D,GAA; GAG; GAT,"E, E, D",E,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,94,132,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,94,132,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,94,132,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,95,133,1,CTT,L,ATT; GTT; TTT,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,95,133,2,CTT,L,CAT; CCT; CGT,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,95,133,3,CTT,L,CTA; CTC; CTG,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,96,134,1,GTC,V,ATC; CTC; TTC,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,96,134,2,GTC,V,GAC; GCC; GGC,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,96,134,3,GTC,V,GTA; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,97,135,1,TTC,F,ATC; CTC; GTC,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,97,135,2,TTC,F,TAC; TCC; TGC,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,97,135,3,TTC,F,TTA; TTG; TTT,"L, L, F",L,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,98,137,1,AGG,R,CGG; GGG; TGG,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,98,137,2,AGG,R,AAG; ACG; ATG,"K, T, M","K, M, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,98,137,3,AGG,R,AGA; AGC; AGT,"R, S, S",S,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,99,138,1,GAC,D,AAC; CAC; TAC,"N, H, Y","H, N, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,99,138,2,GAC,D,GCC; GGC; GTC,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,99,138,3,GAC,D,GAA; GAG; GAT,"E, E, D",E,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,100,139,1,AAC,N,CAC; GAC; TAC,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,100,139,2,AAC,N,ACC; AGC; ATC,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,100,139,3,AAC,N,AAA; AAG; AAT,"K, K, N",K,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,101,140,1,GGC,G,AGC; CGC; TGC,"S, R, C","C, R, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,101,140,2,GGC,G,GAC; GCC; GTC,"D, A, V","A, D, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,101,140,3,GGC,G,GGA; GGG; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,102,141,1,ATC,I,CTC; GTC; TTC,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,102,141,2,ATC,I,AAC; ACC; AGC,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,102,141,3,ATC,I,ATA; ATG; ATT,"I, M, I",M,2/3 = 0.666667,1/3 = 0.333333
+sexaurelia,nadh9,103,143,1,CTT,L,ATT; GTT; TTT,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,103,143,2,CTT,L,CAT; CCT; CGT,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,103,143,3,CTT,L,CTA; CTC; CTG,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,104,144,1,AGC,S,CGC; GGC; TGC,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,104,144,2,AGC,S,AAC; ACC; ATC,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,104,144,3,AGC,S,AGA; AGG; AGT,"R, R, S",R,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,105,146,1,AGC,S,CGC; GGC; TGC,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,105,146,2,AGC,S,AAC; ACC; ATC,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,105,146,3,AGC,S,AGA; AGG; AGT,"R, R, S",R,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,106,149,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,106,149,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,106,149,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,107,150,1,TTC,F,ATC; CTC; GTC,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,107,150,2,TTC,F,TAC; TCC; TGC,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,107,150,3,TTC,F,TTA; TTG; TTT,"L, L, F",L,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,108,154,1,AAG,K,CAG; GAG; TAG,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,108,154,2,AAG,K,ACG; AGG; ATG,"T, R, M","M, R, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,108,154,3,AAG,K,AAA; AAC; AAT,"K, N, N",N,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,109,155,1,CGC,R,AGC; GGC; TGC,"S, G, C","C, G, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,109,155,2,CGC,R,CAC; CCC; CTC,"H, P, L","H, L, P",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,109,155,3,CGC,R,CGA; CGG; CGT,"R, R, R",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,110,156,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,110,156,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,110,156,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.666667,1/3 = 0.333333
+sexaurelia,nadh9,111,157,1,ACC,T,CCC; GCC; TCC,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,111,157,2,ACC,T,AAC; AGC; ATC,"N, S, I","I, N, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,111,157,3,ACC,T,ACA; ACG; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,112,158,1,TTC,F,ATC; CTC; GTC,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,112,158,2,TTC,F,TAC; TCC; TGC,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,112,158,3,TTC,F,TTA; TTG; TTT,"L, L, F",L,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,113,161,1,CAC,H,AAC; GAC; TAC,"N, D, Y","D, N, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,113,161,2,CAC,H,CCC; CGC; CTC,"P, R, L","L, P, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,113,161,3,CAC,H,CAA; CAG; CAT,"Q, Q, H",Q,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,114,162,1,GGG,G,AGG; CGG; TGG,"R, R, W","R, W",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,114,162,2,GGG,G,GAG; GCG; GTG,"E, A, V","A, E, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,114,162,3,GGG,G,GGA; GGC; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,115,164,1,GAG,E,AAG; CAG; TAG,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,115,164,2,GAG,E,GCG; GGG; GTG,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,115,164,3,GAG,E,GAA; GAC; GAT,"E, D, D",D,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,116,165,1,AAG,K,CAG; GAG; TAG,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,116,165,2,AAG,K,ACG; AGG; ATG,"T, R, M","M, R, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,116,165,3,AAG,K,AAA; AAC; AAT,"K, N, N",N,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,117,168,1,ACT,T,CCT; GCT; TCT,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,117,168,2,ACT,T,AAT; AGT; ATT,"N, S, I","I, N, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,117,168,3,ACT,T,ACA; ACC; ACG,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,118,171,1,TCC,S,ACC; CCC; GCC,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,118,171,2,TCC,S,TAC; TGC; TTC,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,118,171,3,TCC,S,TCA; TCG; TCT,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,119,172,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,119,172,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,119,172,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,120,174,1,AGC,S,CGC; GGC; TGC,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,120,174,2,AGC,S,AAC; ACC; ATC,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,120,174,3,AGC,S,AGA; AGG; AGT,"R, R, S",R,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,121,175,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,121,175,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,121,175,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,122,176,1,GCT,A,ACT; CCT; TCT,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,122,176,2,GCT,A,GAT; GGT; GTT,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,122,176,3,GCT,A,GCA; GCC; GCG,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,123,177,1,AAC,N,CAC; GAC; TAC,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,123,177,2,AAC,N,ACC; AGC; ATC,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,123,177,3,AAC,N,AAA; AAG; AAT,"K, K, N",K,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,124,178,1,TGG,W,AGG; CGG; GGG,"R, R, G","G, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,124,178,2,TGG,W,TAG; TCG; TTG,"Stop/NA, S, L","L, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,124,178,3,TGG,W,TGA; TGC; TGT,"W, C, C",C,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,125,180,1,GAG,E,AAG; CAG; TAG,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,125,180,2,GAG,E,GCG; GGG; GTG,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,125,180,3,GAG,E,GAA; GAC; GAT,"E, D, D",D,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,126,181,1,CGC,R,AGC; GGC; TGC,"S, G, C","C, G, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,126,181,2,CGC,R,CAC; CCC; CTC,"H, P, L","H, L, P",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,126,181,3,CGC,R,CGA; CGG; CGT,"R, R, R",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,127,182,1,GAA,E,AAA; CAA; TAA,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,127,182,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,127,182,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,128,183,1,ATC,I,CTC; GTC; TTC,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,128,183,2,ATC,I,AAC; ACC; AGC,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,128,183,3,ATC,I,ATA; ATG; ATT,"I, M, I",M,2/3 = 0.666667,1/3 = 0.333333
+sexaurelia,nadh9,129,184,1,GCA,A,ACA; CCA; TCA,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,129,184,2,GCA,A,GAA; GGA; GTA,"E, G, V","E, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,129,184,3,GCA,A,GCC; GCG; GCT,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,130,185,1,GAG,E,AAG; CAG; TAG,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,130,185,2,GAG,E,GCG; GGG; GTG,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,130,185,3,GAG,E,GAA; GAC; GAT,"E, D, D",D,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,131,186,1,ATG,M,CTG; GTG; TTG,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,131,186,2,ATG,M,AAG; ACG; AGG,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,131,186,3,ATG,M,ATA; ATC; ATT,"I, I, I",I,0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,132,187,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,132,187,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,132,187,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,133,188,1,GGG,G,AGG; CGG; TGG,"R, R, W","R, W",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,133,188,2,GGG,G,GAG; GCG; GTG,"E, A, V","A, E, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,133,188,3,GGG,G,GGA; GGC; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,134,190,1,TCG,S,ACG; CCG; GCG,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,134,190,2,TCG,S,TAG; TGG; TTG,"Stop/NA, W, L","L, W",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,134,190,3,TCG,S,TCA; TCC; TCT,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,135,194,1,AAG,K,CAG; GAG; TAG,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,135,194,2,AAG,K,ACG; AGG; ATG,"T, R, M","M, R, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,135,194,3,AAG,K,AAA; AAC; AAT,"K, N, N",N,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,136,195,1,AGG,R,CGG; GGG; TGG,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,136,195,2,AGG,R,AAG; ACG; ATG,"K, T, M","K, M, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,136,195,3,AGG,R,AGA; AGC; AGT,"R, S, S",S,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,137,196,1,GAC,D,AAC; CAC; TAC,"N, H, Y","H, N, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,137,196,2,GAC,D,GCC; GGC; GTC,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,137,196,3,GAC,D,GAA; GAG; GAT,"E, E, D",E,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,138,197,1,GGG,G,AGG; CGG; TGG,"R, R, W","R, W",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,138,197,2,GGG,G,GAG; GCG; GTG,"E, A, V","A, E, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,138,197,3,GGG,G,GGA; GGC; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,139,198,1,CGC,R,AGC; GGC; TGC,"S, G, C","C, G, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,139,198,2,CGC,R,CAC; CCC; CTC,"H, P, L","H, L, P",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,139,198,3,CGC,R,CGA; CGG; CGT,"R, R, R",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,140,199,1,AAC,N,CAC; GAC; TAC,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,140,199,2,AAC,N,ACC; AGC; ATC,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,140,199,3,AAC,N,AAA; AAG; AAT,"K, K, N",K,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,141,200,1,CTC,L,ATC; GTC; TTC,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,141,200,2,CTC,L,CAC; CCC; CGC,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,141,200,3,CTC,L,CTA; CTG; CTT,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,142,202,1,CTC,L,ATC; GTC; TTC,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,142,202,2,CTC,L,CAC; CCC; CGC,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,142,202,3,CTC,L,CTA; CTG; CTT,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,143,203,1,GAC,D,AAC; CAC; TAC,"N, H, Y","H, N, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,143,203,2,GAC,D,GCC; GGC; GTC,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,143,203,3,GAC,D,GAA; GAG; GAT,"E, E, D",E,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,144,204,1,TAC,Y,AAC; CAC; GAC,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,144,204,2,TAC,Y,TCC; TGC; TTC,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,144,204,3,TAC,Y,TAA; TAG; TAT,"Stop/NA, Stop/NA, Y",,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,145,205,1,GGA,G,AGA; CGA; TGA,"R, R, W","R, W",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,145,205,2,GGA,G,GAA; GCA; GTA,"E, A, V","A, E, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,145,205,3,GGA,G,GGC; GGG; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,146,206,1,ACC,T,CCC; GCC; TCC,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,146,206,2,ACC,T,AAC; AGC; ATC,"N, S, I","I, N, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,146,206,3,ACC,T,ACA; ACG; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,147,207,1,TCC,S,ACC; CCC; GCC,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,147,207,2,TCC,S,TAC; TGC; TTC,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,147,207,3,TCC,S,TCA; TCG; TCT,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,148,208,1,TAC,Y,AAC; CAC; GAC,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,148,208,2,TAC,Y,TCC; TGC; TTC,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,148,208,3,TAC,Y,TAA; TAG; TAT,"Stop/NA, Stop/NA, Y",,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,149,209,1,AAC,N,CAC; GAC; TAC,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,149,209,2,AAC,N,ACC; AGC; ATC,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,149,209,3,AAC,N,AAA; AAG; AAT,"K, K, N",K,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,150,210,1,CCC,P,ACC; GCC; TCC,"T, A, S","A, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,150,210,2,CCC,P,CAC; CGC; CTC,"H, R, L","H, L, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,150,210,3,CCC,P,CCA; CCG; CCT,"P, P, P",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,151,211,1,TTC,F,ATC; CTC; GTC,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,151,211,2,TTC,F,TAC; TCC; TGC,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,151,211,3,TTC,F,TTA; TTG; TTT,"L, L, F",L,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,152,212,1,CTA,L,ATA; GTA; TTA,"I, V, L","I, V",1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,152,212,2,CTA,L,CAA; CCA; CGA,"Q, P, R","P, Q, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,152,212,3,CTA,L,CTC; CTG; CTT,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,153,213,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,153,213,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,153,213,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,154,214,1,AAG,K,CAG; GAG; TAG,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,154,214,2,AAG,K,ACG; AGG; ATG,"T, R, M","M, R, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,154,214,3,AAG,K,AAA; AAC; AAT,"K, N, N",N,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,155,215,1,TTC,F,ATC; CTC; GTC,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,155,215,2,TTC,F,TAC; TCC; TGC,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,155,215,3,TTC,F,TTA; TTG; TTT,"L, L, F",L,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,156,216,1,CCC,P,ACC; GCC; TCC,"T, A, S","A, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,156,216,2,CCC,P,CAC; CGC; CTC,"H, R, L","H, L, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,156,216,3,CCC,P,CCA; CCG; CCT,"P, P, P",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,157,218,1,ACG,T,CCG; GCG; TCG,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,157,218,2,ACG,T,AAG; AGG; ATG,"K, R, M","K, M, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,157,218,3,ACG,T,ACA; ACC; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,158,219,1,GGC,G,AGC; CGC; TGC,"S, R, C","C, R, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,158,219,2,GGC,G,GAC; GCC; GTC,"D, A, V","A, D, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,158,219,3,GGC,G,GGA; GGG; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,159,220,1,CAC,H,AAC; GAC; TAC,"N, D, Y","D, N, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,159,220,2,CAC,H,CCC; CGC; CTC,"P, R, L","L, P, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,159,220,3,CAC,H,CAA; CAG; CAT,"Q, Q, H",Q,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,160,222,1,GAA,E,AAA; CAA; TAA,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,160,222,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,160,222,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,161,225,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,161,225,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,161,225,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,162,228,1,TTC,F,ATC; CTC; GTC,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,162,228,2,TTC,F,TAC; TCC; TGC,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,162,228,3,TTC,F,TTA; TTG; TTT,"L, L, F",L,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,163,230,1,AAG,K,CAG; GAG; TAG,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,163,230,2,AAG,K,ACG; AGG; ATG,"T, R, M","M, R, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,163,230,3,AAG,K,AAA; AAC; AAT,"K, N, N",N,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,164,231,1,ACG,T,CCG; GCG; TCG,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,164,231,2,ACG,T,AAG; AGG; ATG,"K, R, M","K, M, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,164,231,3,ACG,T,ACA; ACC; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,165,232,1,ACG,T,CCG; GCG; TCG,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,165,232,2,ACG,T,AAG; AGG; ATG,"K, R, M","K, M, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,165,232,3,ACG,T,ACA; ACC; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,166,234,1,TAC,Y,AAC; CAC; GAC,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,166,234,2,TAC,Y,TCC; TGC; TTC,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,166,234,3,TAC,Y,TAA; TAG; TAT,"Stop/NA, Stop/NA, Y",,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,167,236,1,CAG,Q,AAG; GAG; TAG,"K, E, Stop/NA","E, K",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,167,236,2,CAG,Q,CCG; CGG; CTG,"P, R, L","L, P, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,167,236,3,CAG,Q,CAA; CAC; CAT,"Q, H, H",H,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,168,237,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,168,237,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,168,237,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,169,239,1,AGC,S,CGC; GGC; TGC,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,169,239,2,AGC,S,AAC; ACC; ATC,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,169,239,3,AGC,S,AGA; AGG; AGT,"R, R, S",R,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,170,240,1,GTC,V,ATC; CTC; TTC,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,170,240,2,GTC,V,GAC; GCC; GGC,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,170,240,3,GTC,V,GTA; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+sexaurelia,nadh9,171,241,1,GAG,E,AAG; CAG; TAG,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,171,241,2,GAG,E,GCG; GGG; GTG,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,171,241,3,GAG,E,GAA; GAC; GAT,"E, D, D",D,1/3 = 0.333333,2/3 = 0.666667
+sexaurelia,nadh9,172,242,1,CTC,L,ATC; GTC; TTC,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,172,242,2,CTC,L,CAC; CCC; CGC,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+sexaurelia,nadh9,172,242,3,CTC,L,CTA; CTG; CTT,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000

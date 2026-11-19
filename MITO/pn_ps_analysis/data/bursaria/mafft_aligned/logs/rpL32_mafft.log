@@ -1,0 +1,61 @@
+outputhat23=16
+treein = 0
+compacttree = 0
+stacksize: -1 kb
+rescale = 1
+All-to-all alignment.
+    0 / 28 (by thread   0)    20 / 28 (by thread   2)    10 / 28 (by thread   5) tbfast-pair (aa) Version 7.525
+alg=L, model=BLOSUM62, 2.00, -0.10, +0.10, noshift, amax=0.0
+16 thread(s)
+
+outputhat23=16
+Loading 'hat3.seed' ... 
+done.
+Writing hat3 for iterative refinement
+rescale = 1
+Gap Penalty = -1.53, +0.00, +0.00
+tbutree = 1, compacttree = 0
+Constructing a UPGMA tree ... 
+    0 / 28   10 / 28   20 / 28
+done.
+
+Progressive alignment ... 
+STEP     1 /27 (thread    0) STEP     2 /27 (thread    1) STEP     3 /27 (thread    2) STEP     4 /27 (thread    3) STEP     5 /27 (thread    4) STEP     6 /27 (thread    5) STEP     7 /27 (thread    0) STEP     8 /27 (thread    6) STEP     9 /27 (thread    7) STEP    10 /27 (thread    8) STEP    11 /27 (thread    9) STEP    12 /27 (thread    1) STEP    13 /27 (thread   11) STEP    14 /27 (thread   10) STEP    15 /27 (thread   13) STEP    16 /27 (thread   14) STEP    17 /27 (thread   12) STEP    18 /27 (thread   15) STEP    19 /27 (thread    2) STEP    20 /27 (thread    3) STEP    21 /27 (thread    4) STEP    22 /27 (thread    5) STEP    23 /27 (thread    0) STEP    24 /27 (thread    6) STEP    25 /27 (thread    7) STEP    26 /27 (thread    8) STEP    27 /27 (thread    9) 
+done.
+tbfast (aa) Version 7.525
+alg=A, model=BLOSUM62, 1.53, -0.00, -0.00, noshift, amax=0.0
+16 thread(s)
+
+minimumweight = 0.000010
+autosubalignment = 0.000000
+nthread = 8
+randomseed = 0
+blosum 62 / kimura 200
+poffset = 0
+niter = 16
+sueff_global = 0.100000
+nadd = 16
+Loading 'hat3' ... done.
+rescale = 1
+
+    0 / 28   10 / 28   20 / 28
+Segment   1/  1    1-  44
+001-0000-0 (thread    8) identical     001-0001-1 (thread    8) identical     001-0002-0 (thread    8) identical     001-0003-1 (thread    8) identical     001-0004-0 (thread    8) identical     001-0005-1 (thread    8) identical     001-0006-0 (thread    8) identical     001-0007-1 (thread    8) identical     001-0008-0 (thread    8) identical     001-0009-1 (thread    8) identical     001-0010-0 (thread    8) identical     001-0011-1 (thread    8) identical     001-0012-0 (thread    8) identical     001-0013-1 (thread    8) identical     001-0014-0 (thread    8) identical     001-0015-1 (thread    8) identical     001-0016-0 (thread    8) identical     001-0017-1 (thread    8) identical     001-0018-0 (thread    8) identical     001-0019-1 (thread    8) identical     001-0020-0 (thread    8) identical     001-0021-1 (thread    8) identical     001-0022-0 (thread    8) identical     001-0023-1 (thread    8) identical     001-0024-0 (thread    8) identical     001-0025-1 (thread    8) identical     001-0026-0 (thread    8) identical     001-0027-1 (thread    8) identical     001-0028-0 (thread    8) identical     001-0029-1 (thread    8) identical     001-0030-0 (thread    8) identical     001-0031-1 (thread    8) identical     001-0032-0 (thread    8) identical     001-0033-1 (thread    8) identical     001-0034-0 (thread    8) identical     001-0035-1 (thread    8) identical     001-0036-0 (thread    8) identical     001-0037-1 (thread    8) identical     001-0038-0 (thread    8) identical     001-0039-1 (thread    8) identical     001-0040-0 (thread    8) identical     001-0041-1 (thread    8) identical     001-0042-0 (thread    8) identical     001-0043-1 (thread    8) identical     001-0044-0 (thread    8) identical     001-0045-1 (thread    8) identical     001-0046-1 (thread    8) identical     001-0047-0 (thread    1) identical     001-0047-1 (thread    4) identical     001-0048-0 (thread    2) identical     001-0050-0 (thread    5) identical     001-0051-1 (thread    3) identical     001-0052-1 (thread    6) identical     
+Converged.
+done
+dvtditr (aa) Version 7.525
+alg=A, model=BLOSUM62, 1.53, -0.00, -0.00, noshift, amax=0.0
+8 thread(s)
+
+
+Strategy:
+ L-INS-i (Probably most accurate, very slow)
+ Iterative refinement method (<16) with LOCAL pairwise alignment information
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+

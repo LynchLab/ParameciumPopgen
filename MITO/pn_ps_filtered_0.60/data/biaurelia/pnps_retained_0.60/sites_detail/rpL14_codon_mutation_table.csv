@@ -1,0 +1,391 @@
+Species,Gene,Codon #,Alignment Codon #,Position in Codon,Original Codon,Original AA,Mutated Codons,Mutated AAs,Changed AAs,Synonymous Fraction,Non-synonymous Fraction
+biaurelia,rpL14,1,1,1,ATA,M,CTA; GTA; TTA,"L, M, L",L,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,1,1,2,ATA,M,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,1,1,3,ATA,M,ATC; ATG; ATT,"M, M, M",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,2,2,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,2,2,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,2,2,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,3,3,1,AAG,K,CAG; GAG; TAG,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,3,3,2,AAG,K,ACG; AGG; ATG,"T, R, M","M, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,3,3,3,AAG,K,AAA; AAC; AAT,"K, N, N",N,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,4,4,1,AAG,K,CAG; GAG; TAG,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,4,4,2,AAG,K,ACG; AGG; ATG,"T, R, M","M, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,4,4,3,AAG,K,AAA; AAC; AAT,"K, N, N",N,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,5,5,1,AGC,S,CGC; GGC; TGC,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,5,5,2,AGC,S,AAC; ACC; ATC,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,5,5,3,AGC,S,AGA; AGG; AGT,"R, R, S",R,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,6,6,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,6,6,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,6,6,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,7,7,1,AGG,R,CGG; GGG; TGG,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,7,7,2,AGG,R,AAG; ACG; ATG,"K, T, M","K, M, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,7,7,3,AGG,R,AGA; AGC; AGT,"R, S, S",S,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,8,8,1,CTG,L,ATG; GTG; TTG,"M, V, L","M, V",1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,8,8,2,CTG,L,CAG; CCG; CGG,"Q, P, R","P, Q, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,8,8,3,CTG,L,CTA; CTC; CTT,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,9,9,1,CAT,H,AAT; GAT; TAT,"N, D, Y","D, N, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,9,9,2,CAT,H,CCT; CGT; CTT,"P, R, L","L, P, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,9,9,3,CAT,H,CAA; CAC; CAG,"Q, H, Q",Q,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,10,10,1,AGG,R,CGG; GGG; TGG,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,10,10,2,AGG,R,AAG; ACG; ATG,"K, T, M","K, M, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,10,10,3,AGG,R,AGA; AGC; AGT,"R, S, S",S,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,11,11,1,ACC,T,CCC; GCC; TCC,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,11,11,2,ACC,T,AAC; AGC; ATC,"N, S, I","I, N, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,11,11,3,ACC,T,ACA; ACG; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,12,12,1,CTC,L,ATC; GTC; TTC,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,12,12,2,CTC,L,CAC; CCC; CGC,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,12,12,3,CTC,L,CTA; CTG; CTT,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,13,13,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,13,13,2,TGA,W,TAA; TCA; TTA,"Stop/NA, S, L","L, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,13,13,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,14,14,1,CTA,L,ATA; GTA; TTA,"I, V, L","I, V",1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,14,14,2,CTA,L,CAA; CCA; CGA,"Q, P, R","P, Q, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,14,14,3,CTA,L,CTC; CTG; CTT,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,15,15,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,15,15,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,15,15,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,16,16,1,ATG,M,CTG; GTG; TTG,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,16,16,2,ATG,M,AAG; ACG; AGG,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,16,16,3,ATG,M,ATA; ATC; ATT,"I, I, I",I,0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,17,17,1,ATC,I,CTC; GTC; TTC,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,17,17,2,ATC,I,AAC; ACC; AGC,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,17,17,3,ATC,I,ATA; ATG; ATT,"I, M, I",M,2/3 = 0.666667,1/3 = 0.333333
+biaurelia,rpL14,18,18,1,CAG,Q,AAG; GAG; TAG,"K, E, Stop/NA","E, K",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,18,18,2,CAG,Q,CCG; CGG; CTG,"P, R, L","L, P, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,18,18,3,CAG,Q,CAA; CAC; CAT,"Q, H, H",H,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,19,19,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,19,19,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,19,19,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,20,20,1,GAA,E,AAA; CAA; TAA,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,20,20,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,20,20,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,21,21,1,ACT,T,CCT; GCT; TCT,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,21,21,2,ACT,T,AAT; AGT; ATT,"N, S, I","I, N, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,21,21,3,ACT,T,ACA; ACC; ACG,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,22,22,1,CAA,Q,AAA; GAA; TAA,"K, E, Stop/NA","E, K",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,22,22,2,CAA,Q,CCA; CGA; CTA,"P, R, L","L, P, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,22,22,3,CAA,Q,CAC; CAG; CAT,"H, Q, H",H,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,23,23,1,CTC,L,ATC; GTC; TTC,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,23,23,2,CTC,L,CAC; CCC; CGC,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,23,23,3,CTC,L,CTA; CTG; CTT,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,24,24,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,24,24,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,24,24,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,25,25,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,25,25,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,25,25,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,26,26,1,TGC,C,AGC; CGC; GGC,"S, R, G","G, R, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,26,26,2,TGC,C,TAC; TCC; TTC,"Y, S, F","F, S, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,26,26,3,TGC,C,TGA; TGG; TGT,"W, W, C",W,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,27,28,1,ACC,T,CCC; GCC; TCC,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,27,28,2,ACC,T,AAC; AGC; ATC,"N, S, I","I, N, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,27,28,3,ACC,T,ACA; ACG; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,28,29,1,AGT,S,CGT; GGT; TGT,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,28,29,2,AGT,S,AAT; ACT; ATT,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,28,29,3,AGT,S,AGA; AGC; AGG,"R, S, R",R,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,29,30,1,TCC,S,ACC; CCC; GCC,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,29,30,2,TCC,S,TAC; TGC; TTC,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,29,30,3,TCC,S,TCA; TCG; TCT,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,30,31,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,30,31,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,30,31,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,31,32,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,31,32,2,TGA,W,TAA; TCA; TTA,"Stop/NA, S, L","L, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,31,32,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,32,33,1,GTA,V,ATA; CTA; TTA,"I, L, L","I, L",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,32,33,2,GTA,V,GAA; GCA; GGA,"E, A, G","A, E, G",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,32,33,3,GTA,V,GTC; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,33,34,1,GTC,V,ATC; CTC; TTC,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,33,34,2,GTC,V,GAC; GCC; GGC,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,33,34,3,GTC,V,GTA; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,34,35,1,AAC,N,CAC; GAC; TAC,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,34,35,2,AAC,N,ACC; AGC; ATC,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,34,35,3,AAC,N,AAA; AAG; AAT,"K, K, N",K,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,35,36,1,ACC,T,CCC; GCC; TCC,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,35,36,2,ACC,T,AAC; AGC; ATC,"N, S, I","I, N, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,35,36,3,ACC,T,ACA; ACG; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,36,37,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,36,37,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,36,37,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,37,38,1,CAT,H,AAT; GAT; TAT,"N, D, Y","D, N, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,37,38,2,CAT,H,CCT; CGT; CTT,"P, R, L","L, P, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,37,38,3,CAT,H,CAA; CAC; CAG,"Q, H, Q",Q,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,38,40,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,38,40,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,38,40,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,39,41,1,AGG,R,CGG; GGG; TGG,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,39,41,2,AGG,R,AAG; ACG; ATG,"K, T, M","K, M, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,39,41,3,AGG,R,AGA; AGC; AGT,"R, S, S",S,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,40,42,1,GGG,G,AGG; CGG; TGG,"R, R, W","R, W",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,40,42,2,GGG,G,GAG; GCG; GTG,"E, A, V","A, E, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,40,42,3,GGG,G,GGA; GGC; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,41,43,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,41,43,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,41,43,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,42,44,1,AGG,R,CGG; GGG; TGG,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,42,44,2,AGG,R,AAG; ACG; ATG,"K, T, M","K, M, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,42,44,3,AGG,R,AGA; AGC; AGT,"R, S, S",S,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,43,45,1,CAT,H,AAT; GAT; TAT,"N, D, Y","D, N, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,43,45,2,CAT,H,CCT; CGT; CTT,"P, R, L","L, P, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,43,45,3,CAT,H,CAA; CAC; CAG,"Q, H, Q",Q,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,44,46,1,CGT,R,AGT; GGT; TGT,"S, G, C","C, G, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,44,46,2,CGT,R,CAT; CCT; CTT,"H, P, L","H, L, P",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,44,46,3,CGT,R,CGA; CGC; CGG,"R, R, R",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,45,47,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,45,47,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,45,47,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,46,48,1,GGC,G,AGC; CGC; TGC,"S, R, C","C, R, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,46,48,2,GGC,G,GAC; GCC; GTC,"D, A, V","A, D, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,46,48,3,GGC,G,GGA; GGG; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,47,49,1,CGT,R,AGT; GGT; TGT,"S, G, C","C, G, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,47,49,2,CGT,R,CAT; CCT; CTT,"H, P, L","H, L, P",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,47,49,3,CGT,R,CGA; CGC; CGG,"R, R, R",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,48,50,1,CTT,L,ATT; GTT; TTT,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,48,50,2,CTT,L,CAT; CCT; CGT,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,48,50,3,CTT,L,CTA; CTC; CTG,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,49,51,1,GGA,G,AGA; CGA; TGA,"R, R, W","R, W",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,49,51,2,GGA,G,GAA; GCA; GTA,"E, A, V","A, E, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,49,51,3,GGA,G,GGC; GGG; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,50,52,1,GAT,D,AAT; CAT; TAT,"N, H, Y","H, N, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,50,52,2,GAT,D,GCT; GGT; GTT,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,50,52,3,GAT,D,GAA; GAC; GAG,"E, D, E",E,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,51,53,1,TAC,Y,AAC; CAC; GAC,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,51,53,2,TAC,Y,TCC; TGC; TTC,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,51,53,3,TAC,Y,TAA; TAG; TAT,"Stop/NA, Stop/NA, Y",,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,52,54,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,52,54,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,52,54,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.666667,1/3 = 0.333333
+biaurelia,rpL14,53,55,1,AAG,K,CAG; GAG; TAG,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,53,55,2,AAG,K,ACG; AGG; ATG,"T, R, M","M, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,53,55,3,AAG,K,AAA; AAC; AAT,"K, N, N",N,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,54,56,1,GTC,V,ATC; CTC; TTC,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,54,56,2,GTC,V,GAC; GCC; GGC,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,54,56,3,GTC,V,GTA; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,55,57,1,TCC,S,ACC; CCC; GCC,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,55,57,2,TCC,S,TAC; TGC; TTC,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,55,57,3,TCC,S,TCA; TCG; TCT,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,56,58,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,56,58,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,56,58,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.666667,1/3 = 0.333333
+biaurelia,rpL14,57,59,1,CGA,R,AGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,57,59,2,CGA,R,CAA; CCA; CTA,"Q, P, L","L, P, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,57,59,3,CGA,R,CGC; CGG; CGT,"R, R, R",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,58,60,1,AGC,S,CGC; GGC; TGC,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,58,60,2,AGC,S,AAC; ACC; ATC,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,58,60,3,AGC,S,AGA; AGG; AGT,"R, R, S",R,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,59,61,1,ACA,T,CCA; GCA; TCA,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,59,61,2,ACA,T,AAA; AGA; ATA,"K, R, I","I, K, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,59,61,3,ACA,T,ACC; ACG; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,60,62,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,60,62,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,60,62,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,61,63,1,CCC,P,ACC; GCC; TCC,"T, A, S","A, S, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,61,63,2,CCC,P,CAC; CGC; CTC,"H, R, L","H, L, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,61,63,3,CCC,P,CCA; CCG; CCT,"P, P, P",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,62,64,1,GAG,E,AAG; CAG; TAG,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,62,64,2,GAG,E,GCG; GGG; GTG,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,62,64,3,GAG,E,GAA; GAC; GAT,"E, D, D",D,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,63,65,1,TGC,C,AGC; CGC; GGC,"S, R, G","G, R, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,63,65,2,TGC,C,TAC; TCC; TTC,"Y, S, F","F, S, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,63,65,3,TGC,C,TGA; TGG; TGT,"W, W, C",W,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,64,66,1,ACA,T,CCA; GCA; TCA,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,64,66,2,ACA,T,AAA; AGA; ATA,"K, R, I","I, K, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,64,66,3,ACA,T,ACC; ACG; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,65,67,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,65,67,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,65,67,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.666667,1/3 = 0.333333
+biaurelia,rpL14,66,68,1,AAG,K,CAG; GAG; TAG,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,66,68,2,AAG,K,ACG; AGG; ATG,"T, R, M","M, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,66,68,3,AAG,K,AAA; AAC; AAT,"K, N, N",N,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,67,69,1,CGA,R,AGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,67,69,2,CGA,R,CAA; CCA; CTA,"Q, P, L","L, P, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,67,69,3,CGA,R,CGC; CGG; CGT,"R, R, R",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,68,70,1,GGA,G,AGA; CGA; TGA,"R, R, W","R, W",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,68,70,2,GGA,G,GAA; GCA; GTA,"E, A, V","A, E, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,68,70,3,GGA,G,GGC; GGG; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,69,71,1,AAG,K,CAG; GAG; TAG,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,69,71,2,AAG,K,ACG; AGG; ATG,"T, R, M","M, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,69,71,3,AAG,K,AAA; AAC; AAT,"K, N, N",N,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,70,72,1,AAG,K,CAG; GAG; TAG,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,70,72,2,AAG,K,ACG; AGG; ATG,"T, R, M","M, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,70,72,3,AAG,K,AAA; AAC; AAT,"K, N, N",N,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,71,73,1,AAG,K,CAG; GAG; TAG,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,71,73,2,AAG,K,ACG; AGG; ATG,"T, R, M","M, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,71,73,3,AAG,K,AAA; AAC; AAT,"K, N, N",N,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,72,74,1,AAG,K,CAG; GAG; TAG,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,72,74,2,AAG,K,ACG; AGG; ATG,"T, R, M","M, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,72,74,3,AAG,K,AAA; AAC; AAT,"K, N, N",N,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,73,75,1,GCC,A,ACC; CCC; TCC,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,73,75,2,GCC,A,GAC; GGC; GTC,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,73,75,3,GCC,A,GCA; GCG; GCT,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,74,76,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,74,76,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,74,76,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.666667,1/3 = 0.333333
+biaurelia,rpL14,75,77,1,ATC,I,CTC; GTC; TTC,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,75,77,2,ATC,I,AAC; ACC; AGC,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,75,77,3,ATC,I,ATA; ATG; ATT,"I, M, I",M,2/3 = 0.666667,1/3 = 0.333333
+biaurelia,rpL14,76,78,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,76,78,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,76,78,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,77,79,1,CGC,R,AGC; GGC; TGC,"S, G, C","C, G, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,77,79,2,CGC,R,CAC; CCC; CTC,"H, P, L","H, L, P",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,77,79,3,CGC,R,CGA; CGG; CGT,"R, R, R",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,78,80,1,CAT,H,AAT; GAT; TAT,"N, D, Y","D, N, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,78,80,2,CAT,H,CCT; CGT; CTT,"P, R, L","L, P, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,78,80,3,CAT,H,CAA; CAC; CAG,"Q, H, Q",Q,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,79,81,1,GTC,V,ATC; CTC; TTC,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,79,81,2,GTC,V,GAC; GCC; GGC,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,79,81,3,GTC,V,GTA; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,80,82,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,80,82,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,80,82,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,81,83,1,GGG,G,AGG; CGG; TGG,"R, R, W","R, W",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,81,83,2,GGG,G,GAG; GCG; GTG,"E, A, V","A, E, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,81,83,3,GGG,G,GGA; GGC; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,82,84,1,CGC,R,AGC; GGC; TGC,"S, G, C","C, G, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,82,84,2,CGC,R,CAC; CCC; CTC,"H, P, L","H, L, P",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,82,84,3,CGC,R,CGA; CGG; CGT,"R, R, R",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,83,85,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,83,85,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,83,85,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,84,86,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,84,86,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,84,86,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,85,87,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,85,87,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,85,87,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,86,88,1,GAC,D,AAC; CAC; TAC,"N, H, Y","H, N, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,86,88,2,GAC,D,GCC; GGC; GTC,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,86,88,3,GAC,D,GAA; GAG; GAT,"E, E, D",E,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,87,89,1,GGC,G,AGC; CGC; TGC,"S, R, C","C, R, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,87,89,2,GGC,G,GAC; GCC; GTC,"D, A, V","A, D, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,87,89,3,GGC,G,GGA; GGG; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,88,90,1,TCC,S,ACC; CCC; GCC,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,88,90,2,TCC,S,TAC; TGC; TTC,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,88,90,3,TCC,S,TCA; TCG; TCT,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,89,91,1,TTC,F,ATC; CTC; GTC,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,89,91,2,TTC,F,TAC; TCC; TGC,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,89,91,3,TTC,F,TTA; TTG; TTT,"L, L, F",L,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,90,92,1,GCT,A,ACT; CCT; TCT,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,90,92,2,GCT,A,GAT; GGT; GTT,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,90,92,3,GCT,A,GCA; GCC; GCG,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,91,93,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,91,93,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,91,93,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,92,94,1,TGT,C,AGT; CGT; GGT,"S, R, G","G, R, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,92,94,2,TGT,C,TAT; TCT; TTT,"Y, S, F","F, S, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,92,94,3,TGT,C,TGA; TGC; TGG,"W, C, W",W,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,93,96,1,AGC,S,CGC; GGC; TGC,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,93,96,2,AGC,S,AAC; ACC; ATC,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,93,96,3,AGC,S,AGA; AGG; AGT,"R, R, S",R,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,94,97,1,AAC,N,CAC; GAC; TAC,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,94,97,2,AAC,N,ACC; AGC; ATC,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,94,97,3,AAC,N,AAA; AAG; AAT,"K, K, N",K,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,95,98,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,95,98,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,95,98,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,96,99,1,TGT,C,AGT; CGT; GGT,"S, R, G","G, R, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,96,99,2,TGT,C,TAT; TCT; TTT,"Y, S, F","F, S, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,96,99,3,TGT,C,TGA; TGC; TGG,"W, C, W",W,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,97,100,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,97,100,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,97,100,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,98,101,1,TTG,L,ATG; CTG; GTG,"M, L, V","M, V",1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,98,101,2,TTG,L,TAG; TCG; TGG,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,98,101,3,TTG,L,TTA; TTC; TTT,"L, F, F",F,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,99,102,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,99,102,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,99,102,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,100,103,1,AAG,K,CAG; GAG; TAG,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,100,103,2,AAG,K,ACG; AGG; ATG,"T, R, M","M, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,100,103,3,AAG,K,AAA; AAC; AAT,"K, N, N",N,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,101,104,1,AAG,K,CAG; GAG; TAG,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,101,104,2,AAG,K,ACG; AGG; ATG,"T, R, M","M, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,101,104,3,AAG,K,AAA; AAC; AAT,"K, N, N",N,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,102,105,1,AGG,R,CGG; GGG; TGG,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,102,105,2,AGG,R,AAG; ACG; ATG,"K, T, M","K, M, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,102,105,3,AGG,R,AGA; AGC; AGT,"R, S, S",S,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,103,106,1,ACG,T,CCG; GCG; TCG,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,103,106,2,ACG,T,AAG; AGG; ATG,"K, R, M","K, M, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,103,106,3,ACG,T,ACA; ACC; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,104,107,1,GCC,A,ACC; CCC; TCC,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,104,107,2,GCC,A,GAC; GGC; GTC,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,104,107,3,GCC,A,GCA; GCG; GCT,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,105,108,1,CCC,P,ACC; GCC; TCC,"T, A, S","A, S, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,105,108,2,CCC,P,CAC; CGC; CTC,"H, R, L","H, L, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,105,108,3,CCC,P,CCA; CCG; CCT,"P, P, P",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,106,109,1,TTG,L,ATG; CTG; GTG,"M, L, V","M, V",1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,106,109,2,TTG,L,TAG; TCG; TGG,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,106,109,3,TTG,L,TTA; TTC; TTT,"L, F, F",F,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,107,110,1,GGA,G,AGA; CGA; TGA,"R, R, W","R, W",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,107,110,2,GGA,G,GAA; GCA; GTA,"E, A, V","A, E, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,107,110,3,GGA,G,GGC; GGG; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,108,111,1,AGG,R,CGG; GGG; TGG,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,108,111,2,AGG,R,AAG; ACG; ATG,"K, T, M","K, M, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,108,111,3,AGG,R,AGA; AGC; AGT,"R, S, S",S,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,109,112,1,GAG,E,AAG; CAG; TAG,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,109,112,2,GAG,E,GCG; GGG; GTG,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,109,112,3,GAG,E,GAA; GAC; GAT,"E, D, D",D,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,110,113,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,110,113,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,110,113,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.666667,1/3 = 0.333333
+biaurelia,rpL14,111,114,1,GAA,E,AAA; CAA; TAA,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,111,114,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,111,114,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,112,115,1,GGC,G,AGC; CGC; TGC,"S, R, C","C, R, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,112,115,2,GGC,G,GAC; GCC; GTC,"D, A, V","A, D, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,112,115,3,GGC,G,GGA; GGG; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,113,116,1,CCT,P,ACT; GCT; TCT,"T, A, S","A, S, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,113,116,2,CCT,P,CAT; CGT; CTT,"H, R, L","H, L, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,113,116,3,CCT,P,CCA; CCC; CCG,"P, P, P",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,114,117,1,ATC,I,CTC; GTC; TTC,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,114,117,2,ATC,I,AAC; ACC; AGC,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,114,117,3,ATC,I,ATA; ATG; ATT,"I, M, I",M,2/3 = 0.666667,1/3 = 0.333333
+biaurelia,rpL14,115,118,1,TTC,F,ATC; CTC; GTC,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,115,118,2,TTC,F,TAC; TCC; TGC,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,115,118,3,TTC,F,TTA; TTG; TTT,"L, L, F",L,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,116,119,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,116,119,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,116,119,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,117,121,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,117,121,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,117,121,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,118,122,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,118,122,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,118,122,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,119,123,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,119,123,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,119,123,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,120,124,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,120,124,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,120,124,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,121,125,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,121,125,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,121,125,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,122,126,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,122,126,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,122,126,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,123,127,1,GTA,V,ATA; CTA; TTA,"I, L, L","I, L",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,123,127,2,GTA,V,GAA; GCA; GGA,"E, A, G","A, E, G",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,123,127,3,GTA,V,GTC; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,124,128,1,GCA,A,ACA; CCA; TCA,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,124,128,2,GCA,A,GAA; GGA; GTA,"E, G, V","E, G, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,124,128,3,GCA,A,GCC; GCG; GCT,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,125,129,1,TCC,S,ACC; CCC; GCC,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,125,129,2,TCC,S,TAC; TGC; TTC,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,125,129,3,TCC,S,TCA; TCG; TCT,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,126,130,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,126,130,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,126,130,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,127,131,1,CCC,P,ACC; GCC; TCC,"T, A, S","A, S, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,127,131,2,CCC,P,CAC; CGC; CTC,"H, R, L","H, L, R",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,127,131,3,CCC,P,CCA; CCG; CCT,"P, P, P",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,128,132,1,GGA,G,AGA; CGA; TGA,"R, R, W","R, W",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,128,132,2,GGA,G,GAA; GCA; GTA,"E, A, V","A, E, V",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,128,132,3,GGA,G,GGC; GGG; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+biaurelia,rpL14,129,133,1,AGG,R,CGG; GGG; TGG,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,129,133,2,AGG,R,AAG; ACG; ATG,"K, T, M","K, M, T",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,129,133,3,AGG,R,AGA; AGC; AGT,"R, S, S",S,1/3 = 0.333333,2/3 = 0.666667
+biaurelia,rpL14,130,134,1,GTG,V,ATG; CTG; TTG,"M, L, L","L, M",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,130,134,2,GTG,V,GAG; GCG; GGG,"E, A, G","A, E, G",0/3 = 0.000000,3/3 = 1.000000
+biaurelia,rpL14,130,134,3,GTG,V,GTA; GTC; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000

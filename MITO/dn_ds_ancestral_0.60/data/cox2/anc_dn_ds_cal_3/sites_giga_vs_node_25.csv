@@ -1,0 +1,481 @@
+Gene,Species,Species_ResolvedID,Node,Node_ResolvedID,Codon #,Codon_NT_Pos,Position in Codon,Original Codon,Original AA,Mutated Codons,Mutated AAs,Changed AAs,Synonymous Fraction,Non-synonymous Fraction
+cox2,giga,giga,node_25,node_25,45,133-135,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,45,133-135,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,45,133-135,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,47,139-141,1,TGT,C,AGT; CGT; GGT,"S, R, G","G, R, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,47,139-141,2,TGT,C,TAT; TCT; TTT,"Y, S, F","F, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,47,139-141,3,TGT,C,TGA; TGC; TGG,"W, C, W",W,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,51,151-153,1,GAT,D,AAT; CAT; TAT,"N, H, Y","H, N, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,51,151-153,2,GAT,D,GCT; GGT; GTT,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,51,151-153,3,GAT,D,GAA; GAC; GAG,"E, D, E",E,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,52,154-156,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,52,154-156,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,52,154-156,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,55,163-165,1,CAA,Q,AAA; GAA; TAA,"K, E, *","E, K",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,55,163-165,2,CAA,Q,CCA; CGA; CTA,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,55,163-165,3,CAA,Q,CAC; CAG; CAT,"H, Q, H",H,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,57,169-171,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,57,169-171,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,57,169-171,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,58,172-174,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,58,172-174,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,58,172-174,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,59,175-177,1,AGT,S,CGT; GGT; TGT,"R, G, C","C, G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,59,175-177,2,AGT,S,AAT; ACT; ATT,"N, T, I","I, N, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,59,175-177,3,AGT,S,AGA; AGC; AGG,"R, S, R",R,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,62,184-186,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,62,184-186,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,62,184-186,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,65,193-195,1,ATG,M,CTG; GTG; TTG,"L, V, L","L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,65,193-195,2,ATG,M,AAG; ACG; AGG,"K, T, R","K, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,65,193-195,3,ATG,M,ATA; ATC; ATT,"I, I, I",I,0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,66,196-198,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,66,196-198,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,66,196-198,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,72,214-216,1,CAT,H,AAT; GAT; TAT,"N, D, Y","D, N, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,72,214-216,2,CAT,H,CCT; CGT; CTT,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,72,214-216,3,CAT,H,CAA; CAC; CAG,"Q, H, Q",Q,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,75,223-225,1,CAA,Q,AAA; GAA; TAA,"K, E, *","E, K",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,75,223-225,2,CAA,Q,CCA; CGA; CTA,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,75,223-225,3,CAA,Q,CAC; CAG; CAT,"H, Q, H",H,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,76,226-228,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,76,226-228,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,76,226-228,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,78,232-234,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,78,232-234,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,78,232-234,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,79,235-237,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,79,235-237,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,79,235-237,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,80,238-240,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,80,238-240,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,80,238-240,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,81,241-243,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,81,241-243,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,81,241-243,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,82,244-246,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,82,244-246,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,82,244-246,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,83,247-249,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,83,247-249,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,83,247-249,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,84,250-252,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,84,250-252,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,84,250-252,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,88,262-264,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,88,262-264,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,88,262-264,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,91,271-273,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,91,271-273,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,91,271-273,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,92,274-276,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,92,274-276,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,92,274-276,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,93,277-279,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,93,277-279,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,93,277-279,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,94,280-282,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,94,280-282,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,94,280-282,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,96,286-288,1,AGT,S,CGT; GGT; TGT,"R, G, C","C, G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,96,286-288,2,AGT,S,AAT; ACT; ATT,"N, T, I","I, N, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,96,286-288,3,AGT,S,AGA; AGC; AGG,"R, S, R",R,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,102,304-306,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,102,304-306,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,102,304-306,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,105,313-315,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,105,313-315,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,105,313-315,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,106,316-318,1,ATG,M,CTG; GTG; TTG,"L, V, L","L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,106,316-318,2,ATG,M,AAG; ACG; AGG,"K, T, R","K, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,106,316-318,3,ATG,M,ATA; ATC; ATT,"I, I, I",I,0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,109,325-327,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,109,325-327,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,109,325-327,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,113,337-339,1,AGT,S,CGT; GGT; TGT,"R, G, C","C, G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,113,337-339,2,AGT,S,AAT; ACT; ATT,"N, T, I","I, N, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,113,337-339,3,AGT,S,AGA; AGC; AGG,"R, S, R",R,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,117,349-351,1,CAT,H,AAT; GAT; TAT,"N, D, Y","D, N, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,117,349-351,2,CAT,H,CCT; CGT; CTT,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,117,349-351,3,CAT,H,CAA; CAC; CAG,"Q, H, Q",Q,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,119,355-357,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,119,355-357,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,119,355-357,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,120,358-360,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,120,358-360,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,120,358-360,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,122,364-366,1,GAT,D,AAT; CAT; TAT,"N, H, Y","H, N, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,122,364-366,2,GAT,D,GCT; GGT; GTT,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,122,364-366,3,GAT,D,GAA; GAC; GAG,"E, D, E",E,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,123,367-369,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,123,367-369,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,123,367-369,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,126,376-378,1,TGT,C,AGT; CGT; GGT,"S, R, G","G, R, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,126,376-378,2,TGT,C,TAT; TCT; TTT,"Y, S, F","F, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,126,376-378,3,TGT,C,TGA; TGC; TGG,"W, C, W",W,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,129,385-387,1,CCT,P,ACT; GCT; TCT,"T, A, S","A, S, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,129,385-387,2,CCT,P,CAT; CGT; CTT,"H, R, L","H, L, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,129,385-387,3,CCT,P,CCA; CCC; CCG,"P, P, P",,3/3 = 1.00,0/3 = 0.00
+cox2,giga,giga,node_25,node_25,132,394-396,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,132,394-396,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,132,394-396,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,133,397-399,1,TGT,C,AGT; CGT; GGT,"S, R, G","G, R, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,133,397-399,2,TGT,C,TAT; TCT; TTT,"Y, S, F","F, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,133,397-399,3,TGT,C,TGA; TGC; TGG,"W, C, W",W,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,134,400-402,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,134,400-402,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,134,400-402,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,135,403-405,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,135,403-405,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,135,403-405,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,139,415-417,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,139,415-417,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,139,415-417,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,142,424-426,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,142,424-426,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,142,424-426,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,148,442-444,1,GAA,E,AAA; CAA; TAA,"K, Q, *","K, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,148,442-444,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,148,442-444,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,149,445-447,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,149,445-447,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,149,445-447,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,150,448-450,1,CAA,Q,AAA; GAA; TAA,"K, E, *","E, K",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,150,448-450,2,CAA,Q,CCA; CGA; CTA,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,150,448-450,3,CAA,Q,CAC; CAG; CAT,"H, Q, H",H,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,152,454-456,1,GAA,E,AAA; CAA; TAA,"K, Q, *","K, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,152,454-456,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,152,454-456,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,156,466-468,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,156,466-468,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,156,466-468,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,159,475-477,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,159,475-477,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,159,475-477,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,164,490-492,1,CAA,Q,AAA; GAA; TAA,"K, E, *","E, K",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,164,490-492,2,CAA,Q,CCA; CGA; CTA,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,164,490-492,3,CAA,Q,CAC; CAG; CAT,"H, Q, H",H,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,165,493-495,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,165,493-495,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,165,493-495,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,166,496-498,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,166,496-498,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,166,496-498,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,167,499-501,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,167,499-501,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,167,499-501,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,169,505-507,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,169,505-507,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,169,505-507,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,170,508-510,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,170,508-510,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,170,508-510,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,171,511-513,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,171,511-513,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,171,511-513,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,172,514-516,1,GAA,E,AAA; CAA; TAA,"K, Q, *","K, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,172,514-516,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,172,514-516,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,178,532-534,1,GAT,D,AAT; CAT; TAT,"N, H, Y","H, N, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,178,532-534,2,GAT,D,GCT; GGT; GTT,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,178,532-534,3,GAT,D,GAA; GAC; GAG,"E, D, E",E,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,180,538-540,1,ATG,M,CTG; GTG; TTG,"L, V, L","L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,180,538-540,2,ATG,M,AAG; ACG; AGG,"K, T, R","K, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,180,538-540,3,ATG,M,ATA; ATC; ATT,"I, I, I",I,0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,184,550-552,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,184,550-552,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,184,550-552,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,188,562-564,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,188,562-564,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,188,562-564,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,189,565-567,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,189,565-567,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,189,565-567,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,190,568-570,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,190,568-570,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,190,568-570,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,191,571-573,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,191,571-573,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,191,571-573,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,194,580-582,1,CAA,Q,AAA; GAA; TAA,"K, E, *","E, K",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,194,580-582,2,CAA,Q,CCA; CGA; CTA,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,194,580-582,3,CAA,Q,CAC; CAG; CAT,"H, Q, H",H,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,200,598-600,1,GAA,E,AAA; CAA; TAA,"K, Q, *","K, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,200,598-600,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,200,598-600,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,203,607-609,1,GAT,D,AAT; CAT; TAT,"N, H, Y","H, N, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,203,607-609,2,GAT,D,GCT; GGT; GTT,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,203,607-609,3,GAT,D,GAA; GAC; GAG,"E, D, E",E,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,204,610-612,1,GAT,D,AAT; CAT; TAT,"N, H, Y","H, N, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,204,610-612,2,GAT,D,GCT; GGT; GTT,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,204,610-612,3,GAT,D,GAA; GAC; GAG,"E, D, E",E,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,205,613-615,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,205,613-615,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,205,613-615,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,207,619-621,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,207,619-621,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,207,619-621,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,212,634-636,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,212,634-636,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,212,634-636,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,214,640-642,1,CAA,Q,AAA; GAA; TAA,"K, E, *","E, K",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,214,640-642,2,CAA,Q,CCA; CGA; CTA,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,214,640-642,3,CAA,Q,CAC; CAG; CAT,"H, Q, H",H,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,217,649-651,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,217,649-651,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,217,649-651,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,222,664-666,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,222,664-666,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,222,664-666,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,236,706-708,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,236,706-708,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,236,706-708,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,252,754-756,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,252,754-756,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,252,754-756,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,274,820-822,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,274,820-822,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,274,820-822,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,304,910-912,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,304,910-912,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,304,910-912,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,308,922-924,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,308,922-924,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,308,922-924,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,384,1150-1152,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,384,1150-1152,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,384,1150-1152,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,409,1225-1227,1,GAA,E,AAA; CAA; TAA,"K, Q, *","K, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,409,1225-1227,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,409,1225-1227,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,420,1258-1260,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,420,1258-1260,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,420,1258-1260,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,429,1285-1287,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,429,1285-1287,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,429,1285-1287,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,432,1294-1296,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,432,1294-1296,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,432,1294-1296,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,433,1297-1299,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,433,1297-1299,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,433,1297-1299,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,434,1300-1302,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,434,1300-1302,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,434,1300-1302,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,436,1306-1308,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,436,1306-1308,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,436,1306-1308,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,437,1309-1311,1,CAA,Q,AAA; GAA; TAA,"K, E, *","E, K",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,437,1309-1311,2,CAA,Q,CCA; CGA; CTA,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,437,1309-1311,3,CAA,Q,CAC; CAG; CAT,"H, Q, H",H,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,438,1312-1314,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,438,1312-1314,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,438,1312-1314,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,439,1315-1317,1,ATG,M,CTG; GTG; TTG,"L, V, L","L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,439,1315-1317,2,ATG,M,AAG; ACG; AGG,"K, T, R","K, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,439,1315-1317,3,ATG,M,ATA; ATC; ATT,"I, I, I",I,0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,440,1318-1320,1,CCT,P,ACT; GCT; TCT,"T, A, S","A, S, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,440,1318-1320,2,CCT,P,CAT; CGT; CTT,"H, R, L","H, L, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,440,1318-1320,3,CCT,P,CCA; CCC; CCG,"P, P, P",,3/3 = 1.00,0/3 = 0.00
+cox2,giga,giga,node_25,node_25,445,1333-1335,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,445,1333-1335,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,445,1333-1335,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,793,2377-2379,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,793,2377-2379,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,793,2377-2379,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,803,2407-2409,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,803,2407-2409,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,803,2407-2409,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,804,2410-2412,1,ATG,M,CTG; GTG; TTG,"L, V, L","L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,804,2410-2412,2,ATG,M,AAG; ACG; AGG,"K, T, R","K, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,804,2410-2412,3,ATG,M,ATA; ATC; ATT,"I, I, I",I,0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,815,2443-2445,1,CAA,Q,AAA; GAA; TAA,"K, E, *","E, K",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,815,2443-2445,2,CAA,Q,CCA; CGA; CTA,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,815,2443-2445,3,CAA,Q,CAC; CAG; CAT,"H, Q, H",H,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,816,2446-2448,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,816,2446-2448,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,816,2446-2448,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,818,2452-2454,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,818,2452-2454,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,818,2452-2454,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,819,2455-2457,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,819,2455-2457,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,819,2455-2457,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,820,2458-2460,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,820,2458-2460,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,820,2458-2460,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,821,2461-2463,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,821,2461-2463,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,821,2461-2463,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,822,2464-2466,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,822,2464-2466,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,822,2464-2466,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,841,2521-2523,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,841,2521-2523,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,841,2521-2523,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,851,2551-2553,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,851,2551-2553,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,851,2551-2553,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,861,2581-2583,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,861,2581-2583,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,861,2581-2583,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,865,2593-2595,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,865,2593-2595,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,865,2593-2595,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,871,2611-2613,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,871,2611-2613,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,871,2611-2613,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,875,2623-2625,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,875,2623-2625,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,875,2623-2625,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,876,2626-2628,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,876,2626-2628,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,876,2626-2628,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,877,2629-2631,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,877,2629-2631,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,877,2629-2631,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,882,2644-2646,1,GAA,E,AAA; CAA; TAA,"K, Q, *","K, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,882,2644-2646,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,882,2644-2646,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,884,2650-2652,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,884,2650-2652,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,884,2650-2652,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,887,2659-2661,1,CAA,Q,AAA; GAA; TAA,"K, E, *","E, K",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,887,2659-2661,2,CAA,Q,CCA; CGA; CTA,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,887,2659-2661,3,CAA,Q,CAC; CAG; CAT,"H, Q, H",H,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,890,2668-2670,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,890,2668-2670,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,890,2668-2670,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,896,2686-2688,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,896,2686-2688,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,896,2686-2688,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,897,2689-2691,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,897,2689-2691,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,897,2689-2691,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,904,2710-2712,1,CAT,H,AAT; GAT; TAT,"N, D, Y","D, N, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,904,2710-2712,2,CAT,H,CCT; CGT; CTT,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,904,2710-2712,3,CAT,H,CAA; CAC; CAG,"Q, H, Q",Q,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,906,2716-2718,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,906,2716-2718,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,906,2716-2718,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,912,2734-2736,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,912,2734-2736,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,912,2734-2736,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,914,2740-2742,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,914,2740-2742,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,914,2740-2742,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,915,2743-2745,1,GAT,D,AAT; CAT; TAT,"N, H, Y","H, N, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,915,2743-2745,2,GAT,D,GCT; GGT; GTT,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,915,2743-2745,3,GAT,D,GAA; GAC; GAG,"E, D, E",E,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,920,2758-2760,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,920,2758-2760,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,920,2758-2760,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,921,2761-2763,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,921,2761-2763,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,921,2761-2763,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,928,2782-2784,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,928,2782-2784,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,928,2782-2784,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,930,2788-2790,1,GAT,D,AAT; CAT; TAT,"N, H, Y","H, N, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,930,2788-2790,2,GAT,D,GCT; GGT; GTT,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,930,2788-2790,3,GAT,D,GAA; GAC; GAG,"E, D, E",E,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,931,2791-2793,1,TGT,C,AGT; CGT; GGT,"S, R, G","G, R, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,931,2791-2793,2,TGT,C,TAT; TCT; TTT,"Y, S, F","F, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,931,2791-2793,3,TGT,C,TGA; TGC; TGG,"W, C, W",W,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,935,2803-2805,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,935,2803-2805,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,935,2803-2805,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,939,2815-2817,1,CAT,H,AAT; GAT; TAT,"N, D, Y","D, N, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,939,2815-2817,2,CAT,H,CCT; CGT; CTT,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,939,2815-2817,3,CAT,H,CAA; CAC; CAG,"Q, H, Q",Q,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,941,2821-2823,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,941,2821-2823,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,941,2821-2823,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,943,2827-2829,1,TGT,C,AGT; CGT; GGT,"S, R, G","G, R, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,943,2827-2829,2,TGT,C,TAT; TCT; TTT,"Y, S, F","F, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,943,2827-2829,3,TGT,C,TGA; TGC; TGG,"W, C, W",W,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,944,2830-2832,1,GAT,D,AAT; CAT; TAT,"N, H, Y","H, N, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,944,2830-2832,2,GAT,D,GCT; GGT; GTT,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,944,2830-2832,3,GAT,D,GAA; GAC; GAG,"E, D, E",E,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,948,2842-2844,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,948,2842-2844,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,948,2842-2844,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,949,2845-2847,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,949,2845-2847,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,949,2845-2847,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,950,2848-2850,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,950,2848-2850,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,950,2848-2850,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,952,2854-2856,1,CAA,Q,AAA; GAA; TAA,"K, E, *","E, K",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,952,2854-2856,2,CAA,Q,CCA; CGA; CTA,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,952,2854-2856,3,CAA,Q,CAC; CAG; CAT,"H, Q, H",H,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,953,2857-2859,1,TGT,C,AGT; CGT; GGT,"S, R, G","G, R, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,953,2857-2859,2,TGT,C,TAT; TCT; TTT,"Y, S, F","F, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,953,2857-2859,3,TGT,C,TGA; TGC; TGG,"W, C, W",W,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,955,2863-2865,1,GAA,E,AAA; CAA; TAA,"K, Q, *","K, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,955,2863-2865,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,955,2863-2865,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,957,2869-2871,1,TGT,C,AGT; CGT; GGT,"S, R, G","G, R, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,957,2869-2871,2,TGT,C,TAT; TCT; TTT,"Y, S, F","F, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,957,2869-2871,3,TGT,C,TGA; TGC; TGG,"W, C, W",W,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,959,2875-2877,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,959,2875-2877,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,959,2875-2877,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,961,2881-2883,1,CAT,H,AAT; GAT; TAT,"N, D, Y","D, N, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,961,2881-2883,2,CAT,H,CCT; CGT; CTT,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,961,2881-2883,3,CAT,H,CAA; CAC; CAG,"Q, H, Q",Q,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,962,2884-2886,1,CAT,H,AAT; GAT; TAT,"N, D, Y","D, N, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,962,2884-2886,2,CAT,H,CCT; CGT; CTT,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,962,2884-2886,3,CAT,H,CAA; CAC; CAG,"Q, H, Q",Q,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,964,2890-2892,1,ATG,M,CTG; GTG; TTG,"L, V, L","L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,964,2890-2892,2,ATG,M,AAG; ACG; AGG,"K, T, R","K, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,964,2890-2892,3,ATG,M,ATA; ATC; ATT,"I, I, I",I,0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,969,2905-2907,1,TGT,C,AGT; CGT; GGT,"S, R, G","G, R, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,969,2905-2907,2,TGT,C,TAT; TCT; TTT,"Y, S, F","F, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,969,2905-2907,3,TGT,C,TGA; TGC; TGG,"W, C, W",W,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,972,2914-2916,1,CCT,P,ACT; GCT; TCT,"T, A, S","A, S, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,972,2914-2916,2,CCT,P,CAT; CGT; CTT,"H, R, L","H, L, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,972,2914-2916,3,CCT,P,CCA; CCC; CCG,"P, P, P",,3/3 = 1.00,0/3 = 0.00
+cox2,giga,giga,node_25,node_25,973,2917-2919,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,973,2917-2919,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,973,2917-2919,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,974,2920-2922,1,GAA,E,AAA; CAA; TAA,"K, Q, *","K, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,974,2920-2922,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,974,2920-2922,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,975,2923-2925,1,CAT,H,AAT; GAT; TAT,"N, D, Y","D, N, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,975,2923-2925,2,CAT,H,CCT; CGT; CTT,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,975,2923-2925,3,CAT,H,CAA; CAC; CAG,"Q, H, Q",Q,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,976,2926-2928,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,976,2926-2928,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,976,2926-2928,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,979,2935-2937,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,979,2935-2937,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,979,2935-2937,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,980,2938-2940,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,980,2938-2940,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,980,2938-2940,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,982,2944-2946,1,CAT,H,AAT; GAT; TAT,"N, D, Y","D, N, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,982,2944-2946,2,CAT,H,CCT; CGT; CTT,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,982,2944-2946,3,CAT,H,CAA; CAC; CAG,"Q, H, Q",Q,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,983,2947-2949,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,983,2947-2949,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,983,2947-2949,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,987,2959-2961,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,987,2959-2961,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,987,2959-2961,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,998,2992-2994,1,GAA,E,AAA; CAA; TAA,"K, Q, *","K, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,998,2992-2994,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,998,2992-2994,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,1001,3001-3003,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,1001,3001-3003,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,1001,3001-3003,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,1005,3013-3015,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,1005,3013-3015,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,1005,3013-3015,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,1006,3016-3018,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,1006,3016-3018,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,1006,3016-3018,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+cox2,giga,giga,node_25,node_25,1008,3022-3024,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,1008,3022-3024,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+cox2,giga,giga,node_25,node_25,1008,3022-3024,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67

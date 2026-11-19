@@ -1,0 +1,61 @@
+outputhat23=16
+treein = 0
+compacttree = 0
+stacksize: -1 kb
+rescale = 1
+All-to-all alignment.
+    0 / 34 (by thread   2)    10 / 34 (by thread   4)    20 / 34 (by thread  13)    30 / 34 (by thread   3) tbfast-pair (aa) Version 7.525
+alg=L, model=BLOSUM62, 2.00, -0.10, +0.10, noshift, amax=0.0
+16 thread(s)
+
+outputhat23=16
+Loading 'hat3.seed' ... 
+done.
+Writing hat3 for iterative refinement
+rescale = 1
+Gap Penalty = -1.53, +0.00, +0.00
+tbutree = 1, compacttree = 0
+Constructing a UPGMA tree ... 
+    0 / 34   10 / 34   20 / 34   30 / 34
+done.
+
+Progressive alignment ... 
+STEP     1 /33 (thread    0) STEP     2 /33 (thread    1) STEP    18 /33 (thread    1) STEP     3 /33 (thread    2) STEP    19 /33 (thread    1) STEP    20 /33 (thread    1) STEP     4 /33 (thread    3) STEP    21 /33 (thread    2) STEP    22 /33 (thread    1) STEP     5 /33 (thread    4) STEP    23 /33 (thread    2) STEP     6 /33 (thread    5) STEP    27 /33 (thread    2) STEP    24 /33 (thread    3) STEP    28 /33 (thread    2) STEP    25 /33 (thread    1) STEP     7 /33 (thread    6) STEP    26 /33 (thread    4) STEP    29 /33 (thread    3) STEP     8 /33 (thread    7) STEP    30 /33 (thread    5) STEP     9 /33 (thread    8) STEP    10 /33 (thread    9) STEP    11 /33 (thread   10) STEP    12 /33 (thread   11) STEP    13 /33 (thread   12) STEP    14 /33 (thread   13) STEP    15 /33 (thread   14) STEP    16 /33 (thread   15) STEP    17 /33 (thread    0) STEP    31 /33 (thread    2) STEP    32 /33 (thread    1) STEP    33 /33 (thread    4) 
+done.
+tbfast (aa) Version 7.525
+alg=A, model=BLOSUM62, 1.53, -0.00, -0.00, noshift, amax=0.0
+16 thread(s)
+
+minimumweight = 0.000010
+autosubalignment = 0.000000
+nthread = 8
+randomseed = 0
+blosum 62 / kimura 200
+poffset = 0
+niter = 16
+sueff_global = 0.100000
+nadd = 16
+Loading 'hat3' ... done.
+rescale = 1
+
+    0 / 34   10 / 34   20 / 34   30 / 34
+Segment   1/  1    1- 922
+001-0000-0 (thread    1) identical     001-0001-0 (thread    1) identical     001-0002-1 (thread    1) identical     001-0003-0 (thread    1) identical     001-0004-1 (thread    1) identical     001-0005-0 (thread    1) identical     001-0006-1 (thread    1) identical     001-0007-0 (thread    1) identical     001-0008-1 (thread    1) identical     001-0009-0 (thread    5) identical     001-0010-0 (thread    1) identical     001-0011-1 (thread    5) identical     001-0012-0 (thread    1) identical     001-0013-1 (thread    5) identical     001-0014-1 (thread    5) identical     001-0015-0 (thread    1) identical     001-0016-1 (thread    1) identical     001-0017-0 (thread    5) identical     001-0018-1 (thread    5) identical     001-0019-0 (thread    1) identical     001-0020-1 (thread    1) identical     001-0021-0 (thread    5) identical     001-0022-0 (thread    1) identical     001-0023-1 (thread    5) identical     001-0024-0 (thread    1) identical     001-0025-1 (thread    5) identical     001-0026-0 (thread    1) identical     001-0027-1 (thread    5) identical     001-0028-0 (thread    1) identical     001-0029-1 (thread    5) identical     001-0030-0 (thread    1) identical     001-0031-1 (thread    6) identical     001-0032-0 (thread    1) identical     001-0033-1 (thread    5) identical     001-0034-1 (thread    6) identical     001-0035-0 (thread    1) identical     001-0036-1 (thread    5) identical     001-0037-0 (thread    6) identical     001-0038-1 (thread    1) identical     001-0039-0 (thread    5) identical     001-0040-1 (thread    6) identical     001-0041-0 (thread    1) identical     001-0042-0 (thread    8) identical     001-0043-1 (thread    5) identical     001-0044-0 (thread    6) identical     001-0045-1 (thread    1) identical     001-0046-1 (thread    5) identical     001-0047-0 (thread    6) identical     001-0048-0 (thread    5) identical     001-0049-1 (thread    1) identical     001-0050-0 (thread    8) identical     001-0051-1 (thread    6) identical     001-0052-1 (thread    1) identical     001-0053-0 (thread    8) identical     001-0054-1 (thread    6) identical     001-0055-0 (thread    5) identical     001-0056-0 (thread    1) identical     001-0057-1 (thread    8) identical     001-0058-0 (thread    6) identical     001-0059-1 (thread    1) identical     001-0060-1 (thread    5) identical     001-0061-1 (thread    3) identical     001-0062-1 (thread    2) identical     001-0063-1 (thread    4) identical     001-0064-0 (thread    7) identical     
+Converged.
+done
+dvtditr (aa) Version 7.525
+alg=A, model=BLOSUM62, 1.53, -0.00, -0.00, noshift, amax=0.0
+8 thread(s)
+
+
+Strategy:
+ L-INS-i (Probably most accurate, very slow)
+ Iterative refinement method (<16) with LOCAL pairwise alignment information
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+

@@ -1,0 +1,895 @@
+Species,Gene,Codon #,Alignment Codon #,Position in Codon,Original Codon,Original AA,Mutated Codons,Mutated AAs,Changed AAs,Synonymous Fraction,Non-synonymous Fraction
+caudatum_clade_B,nadh1-a,1,1,1,ATT,M,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,1,1,2,ATT,M,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,1,1,3,ATT,M,ATA; ATC; ATG,"M, M, M",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,2,2,1,TTG,L,ATG; CTG; GTG,"M, L, V","M, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,2,2,2,TTG,L,TAG; TCG; TGG,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,2,2,3,TTG,L,TTA; TTC; TTT,"L, F, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,3,3,1,GGA,G,AGA; CGA; TGA,"R, R, W","R, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,3,3,2,GGA,G,GAA; GCA; GTA,"E, A, V","A, E, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,3,3,3,GGA,G,GGC; GGG; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,4,4,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,4,4,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,4,4,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,5,5,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,5,5,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,5,5,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,6,6,1,GGT,G,AGT; CGT; TGT,"S, R, C","C, R, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,6,6,2,GGT,G,GAT; GCT; GTT,"D, A, V","A, D, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,6,6,3,GGT,G,GGA; GGC; GGG,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,7,7,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,7,7,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,7,7,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,8,8,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,8,8,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,8,8,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,9,9,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,9,9,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,9,9,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,10,10,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,10,10,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,10,10,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,11,11,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,11,11,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,11,11,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,12,12,1,GAT,D,AAT; CAT; TAT,"N, H, Y","H, N, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,12,12,2,GAT,D,GCT; GGT; GTT,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,12,12,3,GAT,D,GAA; GAC; GAG,"E, D, E",E,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,13,13,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,13,13,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,13,13,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,14,15,1,CCT,P,ACT; GCT; TCT,"T, A, S","A, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,14,15,2,CCT,P,CAT; CGT; CTT,"H, R, L","H, L, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,14,15,3,CCT,P,CCA; CCC; CCG,"P, P, P",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,15,16,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,15,16,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,15,16,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,16,18,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,16,18,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,16,18,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,17,19,1,ACT,T,CCT; GCT; TCT,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,17,19,2,ACT,T,AAT; AGT; ATT,"N, S, I","I, N, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,17,19,3,ACT,T,ACA; ACC; ACG,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,18,20,1,CAA,Q,AAA; GAA; TAA,"K, E, Stop/NA","E, K",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,18,20,2,CAA,Q,CCA; CGA; CTA,"P, R, L","L, P, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,18,20,3,CAA,Q,CAC; CAG; CAT,"H, Q, H",H,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,19,22,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,19,22,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,19,22,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,20,23,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,20,23,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,20,23,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,21,24,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,21,24,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,21,24,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,22,25,1,GTA,V,ATA; CTA; TTA,"I, L, L","I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,22,25,2,GTA,V,GAA; GCA; GGA,"E, A, G","A, E, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,22,25,3,GTA,V,GTC; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,23,27,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,23,27,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,23,27,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,24,28,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,24,28,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,24,28,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,25,29,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,25,29,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,25,29,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,26,30,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,26,30,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,26,30,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,27,31,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,27,31,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,27,31,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,28,32,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,28,32,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,28,32,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,29,33,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,29,33,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,29,33,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,30,36,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,30,36,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,30,36,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,31,37,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,31,37,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,31,37,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,32,38,1,AAC,N,CAC; GAC; TAC,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,32,38,2,AAC,N,ACC; AGC; ATC,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,32,38,3,AAC,N,AAA; AAG; AAT,"K, K, N",K,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,33,42,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,33,42,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,33,42,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,34,43,1,AGT,S,CGT; GGT; TGT,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,34,43,2,AGT,S,AAT; ACT; ATT,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,34,43,3,AGT,S,AGA; AGC; AGG,"R, S, R",R,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,35,44,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,35,44,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,35,44,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,36,45,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,36,45,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,36,45,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,37,46,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,37,46,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,37,46,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,38,47,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,38,47,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,38,47,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,39,48,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,39,48,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,39,48,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,40,49,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,40,49,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,40,49,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,41,50,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,41,50,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,41,50,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,42,51,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,42,51,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,42,51,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,43,52,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,43,52,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,43,52,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,44,53,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,44,53,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,44,53,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,45,54,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,45,54,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,45,54,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,46,55,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,46,55,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,46,55,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,47,56,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,47,56,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,47,56,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,48,57,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,48,57,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,48,57,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,49,58,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,49,58,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,49,58,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,50,59,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,50,59,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,50,59,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,51,60,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,51,60,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,51,60,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,52,61,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,52,61,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,52,61,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,53,62,1,AGT,S,CGT; GGT; TGT,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,53,62,2,AGT,S,AAT; ACT; ATT,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,53,62,3,AGT,S,AGA; AGC; AGG,"R, S, R",R,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,54,63,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,54,63,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,54,63,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,55,64,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,55,64,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,55,64,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,56,65,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,56,65,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,56,65,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,57,66,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,57,66,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,57,66,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,58,67,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,58,67,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,58,67,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,59,68,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,59,68,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,59,68,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,60,69,1,GTA,V,ATA; CTA; TTA,"I, L, L","I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,60,69,2,GTA,V,GAA; GCA; GGA,"E, A, G","A, E, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,60,69,3,GTA,V,GTC; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,61,70,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,61,70,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,61,70,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,62,71,1,ATG,M,CTG; GTG; TTG,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,62,71,2,ATG,M,AAG; ACG; AGG,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,62,71,3,ATG,M,ATA; ATC; ATT,"I, I, I",I,0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,63,72,1,CTT,L,ATT; GTT; TTT,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,63,72,2,CTT,L,CAT; CCT; CGT,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,63,72,3,CTT,L,CTA; CTC; CTG,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,64,73,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,64,73,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,64,73,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,65,74,1,GTA,V,ATA; CTA; TTA,"I, L, L","I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,65,74,2,GTA,V,GAA; GCA; GGA,"E, A, G","A, E, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,65,74,3,GTA,V,GTC; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,66,75,1,ACT,T,CCT; GCT; TCT,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,66,75,2,ACT,T,AAT; AGT; ATT,"N, S, I","I, N, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,66,75,3,ACT,T,ACA; ACC; ACG,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,67,76,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,67,76,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,67,76,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,68,77,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,68,77,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,68,77,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,69,78,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,69,78,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,69,78,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,70,79,1,GCA,A,ACA; CCA; TCA,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,70,79,2,GCA,A,GAA; GGA; GTA,"E, G, V","E, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,70,79,3,GCA,A,GCC; GCG; GCT,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,71,80,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,71,80,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,71,80,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,72,81,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,72,81,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,72,81,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,73,82,1,ACA,T,CCA; GCA; TCA,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,73,82,2,ACA,T,AAA; AGA; ATA,"K, R, I","I, K, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,73,82,3,ACA,T,ACC; ACG; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,74,83,1,TTG,L,ATG; CTG; GTG,"M, L, V","M, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,74,83,2,TTG,L,TAG; TCG; TGG,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,74,83,3,TTG,L,TTA; TTC; TTT,"L, F, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,75,84,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,75,84,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,75,84,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,76,85,1,GAA,E,AAA; CAA; TAA,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,76,85,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,76,85,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,77,86,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,77,86,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,77,86,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,78,87,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,78,87,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,78,87,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,79,88,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,79,88,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,79,88,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,80,89,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,80,89,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,80,89,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,81,90,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,81,90,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,81,90,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,82,91,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,82,91,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,82,91,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,83,92,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,83,92,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,83,92,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,84,93,1,CAA,Q,AAA; GAA; TAA,"K, E, Stop/NA","E, K",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,84,93,2,CAA,Q,CCA; CGA; CTA,"P, R, L","L, P, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,84,93,3,CAA,Q,CAC; CAG; CAT,"H, Q, H",H,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,85,94,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,85,94,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,85,94,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,86,95,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,86,95,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,86,95,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,87,96,1,GTA,V,ATA; CTA; TTA,"I, L, L","I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,87,96,2,GTA,V,GAA; GCA; GGA,"E, A, G","A, E, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,87,96,3,GTA,V,GTC; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,88,97,1,GGT,G,AGT; CGT; TGT,"S, R, C","C, R, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,88,97,2,GGT,G,GAT; GCT; GTT,"D, A, V","A, D, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,88,97,3,GGT,G,GGA; GGC; GGG,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,89,98,1,CCT,P,ACT; GCT; TCT,"T, A, S","A, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,89,98,2,CCT,P,CAT; CGT; CTT,"H, R, L","H, L, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,89,98,3,CCT,P,CCA; CCC; CCG,"P, P, P",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,90,99,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,90,99,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,90,99,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,91,100,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,91,100,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,91,100,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,92,101,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,92,101,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,92,101,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,93,102,1,GGT,G,AGT; CGT; TGT,"S, R, C","C, R, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,93,102,2,GGT,G,GAT; GCT; GTT,"D, A, V","A, D, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,93,102,3,GGT,G,GGA; GGC; GGG,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,94,103,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,94,103,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,94,103,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,95,104,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,95,104,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,95,104,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,96,105,1,GGA,G,AGA; CGA; TGA,"R, R, W","R, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,96,105,2,GGA,G,GAA; GCA; GTA,"E, A, V","A, E, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,96,105,3,GGA,G,GGC; GGG; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,97,106,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,97,106,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,97,106,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,98,107,1,CTT,L,ATT; GTT; TTT,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,98,107,2,CTT,L,CAT; CCT; CGT,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,98,107,3,CTT,L,CTA; CTC; CTG,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,99,108,1,CAA,Q,AAA; GAA; TAA,"K, E, Stop/NA","E, K",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,99,108,2,CAA,Q,CCA; CGA; CTA,"P, R, L","L, P, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,99,108,3,CAA,Q,CAC; CAG; CAT,"H, Q, H",H,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,100,109,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,100,109,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,100,109,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,101,110,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,101,110,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,101,110,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,102,111,1,GCA,A,ACA; CCA; TCA,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,102,111,2,GCA,A,GAA; GGA; GTA,"E, G, V","E, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,102,111,3,GCA,A,GCC; GCG; GCT,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,103,112,1,GAT,D,AAT; CAT; TAT,"N, H, Y","H, N, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,103,112,2,GAT,D,GCT; GGT; GTT,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,103,112,3,GAT,D,GAA; GAC; GAG,"E, D, E",E,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,104,113,1,GCA,A,ACA; CCA; TCA,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,104,113,2,GCA,A,GAA; GGA; GTA,"E, G, V","E, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,104,113,3,GCA,A,GCC; GCG; GCT,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,105,114,1,CTT,L,ATT; GTT; TTT,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,105,114,2,CTT,L,CAT; CCT; CGT,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,105,114,3,CTT,L,CTA; CTC; CTG,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,106,115,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,106,115,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,106,115,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,107,116,1,CTT,L,ATT; GTT; TTT,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,107,116,2,CTT,L,CAT; CCT; CGT,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,107,116,3,CTT,L,CTA; CTC; CTG,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,108,117,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,108,117,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,108,117,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,109,118,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,109,118,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,109,118,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,110,119,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,110,119,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,110,119,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,111,120,1,GGA,G,AGA; CGA; TGA,"R, R, W","R, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,111,120,2,GGA,G,GAA; GCA; GTA,"E, A, V","A, E, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,111,120,3,GGA,G,GGC; GGG; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,112,121,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,112,121,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,112,121,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,113,122,1,GCT,A,ACT; CCT; TCT,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,113,122,2,GCT,A,GAT; GGT; GTT,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,113,122,3,GCT,A,GCA; GCC; GCG,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,114,123,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,114,123,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,114,123,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,115,124,1,CCT,P,ACT; GCT; TCT,"T, A, S","A, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,115,124,2,CCT,P,CAT; CGT; CTT,"H, R, L","H, L, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,115,124,3,CCT,P,CCA; CCC; CCG,"P, P, P",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,116,125,1,TCA,S,ACA; CCA; GCA,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,116,125,2,TCA,S,TAA; TGA; TTA,"Stop/NA, W, L","L, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,116,125,3,TCA,S,TCC; TCG; TCT,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,117,126,1,GGT,G,AGT; CGT; TGT,"S, R, C","C, R, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,117,126,2,GGT,G,GAT; GCT; GTT,"D, A, V","A, D, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,117,126,3,GGT,G,GGA; GGC; GGG,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,118,127,1,GCT,A,ACT; CCT; TCT,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,118,127,2,GCT,A,GAT; GGT; GTT,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,118,127,3,GCT,A,GCA; GCC; GCG,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,119,128,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,119,128,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,119,128,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,120,129,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,120,129,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,120,129,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,121,130,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,121,130,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,121,130,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,122,131,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,122,131,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,122,131,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,123,132,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,123,132,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,123,132,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,124,133,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,124,133,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,124,133,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,125,134,1,ACA,T,CCA; GCA; TCA,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,125,134,2,ACA,T,AAA; AGA; ATA,"K, R, I","I, K, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,125,134,3,ACA,T,ACC; ACG; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,126,135,1,ATG,M,CTG; GTG; TTG,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,126,135,2,ATG,M,AAG; ACG; AGG,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,126,135,3,ATG,M,ATA; ATC; ATT,"I, I, I",I,0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,127,136,1,CCT,P,ACT; GCT; TCT,"T, A, S","A, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,127,136,2,CCT,P,CAT; CGT; CTT,"H, R, L","H, L, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,127,136,3,CCT,P,CCA; CCC; CCG,"P, P, P",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,128,137,1,TCA,S,ACA; CCA; GCA,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,128,137,2,TCA,S,TAA; TGA; TTA,"Stop/NA, W, L","L, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,128,137,3,TCA,S,TCC; TCG; TCT,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,129,138,1,CTC,L,ATC; GTC; TTC,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,129,138,2,CTC,L,CAC; CCC; CGC,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,129,138,3,CTC,L,CTA; CTG; CTT,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,130,139,1,GCT,A,ACT; CCT; TCT,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,130,139,2,GCT,A,GAT; GGT; GTT,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,130,139,3,GCT,A,GCA; GCC; GCG,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,131,140,1,GGG,G,AGG; CGG; TGG,"R, R, W","R, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,131,140,2,GGG,G,GAG; GCG; GTG,"E, A, V","A, E, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,131,140,3,GGG,G,GGA; GGC; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,132,141,1,GCT,A,ACT; CCT; TCT,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,132,141,2,GCT,A,GAT; GGT; GTT,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,132,141,3,GCT,A,GCA; GCC; GCG,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,133,142,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,133,142,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,133,142,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,134,143,1,TGT,C,AGT; CGT; GGT,"S, R, G","G, R, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,134,143,2,TGT,C,TAT; TCT; TTT,"Y, S, F","F, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,134,143,3,TGT,C,TGA; TGC; TGG,"W, C, W",W,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,135,144,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,135,144,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,135,144,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,136,145,1,ACT,T,CCT; GCT; TCT,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,136,145,2,ACT,T,AAT; AGT; ATT,"N, S, I","I, N, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,136,145,3,ACT,T,ACA; ACC; ACG,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,137,146,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,137,146,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,137,146,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,138,147,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,138,147,2,TGA,W,TAA; TCA; TTA,"Stop/NA, S, L","L, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,138,147,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,139,148,1,ATG,M,CTG; GTG; TTG,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,139,148,2,ATG,M,AAG; ACG; AGG,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,139,148,3,ATG,M,ATA; ATC; ATT,"I, I, I",I,0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,140,149,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,140,149,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,140,149,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,141,150,1,TCA,S,ACA; CCA; GCA,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,141,150,2,TCA,S,TAA; TGA; TTA,"Stop/NA, W, L","L, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,141,150,3,TCA,S,TCC; TCG; TCT,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,142,151,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,142,151,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,142,151,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,143,152,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,143,152,2,TGA,W,TAA; TCA; TTA,"Stop/NA, S, L","L, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,143,152,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,144,153,1,GGT,G,AGT; CGT; TGT,"S, R, C","C, R, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,144,153,2,GGT,G,GAT; GCT; GTT,"D, A, V","A, D, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,144,153,3,GGT,G,GGA; GGC; GGG,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,145,154,1,CCT,P,ACT; GCT; TCT,"T, A, S","A, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,145,154,2,CCT,P,CAT; CGT; CTT,"H, R, L","H, L, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,145,154,3,CCT,P,CCA; CCC; CCG,"P, P, P",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,146,155,1,AGT,S,CGT; GGT; TGT,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,146,155,2,AGT,S,AAT; ACT; ATT,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,146,155,3,AGT,S,AGA; AGC; AGG,"R, S, R",R,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,147,156,1,TTG,L,ATG; CTG; GTG,"M, L, V","M, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,147,156,2,TTG,L,TAG; TCG; TGG,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,147,156,3,TTG,L,TTA; TTC; TTT,"L, F, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,148,157,1,AGT,S,CGT; GGT; TGT,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,148,157,2,AGT,S,AAT; ACT; ATT,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,148,157,3,AGT,S,AGA; AGC; AGG,"R, S, R",R,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,149,158,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,149,158,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,149,158,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,150,159,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,150,159,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,150,159,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,151,160,1,GAT,D,AAT; CAT; TAT,"N, H, Y","H, N, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,151,160,2,GAT,D,GCT; GGT; GTT,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,151,160,3,GAT,D,GAA; GAC; GAG,"E, D, E",E,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,152,161,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,152,161,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,152,161,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,153,162,1,GAA,E,AAA; CAA; TAA,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,153,162,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,153,162,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,154,164,1,AAC,N,CAC; GAC; TAC,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,154,164,2,AAC,N,ACC; AGC; ATC,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,154,164,3,AAC,N,AAA; AAG; AAT,"K, K, N",K,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,155,165,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,155,165,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,155,165,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,156,167,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,156,167,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,156,167,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,157,168,1,GCT,A,ACT; CCT; TCT,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,157,168,2,GCT,A,GAT; GGT; GTT,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,157,168,3,GCT,A,GCA; GCC; GCG,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,158,169,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,158,169,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,158,169,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,159,170,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,159,170,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,159,170,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,160,172,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,160,172,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,160,172,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,161,173,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,161,173,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,161,173,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,162,174,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,162,174,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,162,174,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,163,175,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,163,175,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,163,175,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,164,176,1,GGT,G,AGT; CGT; TGT,"S, R, C","C, R, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,164,176,2,GGT,G,GAT; GCT; GTT,"D, A, V","A, D, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,164,176,3,GGT,G,GGA; GGC; GGG,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,165,177,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,165,177,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,165,177,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,166,180,1,ATG,M,CTG; GTG; TTG,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,166,180,2,ATG,M,AAG; ACG; AGG,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,166,180,3,ATG,M,ATA; ATC; ATT,"I, I, I",I,0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,167,182,1,ACT,T,CCT; GCT; TCT,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,167,182,2,ACT,T,AAT; AGT; ATT,"N, S, I","I, N, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,167,182,3,ACT,T,ACA; ACC; ACG,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,168,183,1,GGT,G,AGT; CGT; TGT,"S, R, C","C, R, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,168,183,2,GGT,G,GAT; GCT; GTT,"D, A, V","A, D, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,168,183,3,GGT,G,GGA; GGC; GGG,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,169,184,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,169,184,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,169,184,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,170,185,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,170,185,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,170,185,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,171,186,1,AGT,S,CGT; GGT; TGT,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,171,186,2,AGT,S,AAT; ACT; ATT,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,171,186,3,AGT,S,AGA; AGC; AGG,"R, S, R",R,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,172,187,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,172,187,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,172,187,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,173,188,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,173,188,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,173,188,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,174,189,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,174,189,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,174,189,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,175,190,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,175,190,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,175,190,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,176,191,1,TCA,S,ACA; CCA; GCA,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,176,191,2,TCA,S,TAA; TGA; TTA,"Stop/NA, W, L","L, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,176,191,3,TCA,S,TCC; TCG; TCT,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,177,193,1,ATG,M,CTG; GTG; TTG,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,177,193,2,ATG,M,AAG; ACG; AGG,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,177,193,3,ATG,M,ATA; ATC; ATT,"I, I, I",I,0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,178,194,1,GCA,A,ACA; CCA; TCA,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,178,194,2,GCA,A,GAA; GGA; GTA,"E, G, V","E, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,178,194,3,GCA,A,GCC; GCG; GCT,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,179,195,1,GGA,G,AGA; CGA; TGA,"R, R, W","R, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,179,195,2,GGA,G,GAA; GCA; GTA,"E, A, V","A, E, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,179,195,3,GGA,G,GGC; GGG; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,180,196,1,CTA,L,ATA; GTA; TTA,"I, V, L","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,180,196,2,CTA,L,CAA; CCA; CGA,"Q, P, R","P, Q, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,180,196,3,CTA,L,CTC; CTG; CTT,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,181,197,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,181,197,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,181,197,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,182,198,1,GCT,A,ACT; CCT; TCT,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,182,198,2,GCT,A,GAT; GGT; GTT,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,182,198,3,GCT,A,GCA; GCC; GCG,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,183,199,1,GCT,A,ACT; CCT; TCT,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,183,199,2,GCT,A,GAT; GGT; GTT,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,183,199,3,GCT,A,GCA; GCC; GCG,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,184,200,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,184,200,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,184,200,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,185,201,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,185,201,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,185,201,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,186,202,1,ATG,M,CTG; GTG; TTG,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,186,202,2,ATG,M,AAG; ACG; AGG,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,186,202,3,ATG,M,ATA; ATC; ATT,"I, I, I",I,0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,187,203,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,187,203,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,187,203,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,188,204,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,188,204,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,188,204,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,189,205,1,CTT,L,ATT; GTT; TTT,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,189,205,2,CTT,L,CAT; CCT; CGT,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,189,205,3,CTT,L,CTA; CTC; CTG,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,190,207,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,190,207,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,190,207,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,191,208,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,191,208,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,191,208,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,192,209,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,192,209,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,192,209,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,193,210,1,GGT,G,AGT; CGT; TGT,"S, R, C","C, R, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,193,210,2,GGT,G,GAT; GCT; GTT,"D, A, V","A, D, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,193,210,3,GGT,G,GGA; GGC; GGG,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,194,211,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,194,211,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,194,211,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,195,212,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,195,212,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,195,212,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,196,213,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,196,213,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,196,213,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,197,214,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,197,214,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,197,214,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,198,215,1,AAC,N,CAC; GAC; TAC,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,198,215,2,AAC,N,ACC; AGC; ATC,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,198,215,3,AAC,N,AAA; AAG; AAT,"K, K, N",K,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,199,216,1,GTA,V,ATA; CTA; TTA,"I, L, L","I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,199,216,2,GTA,V,GAA; GCA; GGA,"E, A, G","A, E, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,199,216,3,GTA,V,GTC; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,200,217,1,TGC,C,AGC; CGC; GGC,"S, R, G","G, R, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,200,217,2,TGC,C,TAC; TCC; TTC,"Y, S, F","F, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,200,217,3,TGC,C,TGA; TGG; TGT,"W, W, C",W,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,201,218,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,201,218,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,201,218,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,202,219,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,202,219,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,202,219,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,203,220,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,203,220,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,203,220,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,204,221,1,GAA,E,AAA; CAA; TAA,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,204,221,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,204,221,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,205,222,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,205,222,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,205,222,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,206,223,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,206,223,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,206,223,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,207,224,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,207,224,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,207,224,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,208,225,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,208,225,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,208,225,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,209,226,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,209,226,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,209,226,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,210,227,1,GCA,A,ACA; CCA; TCA,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,210,227,2,GCA,A,GAA; GGA; GTA,"E, G, V","E, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,210,227,3,GCA,A,GCC; GCG; GCT,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,211,228,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,211,228,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,211,228,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,212,229,1,GCT,A,ACT; CCT; TCT,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,212,229,2,GCT,A,GAT; GGT; GTT,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,212,229,3,GCT,A,GCA; GCC; GCG,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,213,230,1,GTA,V,ATA; CTA; TTA,"I, L, L","I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,213,230,2,GTA,V,GAA; GCA; GGA,"E, A, G","A, E, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,213,230,3,GTA,V,GTC; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,214,232,1,CAA,Q,AAA; GAA; TAA,"K, E, Stop/NA","E, K",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,214,232,2,CAA,Q,CCA; CGA; CTA,"P, R, L","L, P, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,214,232,3,CAA,Q,CAC; CAG; CAT,"H, Q, H",H,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,215,233,1,GAA,E,AAA; CAA; TAA,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,215,233,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,215,233,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,216,235,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,216,235,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,216,235,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,217,236,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,217,236,2,TGA,W,TAA; TCA; TTA,"Stop/NA, S, L","L, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,217,236,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,218,237,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,218,237,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,218,237,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,219,238,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,219,238,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,219,238,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,220,239,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,220,239,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,220,239,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,221,240,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,221,240,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,221,240,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,222,241,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,222,241,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,222,241,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,223,242,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,223,242,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,223,242,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,224,243,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,224,243,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,224,243,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,225,244,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,225,244,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,225,244,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,226,245,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,226,245,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,226,245,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,227,246,1,TCA,S,ACA; CCA; GCA,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,227,246,2,TCA,S,TAA; TGA; TTA,"Stop/NA, W, L","L, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,227,246,3,TCA,S,TCC; TCG; TCT,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,228,247,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,228,247,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,228,247,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,229,248,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,229,248,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,229,248,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,230,249,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,230,249,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,230,249,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,231,250,1,CTT,L,ATT; GTT; TTT,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,231,250,2,CTT,L,CAT; CCT; CGT,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,231,250,3,CTT,L,CTA; CTC; CTG,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,232,251,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,232,251,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,232,251,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,233,252,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,233,252,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,233,252,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,234,253,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,234,253,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,234,253,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,235,254,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,235,254,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,235,254,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,236,255,1,GAA,E,AAA; CAA; TAA,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,236,255,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,236,255,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,237,256,1,GTA,V,ATA; CTA; TTA,"I, L, L","I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,237,256,2,GTA,V,GAA; GCA; GGA,"E, A, G","A, E, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,237,256,3,GTA,V,GTC; GTG; GTT,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,238,257,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,238,257,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,238,257,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,239,258,1,AGA,R,CGA; GGA; TGA,"R, G, W","G, W",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,239,258,2,AGA,R,AAA; ACA; ATA,"K, T, I","I, K, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,239,258,3,AGA,R,AGC; AGG; AGT,"S, R, S",S,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,240,259,1,ACA,T,CCA; GCA; TCA,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,240,259,2,ACA,T,AAA; AGA; ATA,"K, R, I","I, K, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,240,259,3,ACA,T,ACC; ACG; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,241,260,1,CCA,P,ACA; GCA; TCA,"T, A, S","A, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,241,260,2,CCA,P,CAA; CGA; CTA,"Q, R, L","L, Q, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,241,260,3,CCA,P,CCC; CCG; CCT,"P, P, P",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,242,262,1,GAT,D,AAT; CAT; TAT,"N, H, Y","H, N, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,242,262,2,GAT,D,GCT; GGT; GTT,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,242,262,3,GAT,D,GAA; GAC; GAG,"E, D, E",E,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,243,263,1,CTT,L,ATT; GTT; TTT,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,243,263,2,CTT,L,CAT; CCT; CGT,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,243,263,3,CTT,L,CTA; CTC; CTG,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,244,264,1,GCA,A,ACA; CCA; TCA,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,244,264,2,GCA,A,GAA; GGA; GTA,"E, G, V","E, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,244,264,3,GCA,A,GCC; GCG; GCT,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,245,265,1,GAA,E,AAA; CAA; TAA,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,245,265,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,245,265,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,246,266,1,GCT,A,ACT; CCT; TCT,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,246,266,2,GCT,A,GAT; GGT; GTT,"D, G, V","D, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,246,266,3,GCT,A,GCA; GCC; GCG,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,247,267,1,GAA,E,AAA; CAA; TAA,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,247,267,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,247,267,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,248,268,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,248,268,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,248,268,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,249,269,1,GAA,E,AAA; CAA; TAA,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,249,269,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,249,269,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,250,270,1,CTT,L,ATT; GTT; TTT,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,250,270,2,CTT,L,CAT; CCT; CGT,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,250,270,3,CTT,L,CTA; CTC; CTG,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,251,271,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,251,271,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,251,271,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,252,272,1,ACA,T,CCA; GCA; TCA,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,252,272,2,ACA,T,AAA; AGA; ATA,"K, R, I","I, K, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,252,272,3,ACA,T,ACC; ACG; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,253,273,1,GGT,G,AGT; CGT; TGT,"S, R, C","C, R, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,253,273,2,GGT,G,GAT; GCT; GTT,"D, A, V","A, D, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,253,273,3,GGT,G,GGA; GGC; GGG,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,254,274,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,254,274,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,254,274,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,255,275,1,ACT,T,CCT; GCT; TCT,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,255,275,2,ACT,T,AAT; AGT; ATT,"N, S, I","I, N, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,255,275,3,ACT,T,ACA; ACC; ACG,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,256,276,1,ACA,T,CCA; GCA; TCA,"P, A, S","A, P, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,256,276,2,ACA,T,AAA; AGA; ATA,"K, R, I","I, K, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,256,276,3,ACA,T,ACC; ACG; ACT,"T, T, T",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,257,277,1,GAA,E,AAA; CAA; TAA,"K, Q, Stop/NA","K, Q",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,257,277,2,GAA,E,GCA; GGA; GTA,"A, G, V","A, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,257,277,3,GAA,E,GAC; GAG; GAT,"D, E, D",D,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,258,278,1,TAC,Y,AAC; CAC; GAC,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,258,278,2,TAC,Y,TCC; TGC; TTC,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,258,278,3,TAC,Y,TAA; TAG; TAT,"Stop/NA, Stop/NA, Y",,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,259,279,1,GGA,G,AGA; CGA; TGA,"R, R, W","R, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,259,279,2,GGA,G,GAA; GCA; GTA,"E, A, V","A, E, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,259,279,3,GGA,G,GGC; GGG; GGT,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,260,280,1,GGT,G,AGT; CGT; TGT,"S, R, C","C, R, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,260,280,2,GGT,G,GAT; GCT; GTT,"D, A, V","A, D, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,260,280,3,GGT,G,GGA; GGC; GGG,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,261,281,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,261,281,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,261,281,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,262,282,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,262,282,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,262,282,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,263,283,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,263,283,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,263,283,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,264,284,1,GCA,A,ACA; CCA; TCA,"T, P, S","P, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,264,284,2,GCA,A,GAA; GGA; GTA,"E, G, V","E, G, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,264,284,3,GCA,A,GCC; GCG; GCT,"A, A, A",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,265,285,1,CTT,L,ATT; GTT; TTT,"I, V, F","F, I, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,265,285,2,CTT,L,CAT; CCT; CGT,"H, P, R","H, P, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,265,285,3,CTT,L,CTA; CTC; CTG,"L, L, L",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,266,286,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,266,286,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,266,286,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,267,287,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,267,287,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,267,287,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,268,288,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,268,288,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,268,288,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,269,289,1,GGT,G,AGT; CGT; TGT,"S, R, C","C, R, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,269,289,2,GGT,G,GAT; GCT; GTT,"D, A, V","A, D, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,269,289,3,GGT,G,GGA; GGC; GGG,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,270,292,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,270,292,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,270,292,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,271,293,1,CAT,H,AAT; GAT; TAT,"N, D, Y","D, N, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,271,293,2,CAT,H,CCT; CGT; CTT,"P, R, L","L, P, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,271,293,3,CAT,H,CAA; CAC; CAG,"Q, H, Q",Q,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,272,294,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,272,294,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,272,294,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,273,295,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,273,295,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,273,295,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,274,297,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,274,297,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,274,297,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,275,298,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,275,298,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,275,298,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,276,299,1,TGT,C,AGT; CGT; GGT,"S, R, G","G, R, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,276,299,2,TGT,C,TAT; TCT; TTT,"Y, S, F","F, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,276,299,3,TGT,C,TGA; TGC; TGG,"W, C, W",W,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,277,300,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,277,300,2,TTA,L,TAA; TCA; TGA,"Stop/NA, S, W","S, W",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,277,300,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,278,301,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,278,301,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,278,301,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,279,302,1,AGT,S,CGT; GGT; TGT,"R, G, C","C, G, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,279,302,2,AGT,S,AAT; ACT; ATT,"N, T, I","I, N, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,279,302,3,AGT,S,AGA; AGC; AGG,"R, S, R",R,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,280,303,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,280,303,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,280,303,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.666667,1/3 = 0.333333
+caudatum_clade_B,nadh1-a,281,304,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,281,304,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,281,304,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,282,305,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,282,305,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,282,305,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,283,306,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,283,306,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,283,306,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,284,307,1,GGT,G,AGT; CGT; TGT,"S, R, C","C, R, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,284,307,2,GGT,G,GAT; GCT; GTT,"D, A, V","A, D, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,284,307,3,GGT,G,GGA; GGC; GGG,"G, G, G",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,285,308,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,285,308,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,285,308,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,286,309,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,286,309,2,TGA,W,TAA; TCA; TTA,"Stop/NA, S, L","L, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,286,309,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,287,311,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,287,311,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,287,311,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,288,312,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,288,312,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,288,312,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,289,313,1,AAA,K,CAA; GAA; TAA,"Q, E, Stop/NA","E, Q",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,289,313,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,289,313,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,290,314,1,CCA,P,ACA; GCA; TCA,"T, A, S","A, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,290,314,2,CCA,P,CAA; CGA; CTA,"Q, R, L","L, Q, R",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,290,314,3,CCA,P,CCC; CCG; CCT,"P, P, P",,3/3 = 1.000000,0/3 = 0.000000
+caudatum_clade_B,nadh1-a,291,315,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,291,315,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,291,315,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,292,316,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,292,316,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,292,316,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,293,317,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,293,317,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,293,317,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,294,318,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,294,318,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,294,318,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,295,320,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,295,320,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,295,320,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,296,321,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,296,321,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,296,321,3,TAT,Y,TAA; TAC; TAG,"Stop/NA, Y, Stop/NA",,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,297,322,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,297,322,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,297,322,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.333333,2/3 = 0.666667
+caudatum_clade_B,nadh1-a,298,323,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,298,323,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.000000,3/3 = 1.000000
+caudatum_clade_B,nadh1-a,298,323,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.666667,1/3 = 0.333333

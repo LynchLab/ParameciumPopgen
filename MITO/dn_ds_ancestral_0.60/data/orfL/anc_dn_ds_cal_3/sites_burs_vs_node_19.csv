@@ -1,0 +1,553 @@
+Gene,Species,Species_ResolvedID,Node,Node_ResolvedID,Codon #,Codon_NT_Pos,Position in Codon,Original Codon,Original AA,Mutated Codons,Mutated AAs,Changed AAs,Synonymous Fraction,Non-synonymous Fraction
+orfL,burs,burs,node_19,node_19,1,1-3,1,TTG,L,ATG; CTG; GTG,"M, L, V","M, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,1,1-3,2,TTG,L,TAG; TCG; TGG,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,1,1-3,3,TTG,L,TTA; TTC; TTT,"L, F, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,2,4-6,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,2,4-6,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,2,4-6,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.67,1/3 = 0.33
+orfL,burs,burs,node_19,node_19,3,7-9,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,3,7-9,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,3,7-9,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,6,16-18,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,6,16-18,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,6,16-18,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.67,1/3 = 0.33
+orfL,burs,burs,node_19,node_19,7,19-21,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,7,19-21,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,7,19-21,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,10,28-30,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,10,28-30,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,10,28-30,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.67,1/3 = 0.33
+orfL,burs,burs,node_19,node_19,11,31-33,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,11,31-33,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,11,31-33,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,12,34-36,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,12,34-36,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,12,34-36,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,13,37-39,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,13,37-39,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,13,37-39,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,14,40-42,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,14,40-42,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,14,40-42,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,15,43-45,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,15,43-45,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,15,43-45,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,16,46-48,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,16,46-48,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,16,46-48,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,17,49-51,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,17,49-51,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,17,49-51,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,18,52-54,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,18,52-54,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,18,52-54,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,19,55-57,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,19,55-57,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,19,55-57,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,20,58-60,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,20,58-60,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,20,58-60,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,25,73-75,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,25,73-75,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,25,73-75,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,26,76-78,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,26,76-78,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,26,76-78,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,27,79-81,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,27,79-81,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,27,79-81,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,28,82-84,1,TCA,S,ACA; CCA; GCA,"T, P, A","A, P, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,28,82-84,2,TCA,S,TAA; TGA; TTA,"*, W, L","L, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,28,82-84,3,TCA,S,TCC; TCG; TCT,"S, S, S",,3/3 = 1.00,0/3 = 0.00
+orfL,burs,burs,node_19,node_19,29,85-87,1,GAT,D,AAT; CAT; TAT,"N, H, Y","H, N, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,29,85-87,2,GAT,D,GCT; GGT; GTT,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,29,85-87,3,GAT,D,GAA; GAC; GAG,"E, D, E",E,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,30,88-90,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,30,88-90,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,30,88-90,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,31,91-93,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,31,91-93,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,31,91-93,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,32,94-96,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,32,94-96,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,32,94-96,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.67,1/3 = 0.33
+orfL,burs,burs,node_19,node_19,34,100-102,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,34,100-102,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,34,100-102,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,35,103-105,1,ACA,T,CCA; GCA; TCA,"P, A, S","A, P, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,35,103-105,2,ACA,T,AAA; AGA; ATA,"K, R, I","I, K, R",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,35,103-105,3,ACA,T,ACC; ACG; ACT,"T, T, T",,3/3 = 1.00,0/3 = 0.00
+orfL,burs,burs,node_19,node_19,36,106-108,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,36,106-108,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,36,106-108,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,37,109-111,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,37,109-111,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,37,109-111,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,38,112-114,1,CAA,Q,AAA; GAA; TAA,"K, E, *","E, K",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,38,112-114,2,CAA,Q,CCA; CGA; CTA,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,38,112-114,3,CAA,Q,CAC; CAG; CAT,"H, Q, H",H,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,39,115-117,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,39,115-117,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,39,115-117,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.67,1/3 = 0.33
+orfL,burs,burs,node_19,node_19,40,118-120,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,40,118-120,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,40,118-120,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,41,121-123,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,41,121-123,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,41,121-123,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,42,124-126,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,42,124-126,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,42,124-126,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,43,127-129,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,43,127-129,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,43,127-129,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,44,130-132,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,44,130-132,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,44,130-132,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,45,133-135,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,45,133-135,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,45,133-135,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.00,0/3 = 0.00
+orfL,burs,burs,node_19,node_19,46,136-138,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,46,136-138,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,46,136-138,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,47,139-141,1,AGT,S,CGT; GGT; TGT,"R, G, C","C, G, R",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,47,139-141,2,AGT,S,AAT; ACT; ATT,"N, T, I","I, N, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,47,139-141,3,AGT,S,AGA; AGC; AGG,"R, S, R",R,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,48,142-144,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,48,142-144,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,48,142-144,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,49,145-147,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,49,145-147,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,49,145-147,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.67,1/3 = 0.33
+orfL,burs,burs,node_19,node_19,50,148-150,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,50,148-150,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,50,148-150,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,51,151-153,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,51,151-153,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,51,151-153,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,52,154-156,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,52,154-156,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,52,154-156,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,53,157-159,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,53,157-159,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,53,157-159,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,54,160-162,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,54,160-162,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,54,160-162,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,55,163-165,1,TCA,S,ACA; CCA; GCA,"T, P, A","A, P, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,55,163-165,2,TCA,S,TAA; TGA; TTA,"*, W, L","L, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,55,163-165,3,TCA,S,TCC; TCG; TCT,"S, S, S",,3/3 = 1.00,0/3 = 0.00
+orfL,burs,burs,node_19,node_19,56,166-168,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,56,166-168,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,56,166-168,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.00,0/3 = 0.00
+orfL,burs,burs,node_19,node_19,57,169-171,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,57,169-171,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,57,169-171,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,58,172-174,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,58,172-174,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,58,172-174,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,59,175-177,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,59,175-177,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,59,175-177,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,60,178-180,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,60,178-180,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,60,178-180,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,61,181-183,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,61,181-183,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,61,181-183,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,62,184-186,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,62,184-186,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,62,184-186,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,63,187-189,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,63,187-189,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,63,187-189,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,64,190-192,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,64,190-192,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,64,190-192,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,65,193-195,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,65,193-195,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,65,193-195,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,66,196-198,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,66,196-198,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,66,196-198,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,67,199-201,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,67,199-201,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,67,199-201,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,68,202-204,1,ACT,T,CCT; GCT; TCT,"P, A, S","A, P, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,68,202-204,2,ACT,T,AAT; AGT; ATT,"N, S, I","I, N, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,68,202-204,3,ACT,T,ACA; ACC; ACG,"T, T, T",,3/3 = 1.00,0/3 = 0.00
+orfL,burs,burs,node_19,node_19,69,205-207,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,69,205-207,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,69,205-207,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,70,208-210,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,70,208-210,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,70,208-210,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,71,211-213,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,71,211-213,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,71,211-213,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,72,214-216,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,72,214-216,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,72,214-216,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,73,217-219,1,ATG,M,CTG; GTG; TTG,"L, V, L","L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,73,217-219,2,ATG,M,AAG; ACG; AGG,"K, T, R","K, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,73,217-219,3,ATG,M,ATA; ATC; ATT,"I, I, I",I,0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,74,220-222,1,GAT,D,AAT; CAT; TAT,"N, H, Y","H, N, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,74,220-222,2,GAT,D,GCT; GGT; GTT,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,74,220-222,3,GAT,D,GAA; GAC; GAG,"E, D, E",E,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,75,223-225,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,75,223-225,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,75,223-225,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,76,226-228,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,76,226-228,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,76,226-228,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,77,229-231,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,77,229-231,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,77,229-231,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,78,232-234,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,78,232-234,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,78,232-234,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,79,235-237,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,79,235-237,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,79,235-237,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.67,1/3 = 0.33
+orfL,burs,burs,node_19,node_19,80,238-240,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,80,238-240,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,80,238-240,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,81,241-243,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,81,241-243,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,81,241-243,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,82,244-246,1,CAA,Q,AAA; GAA; TAA,"K, E, *","E, K",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,82,244-246,2,CAA,Q,CCA; CGA; CTA,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,82,244-246,3,CAA,Q,CAC; CAG; CAT,"H, Q, H",H,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,83,247-249,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,83,247-249,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,83,247-249,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.67,1/3 = 0.33
+orfL,burs,burs,node_19,node_19,84,250-252,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,84,250-252,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,84,250-252,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,85,253-255,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,85,253-255,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,85,253-255,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,86,256-258,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,86,256-258,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,86,256-258,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,87,259-261,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,87,259-261,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,87,259-261,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,88,262-264,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,88,262-264,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,88,262-264,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,89,265-267,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,89,265-267,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,89,265-267,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,90,268-270,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,90,268-270,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,90,268-270,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,91,271-273,1,AGT,S,CGT; GGT; TGT,"R, G, C","C, G, R",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,91,271-273,2,AGT,S,AAT; ACT; ATT,"N, T, I","I, N, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,91,271-273,3,AGT,S,AGA; AGC; AGG,"R, S, R",R,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,92,274-276,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,92,274-276,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,92,274-276,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,94,280-282,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,94,280-282,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,94,280-282,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,95,283-285,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,95,283-285,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,95,283-285,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,96,286-288,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,96,286-288,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,96,286-288,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,97,289-291,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,97,289-291,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,97,289-291,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,98,292-294,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,98,292-294,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,98,292-294,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,99,295-297,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,99,295-297,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,99,295-297,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,100,298-300,1,ACA,T,CCA; GCA; TCA,"P, A, S","A, P, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,100,298-300,2,ACA,T,AAA; AGA; ATA,"K, R, I","I, K, R",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,100,298-300,3,ACA,T,ACC; ACG; ACT,"T, T, T",,3/3 = 1.00,0/3 = 0.00
+orfL,burs,burs,node_19,node_19,101,301-303,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,101,301-303,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,101,301-303,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,102,304-306,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,102,304-306,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,102,304-306,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,103,307-309,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,103,307-309,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,103,307-309,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,104,310-312,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,104,310-312,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,104,310-312,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.00,0/3 = 0.00
+orfL,burs,burs,node_19,node_19,105,313-315,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,105,313-315,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,105,313-315,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,106,316-318,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,106,316-318,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,106,316-318,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,107,319-321,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,107,319-321,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,107,319-321,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,108,322-324,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,108,322-324,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,108,322-324,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,109,325-327,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,109,325-327,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,109,325-327,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,110,328-330,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,110,328-330,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,110,328-330,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,111,331-333,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,111,331-333,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,111,331-333,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,112,334-336,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,112,334-336,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,112,334-336,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.67,1/3 = 0.33
+orfL,burs,burs,node_19,node_19,113,337-339,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,113,337-339,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,113,337-339,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,114,340-342,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,114,340-342,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,114,340-342,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,115,343-345,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,115,343-345,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,115,343-345,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.67,1/3 = 0.33
+orfL,burs,burs,node_19,node_19,116,346-348,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,116,346-348,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,116,346-348,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.67,1/3 = 0.33
+orfL,burs,burs,node_19,node_19,117,349-351,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,117,349-351,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,117,349-351,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,118,352-354,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,118,352-354,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,118,352-354,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,119,355-357,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,119,355-357,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,119,355-357,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,120,358-360,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,120,358-360,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,120,358-360,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,121,361-363,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,121,361-363,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,121,361-363,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,122,364-366,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,122,364-366,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,122,364-366,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,123,367-369,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,123,367-369,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,123,367-369,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,124,370-372,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,124,370-372,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,124,370-372,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,125,373-375,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,125,373-375,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,125,373-375,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,126,376-378,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,126,376-378,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,126,376-378,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,127,379-381,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,127,379-381,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,127,379-381,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,128,382-384,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,128,382-384,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,128,382-384,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,129,385-387,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,129,385-387,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,129,385-387,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,130,388-390,1,TCA,S,ACA; CCA; GCA,"T, P, A","A, P, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,130,388-390,2,TCA,S,TAA; TGA; TTA,"*, W, L","L, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,130,388-390,3,TCA,S,TCC; TCG; TCT,"S, S, S",,3/3 = 1.00,0/3 = 0.00
+orfL,burs,burs,node_19,node_19,131,391-393,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,131,391-393,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,131,391-393,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,132,394-396,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,132,394-396,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,132,394-396,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,133,397-399,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,133,397-399,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,133,397-399,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,134,400-402,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,134,400-402,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,134,400-402,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.67,1/3 = 0.33
+orfL,burs,burs,node_19,node_19,135,403-405,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,135,403-405,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,135,403-405,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,136,406-408,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,136,406-408,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,136,406-408,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,137,409-411,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,137,409-411,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,137,409-411,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.67,1/3 = 0.33
+orfL,burs,burs,node_19,node_19,138,412-414,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,138,412-414,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,138,412-414,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,139,415-417,1,TCA,S,ACA; CCA; GCA,"T, P, A","A, P, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,139,415-417,2,TCA,S,TAA; TGA; TTA,"*, W, L","L, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,139,415-417,3,TCA,S,TCC; TCG; TCT,"S, S, S",,3/3 = 1.00,0/3 = 0.00
+orfL,burs,burs,node_19,node_19,140,418-420,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,140,418-420,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,140,418-420,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,141,421-423,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,141,421-423,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,141,421-423,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,142,424-426,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,142,424-426,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,142,424-426,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,143,427-429,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,143,427-429,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,143,427-429,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,144,430-432,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,144,430-432,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,144,430-432,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,145,433-435,1,AAC,N,CAC; GAC; TAC,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,145,433-435,2,AAC,N,ACC; AGC; ATC,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,145,433-435,3,AAC,N,AAA; AAG; AAT,"K, K, N",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,146,436-438,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,146,436-438,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,146,436-438,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,147,439-441,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,147,439-441,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,147,439-441,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,148,442-444,1,AGT,S,CGT; GGT; TGT,"R, G, C","C, G, R",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,148,442-444,2,AGT,S,AAT; ACT; ATT,"N, T, I","I, N, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,148,442-444,3,AGT,S,AGA; AGC; AGG,"R, S, R",R,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,149,445-447,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,149,445-447,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,149,445-447,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,150,448-450,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,150,448-450,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,150,448-450,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,151,451-453,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,151,451-453,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,151,451-453,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,152,454-456,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,152,454-456,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,152,454-456,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,153,457-459,1,CAT,H,AAT; GAT; TAT,"N, D, Y","D, N, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,153,457-459,2,CAT,H,CCT; CGT; CTT,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,153,457-459,3,CAT,H,CAA; CAC; CAG,"Q, H, Q",Q,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,154,460-462,1,CAT,H,AAT; GAT; TAT,"N, D, Y","D, N, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,154,460-462,2,CAT,H,CCT; CGT; CTT,"P, R, L","L, P, R",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,154,460-462,3,CAT,H,CAA; CAC; CAG,"Q, H, Q",Q,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,155,463-465,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,155,463-465,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,155,463-465,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,156,466-468,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,156,466-468,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,156,466-468,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,157,469-471,1,GTA,V,ATA; CTA; TTA,"I, L, L","I, L",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,157,469-471,2,GTA,V,GAA; GCA; GGA,"E, A, G","A, E, G",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,157,469-471,3,GTA,V,GTC; GTG; GTT,"V, V, V",,3/3 = 1.00,0/3 = 0.00
+orfL,burs,burs,node_19,node_19,158,472-474,1,ACG,T,CCG; GCG; TCG,"P, A, S","A, P, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,158,472-474,2,ACG,T,AAG; AGG; ATG,"K, R, M","K, M, R",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,158,472-474,3,ACG,T,ACA; ACC; ACT,"T, T, T",,3/3 = 1.00,0/3 = 0.00
+orfL,burs,burs,node_19,node_19,159,475-477,1,ATA,I,CTA; GTA; TTA,"L, V, L","L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,159,475-477,2,ATA,I,AAA; ACA; AGA,"K, T, R","K, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,159,475-477,3,ATA,I,ATC; ATG; ATT,"I, M, I",M,2/3 = 0.67,1/3 = 0.33
+orfL,burs,burs,node_19,node_19,160,478-480,1,AGT,S,CGT; GGT; TGT,"R, G, C","C, G, R",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,160,478-480,2,AGT,S,AAT; ACT; ATT,"N, T, I","I, N, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,160,478-480,3,AGT,S,AGA; AGC; AGG,"R, S, R",R,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,162,484-486,1,GAT,D,AAT; CAT; TAT,"N, H, Y","H, N, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,162,484-486,2,GAT,D,GCT; GGT; GTT,"A, G, V","A, G, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,162,484-486,3,GAT,D,GAA; GAC; GAG,"E, D, E",E,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,163,487-489,1,TCT,S,ACT; CCT; GCT,"T, P, A","A, P, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,163,487-489,2,TCT,S,TAT; TGT; TTT,"Y, C, F","C, F, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,163,487-489,3,TCT,S,TCA; TCC; TCG,"S, S, S",,3/3 = 1.00,0/3 = 0.00
+orfL,burs,burs,node_19,node_19,164,490-492,1,TCA,S,ACA; CCA; GCA,"T, P, A","A, P, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,164,490-492,2,TCA,S,TAA; TGA; TTA,"*, W, L","L, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,164,490-492,3,TCA,S,TCC; TCG; TCT,"S, S, S",,3/3 = 1.00,0/3 = 0.00
+orfL,burs,burs,node_19,node_19,165,493-495,1,TGA,W,AGA; CGA; GGA,"R, R, G","G, R",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,165,493-495,2,TGA,W,TAA; TCA; TTA,"*, S, L","L, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,165,493-495,3,TGA,W,TGC; TGG; TGT,"C, W, C",C,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,166,496-498,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,166,496-498,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,166,496-498,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,167,499-501,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,167,499-501,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,167,499-501,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,168,502-504,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,168,502-504,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,168,502-504,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,169,505-507,1,AAA,K,CAA; GAA; TAA,"Q, E, *","E, Q",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,169,505-507,2,AAA,K,ACA; AGA; ATA,"T, R, I","I, R, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,169,505-507,3,AAA,K,AAC; AAG; AAT,"N, K, N",N,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,170,508-510,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,170,508-510,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,170,508-510,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,171,511-513,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,171,511-513,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,171,511-513,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,172,514-516,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,172,514-516,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,172,514-516,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,173,517-519,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,173,517-519,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,173,517-519,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,174,520-522,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,174,520-522,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,174,520-522,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,175,523-525,1,CCT,P,ACT; GCT; TCT,"T, A, S","A, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,175,523-525,2,CCT,P,CAT; CGT; CTT,"H, R, L","H, L, R",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,175,523-525,3,CCT,P,CCA; CCC; CCG,"P, P, P",,3/3 = 1.00,0/3 = 0.00
+orfL,burs,burs,node_19,node_19,176,526-528,1,GTT,V,ATT; CTT; TTT,"I, L, F","F, I, L",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,176,526-528,2,GTT,V,GAT; GCT; GGT,"D, A, G","A, D, G",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,176,526-528,3,GTT,V,GTA; GTC; GTG,"V, V, V",,3/3 = 1.00,0/3 = 0.00
+orfL,burs,burs,node_19,node_19,177,529-531,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,177,529-531,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,177,529-531,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.67,1/3 = 0.33
+orfL,burs,burs,node_19,node_19,178,532-534,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,178,532-534,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,178,532-534,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,179,535-537,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,179,535-537,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,179,535-537,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,180,538-540,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,180,538-540,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,180,538-540,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,181,541-543,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,181,541-543,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,181,541-543,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,182,544-546,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,182,544-546,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,182,544-546,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,183,547-549,1,TCA,S,ACA; CCA; GCA,"T, P, A","A, P, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,183,547-549,2,TCA,S,TAA; TGA; TTA,"*, W, L","L, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,183,547-549,3,TCA,S,TCC; TCG; TCT,"S, S, S",,3/3 = 1.00,0/3 = 0.00
+orfL,burs,burs,node_19,node_19,184,550-552,1,ATT,I,CTT; GTT; TTT,"L, V, F","F, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,184,550-552,2,ATT,I,AAT; ACT; AGT,"N, T, S","N, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,184,550-552,3,ATT,I,ATA; ATC; ATG,"I, I, M",M,2/3 = 0.67,1/3 = 0.33
+orfL,burs,burs,node_19,node_19,185,553-555,1,AAT,N,CAT; GAT; TAT,"H, D, Y","D, H, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,185,553-555,2,AAT,N,ACT; AGT; ATT,"T, S, I","I, S, T",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,185,553-555,3,AAT,N,AAA; AAC; AAG,"K, N, K",K,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,186,556-558,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,186,556-558,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,186,556-558,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,187,559-561,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,187,559-561,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,187,559-561,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,188,562-564,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,188,562-564,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,188,562-564,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,189,565-567,1,TAT,Y,AAT; CAT; GAT,"N, H, D","D, H, N",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,189,565-567,2,TAT,Y,TCT; TGT; TTT,"S, C, F","C, F, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,189,565-567,3,TAT,Y,TAA; TAC; TAG,"*, Y, *",,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,190,568-570,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,190,568-570,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,190,568-570,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,191,571-573,1,ACT,T,CCT; GCT; TCT,"P, A, S","A, P, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,191,571-573,2,ACT,T,AAT; AGT; ATT,"N, S, I","I, N, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,191,571-573,3,ACT,T,ACA; ACC; ACG,"T, T, T",,3/3 = 1.00,0/3 = 0.00
+orfL,burs,burs,node_19,node_19,192,574-576,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,192,574-576,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,192,574-576,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,193,577-579,1,TGT,C,AGT; CGT; GGT,"S, R, G","G, R, S",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,193,577-579,2,TGT,C,TAT; TCT; TTT,"Y, S, F","F, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,193,577-579,3,TGT,C,TGA; TGC; TGG,"W, C, W",W,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,194,580-582,1,TTT,F,ATT; CTT; GTT,"I, L, V","I, L, V",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,194,580-582,2,TTT,F,TAT; TCT; TGT,"Y, S, C","C, S, Y",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,194,580-582,3,TTT,F,TTA; TTC; TTG,"L, F, L",L,1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,195,583-585,1,TTA,L,ATA; CTA; GTA,"I, L, V","I, V",1/3 = 0.33,2/3 = 0.67
+orfL,burs,burs,node_19,node_19,195,583-585,2,TTA,L,TAA; TCA; TGA,"*, S, W","S, W",0/3 = 0.00,3/3 = 1.00
+orfL,burs,burs,node_19,node_19,195,583-585,3,TTA,L,TTC; TTG; TTT,"F, L, F",F,1/3 = 0.33,2/3 = 0.67

@@ -1,0 +1,470 @@
+
+Before deleting alignment gaps
+     21    192
+
+sexa                            --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- ATG GTT GAT GCT TTT TTG CAC CTC TTA AAG TGT TAT TTC ATT AGC TTT CAG TAT TTT ACT AAA AAA AAT TCA AAA TTG ATT TGA AAG CTT GTT TTT TTT TGC ATT CTT TTA AAT CTT GGA ATT TTT TAT ATT TCC GTA TCT TTT ??? 
+tetr                            --- --- --- --- --- --- --- --- --- ATT GAT TTT TAT CTT TTT ATG GTT GAT GCT TTT TTG CAC CTC TTA AAA TGC TAC TTT ATT AGC TTC CAG TAC TTC ACT AAG AAA AAT TCT AAG CTT ATT TGA AAG ATA GTC TTT TTT TGC GTT CTT TTG AAC CTC GGA CTT TTT TAT ATT TCT GTA TCT TTT ??? 
+quin                            --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- ATG GTT GAT GCT TTT TTG CAC CTC TTA AAA TGT TAT TTT ATT AGT TTT CAG TAC TTT ACT AAA AAA AAC TCA AAG CTT ATT TGA AAG CTA GTT TTT TTT TGT ATT CTC TTA AAT CTC GGA ATC TTT TAT ATC TCC GTA TCC TTT ??? 
+psch                            --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- ATG GTT GAT GCT TTT TTG CAC CTC TTA AAA TGT TAC TTT ATT AGT TTT CAA TAC TTT ACT AAA AAA AAC GCA AAG CTA ATC TGA AAG ATA GTC TTC TTT TGC GTT CTT TTA AAC CTC GGT ATT TTT TAC ATT TCT GTG TCT TTC ??? 
+tria                            --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- ATG GTT GAT GCT TTT TTG CAC CTC TTA AAA TGT TAC CTC ATT AGT TTT CAG TAT TTT ACT AAG AAG AAC TCA AAG TTG ATT TGA AAG ATA GTC TTC TTT TGT ATT CTT TTA AAT CTT GGA ATT TTT TAT AGC TAC GTG TCC TTC ??? 
+prim_A                          --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- ATG GTT GAT GCT TTT TTG CAC CTC TTA AAA TGC TAC CTC ATT AGT TTT CAG TAC TTT ACT AAG AAG AAC TCA AAG TTG ATT TGA AAG ATA ATC TTC TTT TGC ATC CTT TTA AAT CTC GGT CTT TTT TAC AGC TAC GTC TCC TTT ??? 
+foki                            --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- ATG ATC AAT GCT TTT ATT CAT TTT TTA AAA TGT TAT TTT ATT AAT TTT CAA TAT TTT TCA AAA AAA AGT ATA AAA TTT ATT TGA AAA ATT ATT TTT TAT GCT ATT TTA TTT AGT TTA TTT TAC TTT TAT GTA TCA ATT ATT TTT ??? 
+quad                            --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- ATG GTT GAC GCT TTT TTG CAC CTC TTA AAA TGT TAC TTT ATT AGT TTT CAG TAC TTT ACT AAA AAG AAC GCA AAG TTA ATC TGG AAG ATA GTT TTT TTT TGC GTA CTC TTG AAT CTT GGT ATT TTT TAC ATC TCC GTA TCC TTT ??? 
+caud_A                          --- --- --- --- --- --- --- --- --- --- CTG CAT AAC TTA TTT ATG ATA GAT GCA TTT GTA CAC TTA CTT AAA TGC TAT TTT ATT AGT TTT CAA TAT TTT ACA AAA AAA AAT ATT AAG CTA ATA TGA AAA GCT GTT TTT TAT TCT ATT TTA TTA AAT TTA TTT ATT TTT TAT TTT TTT TTA ATA TTT ??? 
+biau                            --- --- --- --- --- --- --- --- ATT ATG ATT TCA GTT TTT TTT ATG GTT GAT GCT TTT TTG CAC CTC TTA AAA TGT TAT TTT ATT AGT TTT CAG TAT TTT ACT AAA AAA AAC TCA AAG CTT ATT TGA AAG CTA GTT TTT TTT TGT ATT CTC TTA AAT CTC GGA ATC TTT TAT ATT TCC GTA TCC TTT ??? 
+deca                            --- --- --- --- --- --- --- ATT AAT CTT GAT TTT TTT TTT TTC ATG ATT GAC GCA TTT TTG CAC CTA CTA AAA TGC TAT TTT ATT AGC TTC CAA TAC TTT ACT AAG AAG AAC TCT AAG CTC ATA TGA AAG CTC GTC TTC TTC TGT GTT CTT TTA AAT CTT GGA ATT TTC TAC ATC TCC GTC TCT TTT ??? 
+dode                            --- --- --- --- --- --- --- ATT AAT CTT GAT TTC TAT TTT TTT ATG GTT GAC GCT TTT TTG CAC CTC TTA AAA TGT TAC TTT ATT AGC TTC CAG TAC TTT ACT AAA AAG AAC TCT AAG CTT ATC TGA AAG CTA GTT TTC TTC TGC GTT CTT TTG AAC CTT GGA ATT TTT TAT GCC TCC GTC TCC TTT ??? 
+jenn                            GTA GGA TGA --- --- --- --- --- --- TGA TCG TTT TTT TTT TTT ATG GTT GAT GCC TTT TTG CAC CTC TTA AAG TGT TAC TTT ATA AGT TTT CAG TAC TTT ACT AAG AAG AAC TCA AAG TTA ATT TGA AAG ATC GTC TTT TTT TGC ATC CTC CTC AAC CTT GGA GTT TTT TAC ATA TCC ACA TTC TTC ??? 
+mult                            --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- ATG ATT AGT GCT TTT ATA CAT TTT TTA AAA TGT TAT TTT ATT AAT TTT CAG TAT TTT ACA AAA AAG AAT ACA AAT TTT ATT TGA AAA ATT ATT TTT TAT ACT ATT TTA TTA AGT TTA TTT TTT TTT TAT TTT AAT CTT TTT TTT ??? 
+nova                            --- --- --- --- --- --- --- ATA CTG ATT TAT TTT TTT TTT TTT ATG GTT GAT GCT TTT TTG CAC CTC TTA AAA TGT TAC TTT ATT AGT TTT CAG TAC TTT ACT AAG AAG AAC TCA AAG TTG ATT TGA AAG ATA GTC TTC TTT TGT ATT CTT TTA AAC CTC GGA ATC TTT TAT ACC TCC ATA TCC TTT ??? 
+octa                            --- --- ATA AAA AAA --- ATT AAT CTT GAT TTA TAT TTT TTT TTT ATG GTT GAT GCT TTT TTG CAC CTC TTA AAA TGT TAC TTT ATT AGT TTT CAA TAT TTC ACT AAA AAG AAC TCC AAG CTT ATT TGG AAG CTA GTG TTC TTT TGT GTT CTT TTG AAT CTT GGA ATT TTT TAT ATC TCT GTA TCC TTC ??? 
+pent                            --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- ATG GTT GAT GCT TTT TTG CAC CTC TTA AAA TGC TAC CTC ATT AGT TTT CAA TAC TTT ACT AAG AAA AAC TCA AAG TTG ATT TGA AAG ATA ATC TTC TTT TGC ATC CTT TTA AAC CTC GGC CTT TTT TAT AGC TAC ATC TCC TTC ??? 
+sonn                            CTG TTG TGA AAT AAG CCT GGA ATT GTG ATT CTT CTT TTT TTT TTT ATG GTC GAT GCT TTT TTG CAC CTC TTA AAG TGT TAT TTT ATA AGC TTC CAG TAC TTT ACT AAA AAG AAT TCA AAG CTA ATT TGA AAG TTA GTT TTT TTT TGT ATT CTT TTT AAT CTC GGG GTT TTC TAT GTG TCT ACT TTC TTC ??? 
+tred                            --- CTG TTA AAT AAG --- GCT TTA ATG ATG ATT TTT TTT TTT TTT ATG ATT GAT GCT TTT TTG CAC CTC CTA AAG TGT TAT TTC ATC AGC TTC CAA TAC TTC ACT AAG AAG AAC TCA AAG TTG ATT TGA AAG ATA GTC TTT TTT TGT GTT CTC TTA AAC CTT GGA ATC TTC TAC ACT TCT GTA TCT TTT ??? 
+prim_B                          --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- ATG GTT GAT GCT TTT TTG CAC CTC TTA AAA TGT TAC CTC ATT AGT TTT CAA TAC TTT ACT AAG AAA AAC TCA AAG TTG ATT TGA AAG ATA ATC TTC TTT TGC ATC CTT TTA AAC CTC GGC CTT TTT TAT AGC TAC ATC TCC TTC ??? 
+caud_B                          ATA ACT TAT --- --- --- --- --- GTT TTT CTG TAT AAC TTA TTT ATG ATA GAT GCA TTT GTA CAC TTA CTT AAA TGC TAC TTT ATT AGT TTT CAA TAT TTT ACA AAA AAA AAT ATT AAA CTA ATA TGA AAA GCT GTT TTT TAT TCT ATT TTA TTA AAT TTA TTT ATT TTT TAT TTT TTT TTA ATA TTT ??? 
+
+
+
+After deleting gaps. 144 sites
+     21    144
+
+sexa                            ATG GTT GAT GCT TTT TTG CAC CTC TTA AAG TGT TAT TTC ATT AGC TTT CAG TAT TTT ACT AAA AAA AAT TCA AAA TTG ATT TGA AAG CTT GTT TTT TTT TGC ATT CTT TTA AAT CTT GGA ATT TTT TAT ATT TCC GTA TCT TTT 
+tetr                            ATG GTT GAT GCT TTT TTG CAC CTC TTA AAA TGC TAC TTT ATT AGC TTC CAG TAC TTC ACT AAG AAA AAT TCT AAG CTT ATT TGA AAG ATA GTC TTT TTT TGC GTT CTT TTG AAC CTC GGA CTT TTT TAT ATT TCT GTA TCT TTT 
+quin                            ATG GTT GAT GCT TTT TTG CAC CTC TTA AAA TGT TAT TTT ATT AGT TTT CAG TAC TTT ACT AAA AAA AAC TCA AAG CTT ATT TGA AAG CTA GTT TTT TTT TGT ATT CTC TTA AAT CTC GGA ATC TTT TAT ATC TCC GTA TCC TTT 
+psch                            ATG GTT GAT GCT TTT TTG CAC CTC TTA AAA TGT TAC TTT ATT AGT TTT CAA TAC TTT ACT AAA AAA AAC GCA AAG CTA ATC TGA AAG ATA GTC TTC TTT TGC GTT CTT TTA AAC CTC GGT ATT TTT TAC ATT TCT GTG TCT TTC 
+tria                            ATG GTT GAT GCT TTT TTG CAC CTC TTA AAA TGT TAC CTC ATT AGT TTT CAG TAT TTT ACT AAG AAG AAC TCA AAG TTG ATT TGA AAG ATA GTC TTC TTT TGT ATT CTT TTA AAT CTT GGA ATT TTT TAT AGC TAC GTG TCC TTC 
+prim_A                          ATG GTT GAT GCT TTT TTG CAC CTC TTA AAA TGC TAC CTC ATT AGT TTT CAG TAC TTT ACT AAG AAG AAC TCA AAG TTG ATT TGA AAG ATA ATC TTC TTT TGC ATC CTT TTA AAT CTC GGT CTT TTT TAC AGC TAC GTC TCC TTT 
+foki                            ATG ATC AAT GCT TTT ATT CAT TTT TTA AAA TGT TAT TTT ATT AAT TTT CAA TAT TTT TCA AAA AAA AGT ATA AAA TTT ATT TGA AAA ATT ATT TTT TAT GCT ATT TTA TTT AGT TTA TTT TAC TTT TAT GTA TCA ATT ATT TTT 
+quad                            ATG GTT GAC GCT TTT TTG CAC CTC TTA AAA TGT TAC TTT ATT AGT TTT CAG TAC TTT ACT AAA AAG AAC GCA AAG TTA ATC TGG AAG ATA GTT TTT TTT TGC GTA CTC TTG AAT CTT GGT ATT TTT TAC ATC TCC GTA TCC TTT 
+caud_A                          ATG ATA GAT GCA TTT GTA CAC TTA CTT AAA TGC TAT TTT ATT AGT TTT CAA TAT TTT ACA AAA AAA AAT ATT AAG CTA ATA TGA AAA GCT GTT TTT TAT TCT ATT TTA TTA AAT TTA TTT ATT TTT TAT TTT TTT TTA ATA TTT 
+biau                            ATG GTT GAT GCT TTT TTG CAC CTC TTA AAA TGT TAT TTT ATT AGT TTT CAG TAT TTT ACT AAA AAA AAC TCA AAG CTT ATT TGA AAG CTA GTT TTT TTT TGT ATT CTC TTA AAT CTC GGA ATC TTT TAT ATT TCC GTA TCC TTT 
+deca                            ATG ATT GAC GCA TTT TTG CAC CTA CTA AAA TGC TAT TTT ATT AGC TTC CAA TAC TTT ACT AAG AAG AAC TCT AAG CTC ATA TGA AAG CTC GTC TTC TTC TGT GTT CTT TTA AAT CTT GGA ATT TTC TAC ATC TCC GTC TCT TTT 
+dode                            ATG GTT GAC GCT TTT TTG CAC CTC TTA AAA TGT TAC TTT ATT AGC TTC CAG TAC TTT ACT AAA AAG AAC TCT AAG CTT ATC TGA AAG CTA GTT TTC TTC TGC GTT CTT TTG AAC CTT GGA ATT TTT TAT GCC TCC GTC TCC TTT 
+jenn                            ATG GTT GAT GCC TTT TTG CAC CTC TTA AAG TGT TAC TTT ATA AGT TTT CAG TAC TTT ACT AAG AAG AAC TCA AAG TTA ATT TGA AAG ATC GTC TTT TTT TGC ATC CTC CTC AAC CTT GGA GTT TTT TAC ATA TCC ACA TTC TTC 
+mult                            ATG ATT AGT GCT TTT ATA CAT TTT TTA AAA TGT TAT TTT ATT AAT TTT CAG TAT TTT ACA AAA AAG AAT ACA AAT TTT ATT TGA AAA ATT ATT TTT TAT ACT ATT TTA TTA AGT TTA TTT TTT TTT TAT TTT AAT CTT TTT TTT 
+nova                            ATG GTT GAT GCT TTT TTG CAC CTC TTA AAA TGT TAC TTT ATT AGT TTT CAG TAC TTT ACT AAG AAG AAC TCA AAG TTG ATT TGA AAG ATA GTC TTC TTT TGT ATT CTT TTA AAC CTC GGA ATC TTT TAT ACC TCC ATA TCC TTT 
+octa                            ATG GTT GAT GCT TTT TTG CAC CTC TTA AAA TGT TAC TTT ATT AGT TTT CAA TAT TTC ACT AAA AAG AAC TCC AAG CTT ATT TGG AAG CTA GTG TTC TTT TGT GTT CTT TTG AAT CTT GGA ATT TTT TAT ATC TCT GTA TCC TTC 
+pent                            ATG GTT GAT GCT TTT TTG CAC CTC TTA AAA TGC TAC CTC ATT AGT TTT CAA TAC TTT ACT AAG AAA AAC TCA AAG TTG ATT TGA AAG ATA ATC TTC TTT TGC ATC CTT TTA AAC CTC GGC CTT TTT TAT AGC TAC ATC TCC TTC 
+sonn                            ATG GTC GAT GCT TTT TTG CAC CTC TTA AAG TGT TAT TTT ATA AGC TTC CAG TAC TTT ACT AAA AAG AAT TCA AAG CTA ATT TGA AAG TTA GTT TTT TTT TGT ATT CTT TTT AAT CTC GGG GTT TTC TAT GTG TCT ACT TTC TTC 
+tred                            ATG ATT GAT GCT TTT TTG CAC CTC CTA AAG TGT TAT TTC ATC AGC TTC CAA TAC TTC ACT AAG AAG AAC TCA AAG TTG ATT TGA AAG ATA GTC TTT TTT TGT GTT CTC TTA AAC CTT GGA ATC TTC TAC ACT TCT GTA TCT TTT 
+prim_B                          ATG GTT GAT GCT TTT TTG CAC CTC TTA AAA TGT TAC CTC ATT AGT TTT CAA TAC TTT ACT AAG AAA AAC TCA AAG TTG ATT TGA AAG ATA ATC TTC TTT TGC ATC CTT TTA AAC CTC GGC CTT TTT TAT AGC TAC ATC TCC TTC 
+caud_B                          ATG ATA GAT GCA TTT GTA CAC TTA CTT AAA TGC TAC TTT ATT AGT TTT CAA TAT TTT ACA AAA AAA AAT ATT AAA CTA ATA TGA AAA GCT GTT TTT TAT TCT ATT TTA TTA AAT TTA TTT ATT TTT TAT TTT TTT TTA ATA TTT 
+
+
+
+Printing out site pattern counts
+
+
+        21        144  P
+
+sexa                            AAA AAA AAA AAG AAG AAT AAT ACT AGC ATG ATT ATT ATT ATT ATT CAC CAG CTC CTT CTT CTT GAT GCT GGA GTA GTT GTT TAT TAT TAT TCA TCC TCT TGA TGC TGT TTA TTA TTC TTG TTG TTT TTT TTT TTT TTT TTT TTT 
+tetr                            ... ..G ..G ..A ... ..C ... ... ... ... ... ... ... C.. G.. ... ... ... A.A ..C ... ... ... ... ... ..C ... ..C ..C ... ..T ..T ... ... ... ..C ... ..G ..T C.T ... ..C ..C ... ... ... ... ... 
+quin                            ... ... ..G ..A ... ... ..C ... ..T ... ..C ... ... ..C ... ... ... ... ..A ..C ..C ... ... ... ... ... ... ..C ... ... ... ... ..C ... ..T ... ... ... ..T C.T ... ... ... ... ... ... ... ... 
+psch                            ... ... ..G ..A ... ..C ..C ... ..T ... ... ..C ... ... G.. ... ..A ... A.A ..C ... ... ... ..T ..G ..C ... ..C ..C ..C G.. ..T ... ... ... ... ... ... ..T C.A ... ... ... ..C ..C ... ... ... 
+tria                            ..G ..G ..G ..A ... ... ..C ... ..T ... .GC ... ... ... ... ... ... ... A.A ... ... ... ... ... ..G ..C ... ... ..C ... ... .A. ..C ... ..T ... ... ... C.. ... ... ... ... ..C ..C ... ... ... 
+prim_A                          ..G ..G ..G ..A ... ... ..C ... ..T ... .GC ... ... C.. ..C ... ... ... A.A ..C ... ... ... ..T ..C A.C ... ..C ..C ..C ... .A. ..C ... ... ..C ... ... C.. ... ... ... ... ..C ... ... ... ... 
+foki                            ... ... ... ..A ..A .G. .G. T.A .AT ... G.A ... ... TAC ... ..T ..A T.T A.. T.A T.A A.. ... TTT A.T A.. A.C ... ... ... AT. ..A AT. ... GCT ... ... ..T ..T ..T A.T ... ... ... ... .A. ... ... 
+quad                            ..G ... ..G ..A ... ... ..C ... ..T ... ..C ..C ... ... G.A ... ... ... A.A ... ..C ..C ... ..T ... ... ... ..C ..C ..C G.. ... ..C ..G ... ... ... ..G ..T ..A ... ... ... ... ... ... ... ... 
+caud_A                          ... ... ..G ..A ..A ... ... ..A ..T ... T.. ..A ... ... ... ... ..A T.A GC. T.A T.A ... ..A TTT T.. ... A.A ... ... ... ATT .TT ATA ... .CT ..C C.T ... ..T C.A G.A ... ... ... ... .A. ... ... 
+biau                            ... ... ..G ..A ... ... ..C ... ..T ... ... ... ... ..C ... ... ... ... ..A ..C ..C ... ... ... ... ... ... ... ... ... ... ... ..C ... ..T ... ... ... ..T C.T ... ... ... ... ... ... ... ... 
+deca                            ..G ..G ..G ..A ... ... ..C ... ... ... ..C ..A ... ... G.. ... ..A ..A ..C ... ... ..C ..A ... ..C ..C A.. ..C ... ..C ..T ... ... ... ..T ..C C.. ... ..T C.C ... ..C ... ..C ... ..C ..C ... 
+dode                            ..G ... ..G ..A ... ..C ..C ... ... ... GCC ..C ... ... G.. ... ... ... ..A ... ... ..C ... ... ..C ... ... ..C ..C ... ..T ... ..C ... ... ... ... ..G ..T C.T ... ..C ... ..C ... ..C ... ... 
+jenn                            ..G ..G ..G ... ... ..C ..C ... ..T ... ..A ... ..A G.. ..C ... ... ... A.C ... ..C ... ..C ... AC. ..C ... ..C ..C ..C ... ... .TC ... ... ... ... C.C ..T ..A ... ... ... ... ..C ... ... ... 
+mult                            ..G ... ..T ..A ..A .G. ... ..A .AT ... T.. ... ... T.. ... ..T ... T.T A.. T.A T.A AG. ... TTT C.T A.. A.. ... ... ... A.. AAT .T. ... ACT ... ... ... ..T ..T A.A ... ... ... ... .A. ... ... 
+nova                            ..G ..G ..G ..A ... ..C ..C ... ..T ... .CC ... ... ..C ... ... ... ... A.A ..C ... ... ... ... A.. ..C ... ..C ..C ... ... ... ..C ... ..T ... ... ... ..T ... ... ... ... ..C ... ... ... ... 
+octa                            ..G ... ..G ..A ... ... ..C ... ..T ... ..C ... ... ... G.. ... ..A ... ..A ... ... ... ... ... ... ..G ... ... ..C ... ..C ..T ..C ..G ..T ... ... ..G ..T C.T ... ... ..C ..C ..C ... ... ... 
+pent                            ... ..G ..G ..A ... ..C ..C ... ..T ... .GC ... ... C.. ..C ... ..A ... A.A ..C ... ... ... ..C A.C A.C ... ..C ..C ... ... .A. ..C ... ... ..C ... ... C.. ... ... ... ... ..C ..C ... ... ... 
+sonn                            ..G ... ..G ... ... ... ... ... ... ... G.G ... ..A G.. ... ... ... ... T.A ..C ... ... ... ..G ACT ... ..C ..C ... ... ... ..T .TC ... ..T ... ... ..T ..T C.A ... ..C ... ... ..C ... ..C ... 
+tred                            ..G ..G ..G ... ... ..C ..C ... ... ... .C. ... ..C ..C G.. ... ..A ... A.A ... ..C ... ... ... ... ..C A.. ..C ... ..C ... ..T ... ... ..T ... C.. ... ... ... ... ..C ..C ... ... ... ..C ... 
+prim_B                          ... ..G ..G ..A ... ..C ..C ... ..T ... .GC ... ... C.. ..C ... ..A ... A.A ..C ... ... ... ..C A.C A.C ... ..C ..C ... ... .A. ..C ... ... ... ... ... C.. ... ... ... ... ..C ..C ... ... ... 
+caud_B                          ... ... ... ..A ..A ... ... ..A ..T ... T.. ..A ... ... ... ... ..A T.A GC. T.A T.A ... ..A TTT T.. ... A.A ... ..C ... ATT .TT ATA ... .CT ..C C.T ... ..T C.A G.A ... ... ... ... .A. ... ... 
+
+    1    1    1    1    1    1    1    1    1    1    1    1    1    1    1
+    1    1    1    1    1    1    1    1    1    1    1    1    1    1    1
+    1    1    1    1    1    1    1    1    1    1    1    1    1    1    1
+    1    1    1
+
+CODONML (in paml version 4.9j, February 2020)  /data/LynchLabCME/Paramecium/popGenomics_Farhan_Ravina/Ravina/additonal_species_identification/dn_ds/revision/phy_files/orfZ.phy
+Model: One dN/dS ratio, 
+Codon frequency model: F3x4
+Site-class models:  beta&w>1 (11 categories)
+ns =  21  ls =  48
+
+Codon usage in sequences
+--------------------------------------------------------------------------------------------------------------------------------------
+Phe TTT   7   6   8   6   5   6 | Ser TCT   1   3   0   2   0   0 | Tyr TAT   3   1   2   0   2   0 | Cys TGT   1   0   2   1   2   0
+    TTC   1   2   0   2   2   1 |     TCC   1   0   2   0   1   1 |     TAC   0   2   1   3   2   4 |     TGC   1   2   0   1   0   2
+Leu TTA   2   1   2   2   2   2 |     TCA   1   0   1   0   1   1 | *** TAA   0   0   0   0   0   0 | Trp TGA   1   1   1   1   1   1
+    TTG   2   2   1   1   2   2 |     TCG   0   0   0   0   0   0 |     TAG   0   0   0   0   0   0 |     TGG   0   0   0   0   0   0
+--------------------------------------------------------------------------------------------------------------------------------------
+Leu CTT   3   3   1   1   2   2 | Pro CCT   0   0   0   0   0   0 | His CAT   0   0   0   0   0   0 | Arg CGT   0   0   0   0   0   0
+    CTC   1   2   3   2   2   3 |     CCC   0   0   0   0   0   0 |     CAC   1   1   1   1   1   1 |     CGC   0   0   0   0   0   0
+    CTA   0   0   1   1   0   0 |     CCA   0   0   0   0   0   0 | Gln CAA   0   0   0   1   0   0 |     CGA   0   0   0   0   0   0
+    CTG   0   0   0   0   0   0 |     CCG   0   0   0   0   0   0 |     CAG   1   1   1   0   1   1 |     CGG   0   0   0   0   0   0
+--------------------------------------------------------------------------------------------------------------------------------------
+Ile ATT   5   3   3   3   4   2 | Thr ACT   1   1   1   1   1   1 | Asn AAT   2   1   1   0   1   1 | Ser AGT   0   0   1   1   1   1
+    ATC   0   0   2   1   0   2 |     ACC   0   0   0   0   0   0 |     AAC   0   1   1   2   1   1 |     AGC   1   1   0   0   1   1
+    ATA   0   1   0   1   1   1 |     ACA   0   0   0   0   0   0 | Lys AAA   3   2   3   3   1   1 | Arg AGA   0   0   0   0   0   0
+Met ATG   1   1   1   1   1   1 |     ACG   0   0   0   0   0   0 |     AAG   2   3   2   2   4   4 |     AGG   0   0   0   0   0   0
+--------------------------------------------------------------------------------------------------------------------------------------
+Val GTT   2   2   2   2   1   1 | Ala GCT   1   1   1   1   1   1 | Asp GAT   1   1   1   1   1   1 | Gly GGT   0   0   0   1   0   1
+    GTC   0   1   0   1   1   1 |     GCC   0   0   0   0   0   0 |     GAC   0   0   0   0   0   0 |     GGC   0   0   0   0   0   0
+    GTA   1   1   1   0   0   0 |     GCA   0   0   0   1   0   0 | Glu GAA   0   0   0   0   0   0 |     GGA   1   1   1   0   1   0
+    GTG   0   0   0   1   1   0 |     GCG   0   0   0   0   0   0 |     GAG   0   0   0   0   0   0 |     GGG   0   0   0   0   0   0
+--------------------------------------------------------------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------------------------------------------------------------
+Phe TTT  11   8  10   8   4   5 | Ser TCT   0   0   1   0   2   1 | Tyr TAT   4   0   4   3   1   1 | Cys TGT   1   1   0   2   1   1
+    TTC   0   0   0   0   4   3 |     TCC   0   2   0   2   1   2 |     TAC   1   3   0   0   2   2 |     TGC   0   1   1   0   1   1
+Leu TTA   3   2   5   2   1   1 |     TCA   2   0   0   1   0   0 | *** TAA   0   0   0   0   0   0 | Trp TGA   1   0   1   1   1   1
+    TTG   0   2   0   1   1   2 |     TCG   0   0   0   0   0   0 |     TAG   0   0   0   0   0   0 |     TGG   0   1   0   0   0   0
+--------------------------------------------------------------------------------------------------------------------------------------
+Leu CTT   0   1   1   1   2   3 | Pro CCT   0   0   0   0   0   0 | His CAT   1   0   0   0   0   0 | Arg CGT   0   0   0   0   0   0
+    CTC   0   2   0   3   2   1 |     CCC   0   0   0   0   0   0 |     CAC   0   1   1   1   1   1 |     CGC   0   0   0   0   0   0
+    CTA   0   0   1   1   2   1 |     CCA   0   0   0   0   0   0 | Gln CAA   1   0   1   0   1   0 |     CGA   0   0   0   0   0   0
+    CTG   0   0   0   0   0   0 |     CCG   0   0   0   0   0   0 |     CAG   0   1   0   1   0   1 |     CGG   0   0   0   0   0   0
+--------------------------------------------------------------------------------------------------------------------------------------
+Ile ATT   8   2   4   4   3   2 | Thr ACT   0   1   0   1   1   1 | Asn AAT   2   1   2   1   1   0 | Ser AGT   2   1   1   1   0   0
+    ATC   1   2   0   1   1   1 |     ACC   0   0   0   0   0   0 |     AAC   0   1   0   1   1   2 |     AGC   0   0   0   0   1   1
+    ATA   1   1   3   0   1   0 |     ACA   0   0   1   0   0   0 | Lys AAA   5   2   4   3   1   2 | Arg AGA   0   0   0   0   0   0
+Met ATG   1   1   1   1   1   1 |     ACG   0   0   0   0   0   0 |     AAG   0   3   1   2   4   3 |     AGG   0   0   0   0   0   0
+--------------------------------------------------------------------------------------------------------------------------------------
+Val GTT   0   2   1   2   1   3 | Ala GCT   2   1   1   1   0   1 | Asp GAT   0   0   1   1   0   0 | Gly GGT   0   1   0   0   0   0
+    GTC   0   0   0   0   2   1 |     GCC   0   0   0   0   0   1 |     GAC   0   1   0   0   1   1 |     GGC   0   0   0   0   0   0
+    GTA   1   2   1   1   0   0 |     GCA   0   1   1   0   1   0 | Glu GAA   0   0   0   0   0   0 |     GGA   0   0   0   1   1   1
+    GTG   0   0   0   0   0   0 |     GCG   0   0   0   0   0   0 |     GAG   0   0   0   0   0   0 |     GGG   0   0   0   0   0   0
+--------------------------------------------------------------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------------------------------------------------------------
+Phe TTT   7  13   7   5   5   6 | Ser TCT   0   0   0   1   0   1 | Tyr TAT   0   4   1   2   1   2 | Cys TGT   1   1   2   2   0   2
+    TTC   2   0   1   3   2   4 |     TCC   1   0   2   2   1   0 |     TAC   3   0   2   1   3   1 |     TGC   1   0   0   0   2   0
+Leu TTA   2   4   2   1   2   2 |     TCA   1   0   1   0   1   1 | *** TAA   0   0   0   0   0   0 | Trp TGA   1   1   1   0   1   1
+    TTG   1   0   2   2   2   1 |     TCG   0   0   0   0   0   0 |     TAG   0   0   0   0   0   0 |     TGG   0   0   0   1   0   0
+--------------------------------------------------------------------------------------------------------------------------------------
+Leu CTT   1   1   1   3   2   1 | Pro CCT   0   0   0   0   0   0 | His CAT   0   1   0   0   0   0 | Arg CGT   0   0   0   0   0   0
+    CTC   3   0   2   1   3   2 |     CCC   0   0   0   0   0   0 |     CAC   1   0   1   1   1   1 |     CGC   0   0   0   0   0   0
+    CTA   0   0   0   1   0   1 |     CCA   0   0   0   0   0   0 | Gln CAA   0   0   0   1   1   0 |     CGA   0   0   0   0   0   0
+    CTG   0   0   0   0   0   0 |     CCG   0   0   0   0   0   0 |     CAG   1   1   1   0   0   1 |     CGG   0   0   0   0   0   0
+--------------------------------------------------------------------------------------------------------------------------------------
+Ile ATT   1   6   3   3   2   2 | Thr ACT   1   1   1   1   1   2 | Asn AAT   0   4   0   1   0   2 | Ser AGT   1   2   1   1   1   0
+    ATC   2   0   1   1   3   0 |     ACC   0   0   1   0   0   0 |     AAC   2   0   2   1   2   0 |     AGC   0   0   0   0   1   1
+    ATA   2   1   2   0   1   1 |     ACA   1   2   0   0   0   0 | Lys AAA   0   3   1   2   2   1 | Arg AGA   0   0   0   0   0   0
+Met ATG   1   1   1   1   1   1 |     ACG   0   0   0   0   0   0 |     AAG   5   1   4   3   3   4 |     AGG   0   0   0   0   0   0
+--------------------------------------------------------------------------------------------------------------------------------------
+Val GTT   2   0   1   2   1   2 | Ala GCT   0   1   1   1   1   1 | Asp GAT   1   0   1   1   1   1 | Gly GGT   0   0   0   0   0   0
+    GTC   1   0   1   0   0   1 |     GCC   1   0   0   0   0   0 |     GAC   0   0   0   0   0   0 |     GGC   0   0   0   0   1   0
+    GTA   0   0   0   1   0   0 |     GCA   0   0   0   0   0   0 | Glu GAA   0   0   0   0   0   0 |     GGA   1   0   1   1   0   0
+    GTG   0   0   0   1   0   1 |     GCG   0   0   0   0   0   0 |     GAG   0   0   0   0   0   0 |     GGG   0   0   0   0   0   1
+--------------------------------------------------------------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------------
+Phe TTT   4   5  10 | Ser TCT   2   0   1 | Tyr TAT   1   1   3 | Cys TGT   2   1   0
+    TTC   4   2   0 |     TCC   0   1   0 |     TAC   2   3   1 |     TGC   0   1   1
+Leu TTA   1   2   5 |     TCA   1   1   0 | *** TAA   0   0   0 | Trp TGA   1   1   1
+    TTG   2   2   0 |     TCG   0   0   0 |     TAG   0   0   0 |     TGG   0   0   0
+--------------------------------------------------------------------------------------
+Leu CTT   1   2   1 | Pro CCT   0   0   0 | His CAT   0   0   0 | Arg CGT   0   0   0
+    CTC   2   3   0 |     CCC   0   0   0 |     CAC   1   1   1 |     CGC   0   0   0
+    CTA   1   0   1 |     CCA   0   0   0 | Gln CAA   1   1   1 |     CGA   0   0   0
+    CTG   0   0   0 |     CCG   0   0   0 |     CAG   0   0   0 |     CGG   0   0   0
+--------------------------------------------------------------------------------------
+Ile ATT   2   2   4 | Thr ACT   2   1   0 | Asn AAT   0   0   2 | Ser AGT   0   1   1
+    ATC   2   3   0 |     ACC   0   0   0 |     AAC   2   2   0 |     AGC   1   1   0
+    ATA   1   1   3 |     ACA   0   0   1 | Lys AAA   0   2   5 | Arg AGA   0   0   0
+Met ATG   1   1   1 |     ACG   0   0   0 |     AAG   5   3   0 |     AGG   0   0   0
+--------------------------------------------------------------------------------------
+Val GTT   1   1   1 | Ala GCT   1   1   1 | Asp GAT   1   1   1 | Gly GGT   0   0   0
+    GTC   1   0   0 |     GCC   0   0   0 |     GAC   0   0   0 |     GGC   0   1   0
+    GTA   1   0   1 |     GCA   0   0   1 | Glu GAA   0   0   0 |     GGA   1   0   0
+    GTG   0   0   0 |     GCG   0   0   0 |     GAG   0   0   0 |     GGG   0   0   0
+--------------------------------------------------------------------------------------
+
+Codon position x base (3x4) table for each sequence.
+
+#1: sexa           
+position  1:    T:0.43750    C:0.12500    A:0.31250    G:0.12500
+position  2:    T:0.52083    C:0.10417    A:0.27083    G:0.10417
+position  3:    T:0.56250    C:0.12500    A:0.18750    G:0.12500
+Average         T:0.50694    C:0.11806    A:0.25694    G:0.11806
+
+#2: tetr           
+position  1:    T:0.41667    C:0.14583    A:0.29167    G:0.14583
+position  2:    T:0.52083    C:0.10417    A:0.27083    G:0.10417
+position  3:    T:0.45833    C:0.25000    A:0.14583    G:0.14583
+Average         T:0.46528    C:0.16667    A:0.23611    G:0.13194
+
+#3: quin           
+position  1:    T:0.41667    C:0.14583    A:0.31250    G:0.12500
+position  2:    T:0.52083    C:0.10417    A:0.27083    G:0.10417
+position  3:    T:0.47917    C:0.20833    A:0.20833    G:0.10417
+Average         T:0.47222    C:0.15278    A:0.26389    G:0.11111
+
+#4: psch           
+position  1:    T:0.39583    C:0.12500    A:0.31250    G:0.16667
+position  2:    T:0.52083    C:0.10417    A:0.27083    G:0.10417
+position  3:    T:0.41667    C:0.27083    A:0.20833    G:0.10417
+Average         T:0.44444    C:0.16667    A:0.26389    G:0.12500
+
+#5: tria           
+position  1:    T:0.41667    C:0.12500    A:0.33333    G:0.12500
+position  2:    T:0.50000    C:0.08333    A:0.29167    G:0.12500
+position  3:    T:0.43750    C:0.22917    A:0.14583    G:0.18750
+Average         T:0.45139    C:0.14583    A:0.25694    G:0.14583
+
+#6: prim_A         
+position  1:    T:0.41667    C:0.14583    A:0.33333    G:0.10417
+position  2:    T:0.50000    C:0.08333    A:0.29167    G:0.12500
+position  3:    T:0.35417    C:0.35417    A:0.12500    G:0.16667
+Average         T:0.42361    C:0.19444    A:0.25000    G:0.13194
+
+#7: foki           
+position  1:    T:0.47917    C:0.04167    A:0.41667    G:0.06250
+position  2:    T:0.54167    C:0.08333    A:0.29167    G:0.08333
+position  3:    T:0.64583    C:0.04167    A:0.29167    G:0.02083
+Average         T:0.55556    C:0.05556    A:0.33333    G:0.05556
+
+#8: quad           
+position  1:    T:0.41667    C:0.10417    A:0.31250    G:0.16667
+position  2:    T:0.52083    C:0.10417    A:0.27083    G:0.10417
+position  3:    T:0.39583    C:0.27083    A:0.16667    G:0.16667
+Average         T:0.44444    C:0.15972    A:0.25000    G:0.14583
+
+#9: caud_A         
+position  1:    T:0.45833    C:0.08333    A:0.35417    G:0.10417
+position  2:    T:0.56250    C:0.08333    A:0.29167    G:0.06250
+position  3:    T:0.54167    C:0.04167    A:0.37500    G:0.04167
+Average         T:0.52083    C:0.06944    A:0.34028    G:0.06944
+
+#10: biau           
+position  1:    T:0.41667    C:0.14583    A:0.31250    G:0.12500
+position  2:    T:0.52083    C:0.10417    A:0.27083    G:0.10417
+position  3:    T:0.52083    C:0.16667    A:0.20833    G:0.10417
+Average         T:0.48611    C:0.13889    A:0.26389    G:0.11111
+
+#11: deca           
+position  1:    T:0.39583    C:0.16667    A:0.31250    G:0.12500
+position  2:    T:0.52083    C:0.10417    A:0.27083    G:0.10417
+position  3:    T:0.33333    C:0.35417    A:0.18750    G:0.12500
+Average         T:0.41667    C:0.20833    A:0.25694    G:0.11806
+
+#12: dode           
+position  1:    T:0.41667    C:0.14583    A:0.27083    G:0.16667
+position  2:    T:0.50000    C:0.12500    A:0.27083    G:0.10417
+position  3:    T:0.37500    C:0.35417    A:0.12500    G:0.14583
+Average         T:0.43056    C:0.20833    A:0.22222    G:0.13889
+
+#13: jenn           
+position  1:    T:0.41667    C:0.12500    A:0.33333    G:0.12500
+position  2:    T:0.52083    C:0.10417    A:0.27083    G:0.10417
+position  3:    T:0.31250    C:0.35417    A:0.16667    G:0.16667
+Average         T:0.41667    C:0.19444    A:0.25694    G:0.13194
+
+#14: mult           
+position  1:    T:0.47917    C:0.06250    A:0.43750    G:0.02083
+position  2:    T:0.54167    C:0.08333    A:0.29167    G:0.08333
+position  3:    T:0.70833    C:0.00000    A:0.22917    G:0.06250
+Average         T:0.57639    C:0.04861    A:0.31944    G:0.05556
+
+#15: nova           
+position  1:    T:0.43750    C:0.10417    A:0.35417    G:0.10417
+position  2:    T:0.50000    C:0.12500    A:0.27083    G:0.10417
+position  3:    T:0.39583    C:0.27083    A:0.16667    G:0.16667
+Average         T:0.44444    C:0.16667    A:0.26389    G:0.12500
+
+#16: octa           
+position  1:    T:0.41667    C:0.14583    A:0.29167    G:0.14583
+position  2:    T:0.52083    C:0.10417    A:0.27083    G:0.10417
+position  3:    T:0.47917    C:0.20833    A:0.14583    G:0.16667
+Average         T:0.47222    C:0.15278    A:0.23611    G:0.13889
+
+#17: pent           
+position  1:    T:0.41667    C:0.14583    A:0.35417    G:0.08333
+position  2:    T:0.50000    C:0.08333    A:0.29167    G:0.12500
+position  3:    T:0.31250    C:0.39583    A:0.16667    G:0.12500
+Average         T:0.40972    C:0.20833    A:0.27083    G:0.11111
+
+#18: sonn           
+position  1:    T:0.43750    C:0.12500    A:0.29167    G:0.14583
+position  2:    T:0.52083    C:0.10417    A:0.27083    G:0.10417
+position  3:    T:0.45833    C:0.20833    A:0.14583    G:0.18750
+Average         T:0.47222    C:0.14583    A:0.23611    G:0.14583
+
+#19: tred           
+position  1:    T:0.41667    C:0.12500    A:0.33333    G:0.12500
+position  2:    T:0.50000    C:0.12500    A:0.27083    G:0.10417
+position  3:    T:0.35417    C:0.31250    A:0.16667    G:0.16667
+Average         T:0.42361    C:0.18750    A:0.25694    G:0.13194
+
+#20: prim_B         
+position  1:    T:0.41667    C:0.14583    A:0.35417    G:0.08333
+position  2:    T:0.50000    C:0.08333    A:0.29167    G:0.12500
+position  3:    T:0.33333    C:0.37500    A:0.16667    G:0.12500
+Average         T:0.41667    C:0.20139    A:0.27083    G:0.11111
+
+#21: caud_B         
+position  1:    T:0.45833    C:0.08333    A:0.35417    G:0.10417
+position  2:    T:0.56250    C:0.08333    A:0.29167    G:0.06250
+position  3:    T:0.52083    C:0.06250    A:0.39583    G:0.02083
+Average         T:0.51389    C:0.07639    A:0.34722    G:0.06250
+
+Sums of codon usage counts
+------------------------------------------------------------------------------
+Phe F TTT     146 | Ser S TCT      15 | Tyr Y TAT      36 | Cys C TGT      23
+      TTC      33 |       TCC      19 |       TAC      36 |       TGC      15
+Leu L TTA      46 |       TCA      13 | *** * TAA       0 | Trp W TGA      19
+      TTG      28 |       TCG       0 |       TAG       0 |       TGG       2
+------------------------------------------------------------------------------
+Leu L CTT      33 | Pro P CCT       0 | His H CAT       2 | Arg R CGT       0
+      CTC      37 |       CCC       0 |       CAC      19 |       CGC       0
+      CTA      11 |       CCA       0 | Gln Q CAA       9 |       CGA       0
+      CTG       0 |       CCG       0 |       CAG      12 |       CGG       0
+------------------------------------------------------------------------------
+Ile I ATT      68 | Thr T ACT      20 | Asn N AAT      22 | Ser S AGT      17
+      ATC      23 |       ACC       1 |       AAC      22 |       AGC      10
+      ATA      22 |       ACA       5 | Lys K AAA      46 | Arg R AGA       0
+Met M ATG      21 |       ACG       0 |       AAG      58 |       AGG       0
+------------------------------------------------------------------------------
+Val V GTT      30 | Ala A GCT      20 | Asp D GAT      16 | Gly G GGT       3
+      GTC      11 |       GCC       2 |       GAC       3 |       GGC       2
+      GTA      11 |       GCA       5 | Glu E GAA       0 |       GGA      11
+      GTG       4 |       GCG       0 |       GAG       0 |       GGG       1
+------------------------------------------------------------------------------
+
+
+Codon position x base (3x4) table, overall
+
+position  1:    T:0.42758    C:0.12202    A:0.33234    G:0.11806
+position  2:    T:0.51984    C:0.09921    A:0.27877    G:0.10218
+position  3:    T:0.44742    C:0.23115    A:0.19643    G:0.12500
+Average         T:0.46495    C:0.15079    A:0.26918    G:0.11508
+
+Codon frequencies under model, for use in evolver (TTT TTC TTA TTG ... GGG):
+  0.10341173  0.05342557  0.04540027  0.02889108
+  0.01973506  0.01019572  0.00866417  0.00551357
+  0.05545553  0.02864997  0.00000000  0.00000000
+  0.02032711  0.01050159  0.00892410  0.00567897
+  0.02951193  0.01524674  0.01295646  0.00824502
+  0.00563205  0.00290968  0.00247261  0.00157348
+  0.01582605  0.00817621  0.00694802  0.00442147
+  0.00580101  0.00299697  0.00254678  0.00162068
+  0.08037802  0.04152568  0.03528791  0.02245594
+  0.01533932  0.00792475  0.00673433  0.00428549
+  0.04310348  0.02226854  0.01892348  0.01204221
+  0.01579950  0.00816249  0.00693636  0.00441405
+  0.02855219  0.01475091  0.01253511  0.00797689
+  0.00544889  0.00281506  0.00239220  0.00152231
+  0.01531139  0.00791032  0.00672207  0.00427768
+  0.00561236  0.00289951  0.00246396  0.00156798
+
+
+TREE #  1:  ((14, 7), ((9, 21), (1, ((18, 13), (((2, 16), (12, 11)), ((19, (8, 4)), ((10, 3), (15, (5, ((17, 20), 6))))))))));   MP score: 233
+This is a rooted tree.  Please check!
+lnL(ntime: 40  np: 45):  -1055.740644      +0.000000
+  22..23   23..14   23..7    22..24   24..25   25..9    25..21   24..26   26..1    26..27   27..28   28..18   28..13   27..29   29..30   30..31   31..2    31..16   30..32   32..12   32..11   29..33   33..34   34..19   34..35   35..8    35..4    33..36   36..37   37..10   37..3    36..38   38..15   38..39   39..5    39..40   40..41   41..17   41..20   40..6  
+ 8.082201 6.605112 6.592766 8.047983 0.000004 0.000004 0.050280 19.101737 0.498850 0.000004 1.208573 1.354978 0.175436 0.507541 0.231970 0.000004 0.544273 0.547330 0.246838 0.000004 1.144946 0.000004 0.000004 0.738859 0.264913 0.377475 0.349022 0.168334 0.363376 0.051393 0.000004 0.061916 0.045758 0.296458 0.029723 0.335318 0.180141 0.000004 0.021299 0.000004 5.949127 0.958146 0.321322 11.999819 1.149785
+
+Note: Branch length is defined as number of nucleotide substitutions per codon (not per neucleotide site).
+
+tree length = 58.224840
+
+((14: 6.605112, 7: 6.592766): 8.082201, ((9: 0.000004, 21: 0.050280): 0.000004, (1: 0.498850, ((18: 1.354978, 13: 0.175436): 1.208573, (((2: 0.544273, 16: 0.547330): 0.000004, (12: 0.000004, 11: 1.144946): 0.246838): 0.231970, ((19: 0.738859, (8: 0.377475, 4: 0.349022): 0.264913): 0.000004, ((10: 0.051393, 3: 0.000004): 0.363376, (15: 0.045758, (5: 0.029723, ((17: 0.000004, 20: 0.021299): 0.180141, 6: 0.000004): 0.335318): 0.296458): 0.061916): 0.168334): 0.000004): 0.507541): 0.000004): 19.101737): 8.047983);
+
+((mult: 6.605112, foki: 6.592766): 8.082201, ((caud_A: 0.000004, caud_B: 0.050280): 0.000004, (sexa: 0.498850, ((sonn: 1.354978, jenn: 0.175436): 1.208573, (((tetr: 0.544273, octa: 0.547330): 0.000004, (dode: 0.000004, deca: 1.144946): 0.246838): 0.231970, ((tred: 0.738859, (quad: 0.377475, psch: 0.349022): 0.264913): 0.000004, ((biau: 0.051393, quin: 0.000004): 0.363376, (nova: 0.045758, (tria: 0.029723, ((pent: 0.000004, prim_B: 0.021299): 0.180141, prim_A: 0.000004): 0.335318): 0.296458): 0.061916): 0.168334): 0.000004): 0.507541): 0.000004): 19.101737): 8.047983);
+
+Detailed output identifying parameters
+
+kappa (ts/tv) =  5.94913
+
+Parameters in M8 (beta&w>1):
+  p0 =   0.95815  p =   0.32132 q =  11.99982
+ (p1 =   0.04185) w =   1.14978
+
+
+MLEs of dN/dS (w) for site classes (K=11)
+
+p:   0.09581  0.09581  0.09581  0.09581  0.09581  0.09581  0.09581  0.09581  0.09581  0.09581  0.04185
+w:   0.00001  0.00017  0.00082  0.00235  0.00527  0.01025  0.01840  0.03187  0.05610  0.11592  1.14978
+
+dN & dS for each branch
+
+ branch          t       N       S   dN/dS      dN      dS  N*dN  S*dS
+
+  22..23      8.082     92.6     51.4   0.0712   0.4765   6.6894   44.1  343.8
+  23..14      6.605     92.6     51.4   0.0712   0.3894   5.4668   36.1  281.0
+  23..7       6.593     92.6     51.4   0.0712   0.3887   5.4566   36.0  280.5
+  22..24      8.048     92.6     51.4   0.0712   0.4745   6.6610   43.9  342.4
+  24..25      0.000     92.6     51.4   0.0712   0.0000   0.0000    0.0    0.0
+  25..9       0.000     92.6     51.4   0.0712   0.0000   0.0000    0.0    0.0
+  25..21      0.050     92.6     51.4   0.0712   0.0030   0.0416    0.3    2.1
+  24..26     19.102     92.6     51.4   0.0712   1.1261  15.8099  104.3  812.6
+  26..1       0.499     92.6     51.4   0.0712   0.0294   0.4129    2.7   21.2
+  26..27      0.000     92.6     51.4   0.0712   0.0000   0.0000    0.0    0.0
+  27..28      1.209     92.6     51.4   0.0712   0.0713   1.0003    6.6   51.4
+  28..18      1.355     92.6     51.4   0.0712   0.0799   1.1215    7.4   57.6
+  28..13      0.175     92.6     51.4   0.0712   0.0103   0.1452    1.0    7.5
+  27..29      0.508     92.6     51.4   0.0712   0.0299   0.4201    2.8   21.6
+  29..30      0.232     92.6     51.4   0.0712   0.0137   0.1920    1.3    9.9
+  30..31      0.000     92.6     51.4   0.0712   0.0000   0.0000    0.0    0.0
+  31..2       0.544     92.6     51.4   0.0712   0.0321   0.4505    3.0   23.2
+  31..16      0.547     92.6     51.4   0.0712   0.0323   0.4530    3.0   23.3
+  30..32      0.247     92.6     51.4   0.0712   0.0146   0.2043    1.3   10.5
+  32..12      0.000     92.6     51.4   0.0712   0.0000   0.0000    0.0    0.0
+  32..11      1.145     92.6     51.4   0.0712   0.0675   0.9476    6.3   48.7
+  29..33      0.000     92.6     51.4   0.0712   0.0000   0.0000    0.0    0.0
+  33..34      0.000     92.6     51.4   0.0712   0.0000   0.0000    0.0    0.0
+  34..19      0.739     92.6     51.4   0.0712   0.0436   0.6115    4.0   31.4
+  34..35      0.265     92.6     51.4   0.0712   0.0156   0.2193    1.4   11.3
+  35..8       0.377     92.6     51.4   0.0712   0.0223   0.3124    2.1   16.1
+  35..4       0.349     92.6     51.4   0.0712   0.0206   0.2889    1.9   14.8
+  33..36      0.168     92.6     51.4   0.0712   0.0099   0.1393    0.9    7.2
+  36..37      0.363     92.6     51.4   0.0712   0.0214   0.3008    2.0   15.5
+  37..10      0.051     92.6     51.4   0.0712   0.0030   0.0425    0.3    2.2
+  37..3       0.000     92.6     51.4   0.0712   0.0000   0.0000    0.0    0.0
+  36..38      0.062     92.6     51.4   0.0712   0.0037   0.0512    0.3    2.6
+  38..15      0.046     92.6     51.4   0.0712   0.0027   0.0379    0.2    1.9
+  38..39      0.296     92.6     51.4   0.0712   0.0175   0.2454    1.6   12.6
+  39..5       0.030     92.6     51.4   0.0712   0.0018   0.0246    0.2    1.3
+  39..40      0.335     92.6     51.4   0.0712   0.0198   0.2775    1.8   14.3
+  40..41      0.180     92.6     51.4   0.0712   0.0106   0.1491    1.0    7.7
+  41..17      0.000     92.6     51.4   0.0712   0.0000   0.0000    0.0    0.0
+  41..20      0.021     92.6     51.4   0.0712   0.0013   0.0176    0.1    0.9
+  40..6       0.000     92.6     51.4   0.0712   0.0000   0.0000    0.0    0.0
+
+
+Naive Empirical Bayes (NEB) analysis
+Positively selected sites (*: P>95%; **: P>99%)
+(amino acids refer to 1st sequence: sexa)
+
+            Pr(w>1)     post mean +- SE for w
+
+    30 L      0.926         1.073
+    44 I      1.000**       1.150
+
+
+Bayes Empirical Bayes (BEB) analysis (Yang, Wong & Nielsen 2005. Mol. Biol. Evol. 22:1107-1118)
+Positively selected sites (*: P>95%; **: P>99%)
+(amino acids refer to 1st sequence: sexa)
+
+            Pr(w>1)     post mean +- SE for w
+
+    44 I      0.503         1.241 +- 0.638
+
+
+
+The grid 
+
+p0:   0.050  0.150  0.250  0.350  0.450  0.550  0.650  0.750  0.850  0.950
+p :   0.100  0.300  0.500  0.700  0.900  1.100  1.300  1.500  1.700  1.900
+q :   0.100  0.300  0.500  0.700  0.900  1.100  1.300  1.500  1.700  1.900
+ws:   1.500  2.500  3.500  4.500  5.500  6.500  7.500  8.500  9.500 10.500
+
+
+Posterior on the grid
+
+p0:   0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.018  0.982
+p :   1.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000
+q :   0.000  0.000  0.002  0.012  0.036  0.075  0.125  0.184  0.248  0.318
+ws:   0.478  0.142  0.063  0.049  0.046  0.045  0.044  0.044  0.044  0.044
+
+Time used:  7:21
